@@ -1,0 +1,46 @@
+[
+    {
+        "type": 0,
+        "content": "Selling:\n\n<:ely:1512739243095494776>  - 2.25 <:ingot:1512754568470073416> \n<:ely:1512739243095494776> <:Shulker_Box:1512754575369830490> - 40 <:ingot:1512754568470073416> \nT1 \ud83d\ude80<:Shulker_Box:1512754575369830490> - 0.25 <:ingot:1512754568470073416> \nT3 \ud83d\ude80<:Shulker_Box:1512754575369830490> - 0.5 <:ingot:1512754568470073416>\n\n<:Golden_Carrot:1512739227975024720> <:Shulker_Box:1512754575369830490> - 1 <:ingot:1512754568470073416> \n\n<:xp:1512739219271979141> <:Shulker_Box:1512754575369830490> - 4 <:ingot:1512754568470073416> \n10 <:xp:1512739219271979141> <:Shulker_Box:1512754575369830490> - 38 <:ingot:1512754568470073416> \n\n<:GhastTear:1512755786869248051> <:Shulker_Box:1512754575369830490>  - 1 <:ingot:1512754568470073416> \n25 <:GhastTear:1512755786869248051> - 18 <:ingot:1512754568470073416> \n<:gp:1512739327808114789> <:Shulker_Box:1512754575369830490> - 0.5 <:ingot:1512754568470073416> \n25 <:gp:1512739327808114789> - 8 <:ingot:1512754568470073416> \n<:EP:1512739225181618358> <:Shulker_Box:1512754575369830490> - 0.5 <:ingot:1512754568470073416> \n25 <:EP:1512739225181618358> <:Shulker_Box:1512754575369830490> - 5 <:ingot:1512754568470073416> \n<:BlazeRod:1512739333285609594> <:Shulker_Box:1512754575369830490> - 1 <:ingot:1512754568470073416> \n\n<:totem:1512754592952225812> <:Shulker_Box:1512754575369830490> - 0.25 <:ingot:1512754568470073416> \n<:EM:1512739265262518282>  <:Shulker_Box:1512754575369830490> - 3 <:ingot:1512754568470073416> \n<:RSB:1512739266856358000>  <:Shulker_Box:1512754575369830490> - 1.5 <:ingot:1512754568470073416> \n<:GB:1512739260485341214>  <:Shulker_Box:1512754575369830490> - 3 <:ingot:1512754568470073416> \n<:IB:1512739262871900270> <:Shulker_Box:1512754575369830490> - 3 <:ingot:1512754568470073416>\n\nDM me to buy | all trade done by dead drop | most active on weekends",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-12-10T18:35:22.697000+00:00",
+        "edited_timestamp": "2026-12-20T23:14:38.590000+00:00",
+        "flags": 0,
+        "components": [],
+        "id": "1580654176017453248",
+        "channel_id": "1579907695538872502",
+        "author": {
+            "id": "1458230907399049350",
+            "username": "infortable",
+            "avatar": "8fcf6edfeb410d6400150cdde3978905",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "Infortable",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": {
+                "identity_guild_id": "322850917248663552",
+                "identity_enabled": true,
+                "tag": "FORT",
+                "badge": "9f01020d9c8afac6a3457fd819b64353"
+            },
+            "primary_guild": {
+                "identity_guild_id": "322850917248663552",
+                "identity_enabled": true,
+                "tag": "FORT",
+                "badge": "9f01020d9c8afac6a3457fd819b64353"
+            }
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+    }
+]

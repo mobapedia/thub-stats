@@ -1,0 +1,467 @@
+[
+    {
+        "type": 0,
+        "content": "# accepting\n- <:ingot:1489740539497549935>\n- <:ely:1338165387841241120>  = 1.5 <:NI:1234208090505613507>\n- <:SB:1302734939548160111> <:Sand:1512754577689284769>  = 1 <:NI:1234208090505613507> \n- <:Mace:1512763796140331178> = 8<:ingot:1489740539497549935>\n- <:PV:1350529195088023553> = (pv rank) $1 = 5<:ingot:1512754568470073416> \n- <:PayPal:1350529080616943709>= 1$ = 5-7 <:ingot:1512754568470073416> \n\n# Order here\nhttps://discord.gg/AFshop",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-08-08T14:34:35.748000+00:00",
+        "edited_timestamp": "2026-11-19T19:20:56.519000+00:00",
+        "flags": 0,
+        "components": [],
+        "id": "1535657485787205632",
+        "channel_id": "1511803706323112099",
+        "author": {
+            "id": "679012829117939722",
+            "username": "lukkez22",
+            "avatar": "c47f5d3f2d01464884d57e62edafac43",
+            "discriminator": "0",
+            "public_flags": 128,
+            "flags": 128,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "Lukkez",
+            "avatar_decoration_data": {
+                "asset": "a_17e170cd07a325877152cc0ae31c3219",
+                "sku_id": "1432550258256121966",
+                "expires_at": null
+            },
+            "collectibles": {
+                "nameplate": {
+                    "sku_id": "1432550258357043320",
+                    "asset": "nameplates/cosmos/cosmic_twilight_flow_amethyst/",
+                    "label": "COLLECTIBLES_COSMOS_COSMIC_TWILIGHT_FLOW_AMETHYST_NP_A11Y",
+                    "palette": "violet"
+                }
+            },
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-06-06T20:50:01.787000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1512921531309883433",
+        "channel_id": "1511803706323112099",
+        "author": {
+            "id": "520740563310608384",
+            "username": "softwearz",
+            "avatar": "772297c5d95a456c91f73a78d71babd8",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "oblivion",
+            "avatar_decoration_data": {
+                "asset": "a_8552f9857793aed0cf816f370e2df3be",
+                "sku_id": "1232071712695386162",
+                "expires_at": null
+            },
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1510578986659614860",
+            "message_id": "1510579370543288522",
+            "guild_id": "1406388573577543710"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "# gear\n<:UT:1302736993569996882>  / <a:ArmorTrims:1138647295248830505>  = 1 <:NI:1234208090505613507> \n\n<:book:1493060884921319517>   (soul speed) -  2 <:NI:1234208090505613507> \n\n<:book:1493060884921319517>  (swift sneak III) - 4 <:NI:1234208090505613507> \n\n<:ely:1407449718409396315> = 3 <:NI:1234208090505613507>\n\n <:Bow:1350527739836371086>   = 0.75 <:NI:1234208090505613507> \n\n<a:gtrident:1435827904058757262>   = 4 <:NI:1234208090505613507> \n\n<:Gset:1302735439169323072>  = 1.5 <:NI:1234208090505613507> \n<:SB:1302734939548160111> <:Gset:1302735439169323072>  = 35 <:NI:1234208090505613507> \n\n<a:nethset:1441443328657981451> = 6 <:NI:1234208090505613507> \n<:SB:1302734939548160111><a:nethset:1441443328657981451> = 150 <:NI:1234208090505613507> \n\n<:GS:1302735419385057322>  /  <a:GSpear:1495317356501667870>   = 1 <:NI:1234208090505613507> \n<:GS:1302735419385057322>  /  <a:GSpear:1495317356501667870>    = 16 <:NI:1234208090505613507> \n\n<a:NGsword:1114753631196024962>  /  <a:neth_spear:1479696586790539404>   = 2 <:NI:1234208090505613507> \n<:SB:1302734939548160111> <a:NGsword:1114753631196024962>/<a:neth_spear:1479696586790539404>   = 54 <:NI:1234208090505613507> \n\n<:GP:1302735375801913487>  / <:GA:1302735638470197338>  / <:GSH:1302735575496790036> / <:HOE:1338140375638081576>    = 0.5 <:NI:1234208090505613507> (per tool)\n<:SB:1302734939548160111><:GP:1302735375801913487>  / <:GA:1302735638470197338>  / <:GSH:1302735575496790036> / <a:Ghoe:1114753219814490203>    = 12 <:NI:1234208090505613507> (27tools)\n\n<a:NGpick:1114753674275725353>  /<a:NGaxe:1114753706961948733>  / <a:NGshovel:1114753735588069490>\ufeff / <a:nhoe:1493061946558386317> \ufeff= 1.75 <:NI:1234208090505613507>  (per tool)\n<:SB:1302734939548160111><a:NGpick:1114753674275725353>  /<a:NGaxe:1114753706961948733>  / <a:NGshovel:1114753735588069490>\ufeff / <a:nhoe:1493061946558386317> \ufeff= 45 <:NI:1234208090505613507>  (27tools)",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-31T09:43:07.145000+00:00",
+                    "edited_timestamp": "2026-05-31T09:43:46.156000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-06-06T20:49:53.579000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1512921496882774177",
+        "channel_id": "1511803706323112099",
+        "author": {
+            "id": "520740563310608384",
+            "username": "softwearz",
+            "avatar": "772297c5d95a456c91f73a78d71babd8",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "oblivion",
+            "avatar_decoration_data": {
+                "asset": "a_8552f9857793aed0cf816f370e2df3be",
+                "sku_id": "1232071712695386162",
+                "expires_at": null
+            },
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1510578986659614860",
+            "message_id": "1510579339639390239",
+            "guild_id": "1406388573577543710"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "\u200e \n<:SB:1302734939548160111><:xp:1347886577665314848>= 4 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111><:FW:1302735092271288391>= 0.5 <:NI:1234208090505613507> (tier 1)\n<:SB:1302734939548160111><:FW:1302735092271288391>= 0.5 <:NI:1234208090505613507>  (tier 3)\n\n<:SB:1302734939548160111> <:tnt:1339289229254983700> = 8 <:NI:1234208090505613507>\n\n<:64:1360628657336619198> <:EC:1354562636997726419>  = 1<:NI:1234208090505613507>\n<:SB:1302734939548160111> <:EC:1354562636997726419>  = 12<:NI:1234208090505613507>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-31T09:42:59.777000+00:00",
+                    "edited_timestamp": null,
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-06-06T20:49:45.148000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1512921461520863294",
+        "channel_id": "1511803706323112099",
+        "author": {
+            "id": "520740563310608384",
+            "username": "softwearz",
+            "avatar": "772297c5d95a456c91f73a78d71babd8",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "oblivion",
+            "avatar_decoration_data": {
+                "asset": "a_8552f9857793aed0cf816f370e2df3be",
+                "sku_id": "1232071712695386162",
+                "expires_at": null
+            },
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1510578986659614860",
+            "message_id": "1510579285105315901",
+            "guild_id": "1406388573577543710"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "# PvP\n<:SB:1302734939548160111><:totem:1333049237130313801> = 0.5 <:NI:1234208090505613507> \n9  <:SB:1302734939548160111><:totem:1333049237130313801>  = 4 <:NI:1234208090505613507> \n27<:SB:1302734939548160111><:totem:1333049237130313801> = 12 <:NI:1234208090505613507> \n54<:SB:1302734939548160111><:totem:1333049237130313801> = 20 <:NI:1234208090505613507>\n\n<:SB:1302734939548160111><:EP:1302735908180594783> = 0.5  <:NI:1234208090505613507> \n9 <:SB:1302734939548160111><:EP:1302735908180594783> = 4 <:NI:1234208090505613507> \n27 <:SB:1302734939548160111><:EP:1302735908180594783> = 12  <:NI:1234208090505613507> \n54 <:SB:1302734939548160111><:EP:1302735908180594783> = 20 <:NI:1234208090505613507> \n\n<:64:1360628657336619198> <:Obsidian:1000175590688702545> = 0.25 <:NI:1234208090505613507> \n<:SB:1302734939548160111><:Obsidian:1000175590688702545> = 1 <:NI:1234208090505613507> \n9<:SB:1302734939548160111><:Obsidian:1000175590688702545> = 8 <:NI:1234208090505613507> \n27<:SB:1302734939548160111><:Obsidian:1000175590688702545> = 20 <:NI:1234208090505613507> \n54<:SB:1302734939548160111><:Obsidian:1000175590688702545> = 35 <:NI:1234208090505613507> \n\n<:64:1360628657336619198> <:Golden_Carrot:1337799321781010544> = 0.25 <:NI:1234208090505613507>\n<:SB:1302734939548160111><:Golden_Carrot:1337799321781010544>  = 1 <:NI:1234208090505613507> \n\n<:64:1360628657336619198> <:Gapple:1346175585197625446> = 0.5 <:NI:1234208090505613507> \n<:SB:1302734939548160111><:Gapple:1346175585197625446> = 5 <:NI:1234208090505613507> \n\n<:64:1360628657336619198> <a:crys:1407451183895023688> = 0.75 <:NI:1234208090505613507> \n<:SB:1302734939548160111><a:crys:1407451183895023688> = 10 <:NI:1234208090505613507> \n\n<:64:1360628657336619198> <a:anc:1407451181114196098> =2 <:NI:1234208090505613507> \n<:SB:1302734939548160111><a:anc:1407451181114196098> = 35 <:NI:1234208090505613507>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-31T09:42:46.775000+00:00",
+                    "edited_timestamp": null,
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-06-06T20:49:36.585000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1512921425605034037",
+        "channel_id": "1511803706323112099",
+        "author": {
+            "id": "520740563310608384",
+            "username": "softwearz",
+            "avatar": "772297c5d95a456c91f73a78d71babd8",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "oblivion",
+            "avatar_decoration_data": {
+                "asset": "a_8552f9857793aed0cf816f370e2df3be",
+                "sku_id": "1232071712695386162",
+                "expires_at": null
+            },
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1510578986659614860",
+            "message_id": "1510579245183668334",
+            "guild_id": "1406388573577543710"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "\u200e \n<:SB:1302734939548160111> <:soulsand:1426380534464122971> /<:gravel:1426380536884232212>  = 1 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:Stone:1365671370272407613>  /<:cobble:1426372819411009547>  = 1 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:QuartzBlock:1127390260624642069>   = 4 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111>  <:glowstone:1436091464177160232>  = 4 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:BoneBlock:1079349704195842081>   = 3 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <a:AWool:1114766272551473252> = 1 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <a:Concrete:1440361073940365394> = 5 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:Prismarine_Bricks:1360627794895310858>   = 4 <:NI:1234208090505613507> \n<:SB:1302734939548160111> <:Prismarine:1360627834661634110>  =2 <:NI:1234208090505613507> \n<:SB:1302734939548160111> <:DarkPrismarine:1360627884473057331>  =6 <:NI:1234208090505613507> \n<:SB:1302734939548160111> <a:SeaLantern:1360627761869488220> =4 <:NI:1234208090505613507>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-31T09:42:37.257000+00:00",
+                    "edited_timestamp": "2026-05-31T09:45:08.216000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-06-06T20:49:25.315000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1512921378334969978",
+        "channel_id": "1511803706323112099",
+        "author": {
+            "id": "520740563310608384",
+            "username": "softwearz",
+            "avatar": "772297c5d95a456c91f73a78d71babd8",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "oblivion",
+            "avatar_decoration_data": {
+                "asset": "a_8552f9857793aed0cf816f370e2df3be",
+                "sku_id": "1232071712695386162",
+                "expires_at": null
+            },
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1510578986659614860",
+            "message_id": "1510579211239297107",
+            "guild_id": "1406388573577543710"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "# Blocks\n<:64:1360628657336619198> <:LapisBlock:1078886647749427291>   = 1.5 <:NI:1407581738368241707> \n\n<:64:1360628657336619198>  <:RSB:1348339967427870812> = 0.5 <:NI:1407581738368241707> \n<:SB:1407450054817484890> <:RSB:1348339967427870812> = 3 <:NI:1407581738368241707> \n \n<:64:1360628657336619198> <:IB:1407450046659559456>  = 0.5 <:NI:1407581738368241707> \n<:SB:1407450054817484890> <:IB:1407450046659559456> = 4 <:NI:1407581738368241707> \n\n<:64:1360628657336619198> <:GB:1349028352434110587>  = 0.5 <:NI:1407581738368241707> \n<:SB:1407450054817484890> <:GB:1349028352434110587> = 5 <:NI:1407581738368241707> \n\n<:64:1360628657336619198>  <:EM:1407450033787240560> = 0.75 <:NI:1407581738368241707> \n <:SB:1407450054817484890> <:EM:1407450033787240560> = 7 <:NI:1407581738368241707> \n\n<:64:1360628657336619198>  <:Slime:1407581956354605111> /<:Honey_Block:1440353000492110056>  = 0.5<:NI:1234208090505613507> \n<:SB:1302734939548160111> <:Slime:1407581956354605111>  /<:Honey_Block:1440353000492110056>  = 8<:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <a:logs:1440359543321395292>  = 2 <:NI:1234208090505613507>  (any type)\n\n<:SB:1302734939548160111> <:Invicon_Nether_Bricks:1510572947482476545>  =  2<:NI:1234208090505613507>\n\n<:SB:1302734939548160111> <:blackstone:1426380538410696785>  = 1 <:NI:1234208090505613507>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-31T09:42:29.164000+00:00",
+                    "edited_timestamp": "2026-05-31T09:45:28.703000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-06-06T20:49:15.060000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1512921335322644581",
+        "channel_id": "1511803706323112099",
+        "author": {
+            "id": "520740563310608384",
+            "username": "softwearz",
+            "avatar": "772297c5d95a456c91f73a78d71babd8",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "oblivion",
+            "avatar_decoration_data": {
+                "asset": "a_8552f9857793aed0cf816f370e2df3be",
+                "sku_id": "1232071712695386162",
+                "expires_at": null
+            },
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1510578986659614860",
+            "message_id": "1510579175986302976",
+            "guild_id": "1406388573577543710"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "\u200e \n<:SB:1302734939548160111><:gp:1426366958244462592>  = 0.5 <:NI:1234208090505613507> \n9 <:SB:1302734939548160111><:gp:1426366958244462592>  = 4 <:NI:1234208090505613507> \n27 <:SB:1302734939548160111><:gp:1426366958244462592>  = 10 <:NI:1234208090505613507> \n54 <:SB:1302734939548160111><:gp:1426366958244462592>  = 19 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:Paper:1000178726920798279>  = 0.5 <:NI:1234208090505613507> \n9 <:SB:1302734939548160111> <:Paper:1000178726920798279>  = 4 <:NI:1234208090505613507> \n27 <:SB:1302734939548160111> <:Paper:1000178726920798279>  = 10 <:NI:1234208090505613507> \n54 <:SB:1302734939548160111> <:Paper:1000178726920798279>  = 19 <:NI:1234208090505613507> \n\n6<a:star:1407451188135460884> = 1 <:NI:1234208090505613507> \n16<a:star:1407451188135460884> = 2 <:NI:1234208090505613507> \n64 <a:star:1407451188135460884> = 7 <:NI:1234208090505613507> \n\n<:64:1360628657336619198> <:Nametag:1076271941251518514> = 1 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:ominousbottle:1500193236914798663>  = 12 <:NI:1234208090505613507>  (lvl 5)\n\n<:SB:1302734939548160111> <:MelonBlock:1102331405142347787> /<:Pumpkin:1102331373445992718>    = 1 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:Leather:1365670488692621444> = 1 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:SpiderEye:1079357762036834314>  = 1 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:Bottle:1034706824835895336>   = 1 <:NI:1234208090505613507>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-31T09:42:20.759000+00:00",
+                    "edited_timestamp": "2026-05-31T09:54:18.904000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-06-06T20:49:02.279000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1512921281714982952",
+        "channel_id": "1511803706323112099",
+        "author": {
+            "id": "520740563310608384",
+            "username": "softwearz",
+            "avatar": "772297c5d95a456c91f73a78d71babd8",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "oblivion",
+            "avatar_decoration_data": {
+                "asset": "a_8552f9857793aed0cf816f370e2df3be",
+                "sku_id": "1232071712695386162",
+                "expires_at": null
+            },
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1510578986659614860",
+            "message_id": "1510579095484764212",
+            "guild_id": "1406388573577543710"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "# Mob Drops / Farming\n<:64:1360628657336619198>  <:WS:1350516470702018670> = 1 <:NI:1234208090505613507> \n<:SB:1302734939548160111> <:WS:1350516470702018670> = 5 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:WitherRose:1023156915905249340> = 3<:NI:1234208090505613507> \n9 <:SB:1302734939548160111> <:WitherRose:1023156915905249340> = 25<:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:endereye:1435827354839810240>   = 4.5 <:NI:1234208090505613507> \n9 <:SB:1302734939548160111> <:endereye:1435827354839810240>  = 38 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111> <:BlazeRod:1000177094317330543> = 2 <:NI:1234208090505613507> \n9 <:SB:1302734939548160111> <:BlazeRod:1000177094317330543> = 14 <:NI:1234208090505613507> \n27 <:SB:1302734939548160111> <:BlazeRod:1000177094317330543> = 40 <:NI:1234208090505613507> \n54 <:SB:1302734939548160111> <:BlazeRod:1000177094317330543> = 75 <:NI:1234208090505613507> \n\n<:SB:1302734939548160111><:GT:1305202684160114690>= 1 <:NI:1234208090505613507>\n9 <:SB:1302734939548160111><:GT:1305202684160114690>= 8 <:NI:1234208090505613507>\n27 <:SB:1302734939548160111><:GT:1305202684160114690>= 20 <:NI:1234208090505613507>\n54 <:SB:1302734939548160111><:GT:1305202684160114690>= 35 <:NI:1234208090505613507>\n\n<:64:1360628657336619198>  <:shell:1407450061171982366> = 0.25 <:NI:1234208090505613507> \n<:SB:1302734939548160111> <:shell:1407450061171982366> = 3 <:NI:1234208090505613507> \n9 <:SB:1302734939548160111> <:shell:1407450061171982366> = 20 <:NI:1234208090505613507> \n\n<:64:1360628657336619198> <:Chest:1360617459454836850> = 0.25<:NI:1234208090505613507> \n<:SB:1302734939548160111> <:Chest:1360617459454836850>  = 2 <:NI:1234208090505613507> \n9 <:SB:1302734939548160111> <:Chest:1360617459454836850>  = 16 <:NI:1234208090505613507>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-31T09:42:01.566000+00:00",
+                    "edited_timestamp": "2026-05-31T09:45:58.244000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    }
+]

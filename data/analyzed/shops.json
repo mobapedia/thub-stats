@@ -1,0 +1,7204 @@
+{
+ "shops": [
+  {
+   "name": "AF Shop",
+   "run_by": "lukkez22 and softwearz",
+   "channel_id": "1511803706323112099",
+   "updated": "2026-05-31",
+   "note": "Item prices date from May 31. Pays 5 to 7 ingots per USD.",
+   "closed": false
+  },
+  {
+   "name": "Albert Fish Enterprises",
+   "run_by": "kithandthekin",
+   "channel_id": "1552961537768030278",
+   "updated": "2026-09-25",
+   "note": "Order by DM.",
+   "closed": false
+  },
+  {
+   "name": "Alt's Block Market",
+   "run_by": "blogils",
+   "channel_id": "1579213189512433694",
+   "updated": "2026-12-10",
+   "note": "Netherite upgrade +1.25 per piece. Also sells alt accounts for 149 ingots.",
+   "closed": false
+  },
+  {
+   "name": "Da Plug",
+   "run_by": "ht0027",
+   "channel_id": "1512751535539617863",
+   "updated": "2026-11-05",
+   "note": "Closed for ingots until further notice (Nov 30). Still sells netherite: 1 USD buys 7 ingots, or 8 for orders over 150.",
+   "closed": true
+  },
+  {
+   "name": "Diamond Deals",
+   "run_by": "infortable",
+   "channel_id": "1579907695538872502",
+   "updated": "2026-12-20",
+   "note": "Order by DM, dead drop only.",
+   "closed": false
+  },
+  {
+   "name": "Dung Deals",
+   "run_by": "snakob, killa902, unsecurable and tars_3",
+   "channel_id": "1518625835752620184",
+   "updated": "2026-12-16",
+   "note": "Pays 5 ingots per USD. Netherite upgrade +1.25 per item.",
+   "closed": false
+  },
+  {
+   "name": "Egerd Factory",
+   "run_by": "raekuuroo",
+   "channel_id": "1568424773032222790",
+   "updated": "2026-12-23",
+   "note": "Also sells PvP kits for 3 ingots.",
+   "closed": false
+  },
+  {
+   "name": "LARP",
+   "run_by": "sooshon and miankort",
+   "channel_id": "1577207090412265472",
+   "updated": "2026-12-06",
+   "note": "Custom armor, sold as full shulker sets.",
+   "closed": false
+  },
+  {
+   "name": "OwO's Mapart Market",
+   "run_by": "broitsowo and vagabondispeak",
+   "channel_id": "1550651243334995998",
+   "updated": "2026-09-19",
+   "note": "1 ingot per 9 maps. Custom map art from 16 ingots. Away Dec 23 to 28.",
+   "closed": false
+  },
+  {
+   "name": "Purity Shop",
+   "run_by": "ht1fortniter",
+   "channel_id": "1578410093752614944",
+   "updated": "2026-12-21",
+   "note": "Lists every price in USD too, at 5 ingots per USD.",
+   "closed": false
+  },
+  {
+   "name": "Sillyteam Incorporated",
+   "run_by": "twistedmedia",
+   "channel_id": "1580226698023276664",
+   "updated": "2026-12-20",
+   "note": "Minimum order 5 ingots.",
+   "closed": false
+  },
+  {
+   "name": "Spawng00ds",
+   "run_by": "99th_dutchgold",
+   "channel_id": "1512516374751219762",
+   "updated": "2026-12-01",
+   "note": "Pays 6 ingots per USD in ranks. Free delivery within 1,000 blocks in the nether.",
+   "closed": false
+  },
+  {
+   "name": "The Grocery Store",
+   "run_by": "prof_62",
+   "channel_id": "1512735740717568010",
+   "updated": "2026-12-13",
+   "note": "",
+   "closed": false
+  }
+ ],
+ "items": {
+  "Elytra": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "God Armor Set": {
+   "category": "Gear",
+   "stack_size": "set"
+  },
+  "Netherite God Armor Set": {
+   "category": "Gear",
+   "stack_size": "set"
+  },
+  "God Sword": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "God Spear": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Netherite God Sword": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Netherite God Spear": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "God Pickaxe": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "God Axe": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "God Shovel": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "God Hoe": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Netherite God Pickaxe": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Netherite God Axe": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Netherite God Shovel": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Netherite God Hoe": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "God Bow": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "God Crossbow": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Trident": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Mace": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Turtle Helmet": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Shears": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Flint and Steel": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Fishing Rod": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Shield": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Armor Trim": {
+   "category": "Gear",
+   "stack_size": 64
+  },
+  "Netherite Upgrade Template": {
+   "category": "Gear",
+   "stack_size": 64
+  },
+  "Enchanted Book (unspecified)": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Totem of Undying": {
+   "category": "Combat",
+   "stack_size": 1
+  },
+  "Ender Pearl": {
+   "category": "Combat",
+   "stack_size": 16
+  },
+  "End Crystal": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Respawn Anchor": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Obsidian": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Golden Apple": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Golden Carrot": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "XP Bottle": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "TNT": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Ender Chest": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Wind Charge": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Slow Falling Arrow": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Weakness Arrow": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Harming Arrow II": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Emerald Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Gold Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Iron Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Redstone Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Coal Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Lapis Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Diamond Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Quartz Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Slime Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Honey Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Glowstone": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Crying Obsidian": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Blackstone": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Nether Brick": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Soul Sand": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Gravel": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Stone": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Cobblestone": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Cobbled Deepslate": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Diorite": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Andesite": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Granite": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Bone Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Wool (assorted)": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Concrete (any color)": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Brick Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Prismarine": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Prismarine Brick": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Dark Prismarine": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Sea Lantern": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Logs (mixed)": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Spruce Log": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Oak Log": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Birch Log": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Bamboo Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Bamboo Planks": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Bamboo": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Sand": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Glass": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Sculk": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Pointed Dripstone": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Comparator": {
+   "category": "Redstone",
+   "stack_size": 64
+  },
+  "Redstone Repeater": {
+   "category": "Redstone",
+   "stack_size": 64
+  },
+  "Observer": {
+   "category": "Redstone",
+   "stack_size": 64
+  },
+  "Hopper": {
+   "category": "Redstone",
+   "stack_size": 64
+  },
+  "Piston": {
+   "category": "Redstone",
+   "stack_size": 64
+  },
+  "Sticky Piston": {
+   "category": "Redstone",
+   "stack_size": 64
+  },
+  "Dropper": {
+   "category": "Redstone",
+   "stack_size": 64
+  },
+  "Dispenser": {
+   "category": "Redstone",
+   "stack_size": 64
+  },
+  "Gunpowder": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Paper": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Sugar Cane": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Cactus": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Blaze Rod": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Ghast Tear": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Dried Ghast": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Wither Skeleton Skull": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Wither Rose": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Nether Star": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Ender Eye": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Shulker Shell": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Chest": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Name Tag": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Ominous Bottle": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Melon": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Pumpkin": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Leather": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "String": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Spider Eye": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Glass Bottle": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Ink Sac": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Nautilus Shell": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Sea Pickle": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Turtle Egg": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Amethyst Shard": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Nether Quartz (item)": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Diamond": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Dragon Head": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Empty Map": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Moss Carpet": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Moss Block": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Flowering Azalea": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Azalea": {
+   "category": "Blocks",
+   "stack_size": 64
+  },
+  "Raw Cod": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Raw Salmon": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Pufferfish": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Tropical Fish": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Book: Swift Sneak III": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Book: Soul Speed III": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Torchflower or Pitcher Plant": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Map Art (per map)": {
+   "category": "Other",
+   "stack_size": 64
+  },
+  "Custom Armor Set": {
+   "category": "Gear",
+   "stack_size": "set"
+  },
+  "Paper and Gunpowder": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Firework Rocket (level 1)": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Firework Rocket (level 3)": {
+   "category": "Combat",
+   "stack_size": 64
+  },
+  "Ominous Bottle V": {
+   "category": "Drops and farmables",
+   "stack_size": 64
+  },
+  "Armor Trim Set (all 18)": {
+   "category": "Gear",
+   "stack_size": 1
+  },
+  "Firework Rocket (level not stated)": {
+   "category": "Combat",
+   "stack_size": 64
+  }
+ },
+ "prices": [
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.25,
+   "note": "ask for kb1/kb2",
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "note": "pick between kb1/kb2 and fire aspect",
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.25,
+   "note": "silk/fortune",
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.25,
+   "note": "silk/fortune",
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "note": "silk/fortune",
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Hoe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.25,
+   "note": "silk/fortune",
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 1.25,
+   "note": "Thorns III +0.5",
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Turtle Helmet",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Crossbow",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.25,
+   "note": "multishot/piercing",
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Bow",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "note": "infinity/mending",
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "God Spear",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Shears",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.25,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Flint and Steel",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.25,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Fishing Rod",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.25,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Prismarine",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Prismarine Brick",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Dark Prismarine",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Sea Lantern",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Glowstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Spruce Log",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Oak Log",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Birch Log",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Concrete (any color)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Brick Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 1.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Glass Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Firework Rocket (level 3)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "sells",
+   "item": "Empty Map",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "buys",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Sillyteam Incorporated",
+   "type": "buys",
+   "item": "Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 9,
+   "unit": "stack",
+   "price": 1.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Ender Eye",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Ender Eye",
+   "amount": 9,
+   "unit": "stack",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Ender Eye",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Leather",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "String",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Dried Ghast",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Nautilus Shell",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Glass Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Spider Eye",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Sea Pickle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Name Tag",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Dragon Head",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "note": "read from the emoji name \"Dragon\"",
+   "assumed": true,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "buys",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.25,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "buys",
+   "item": "Mace",
+   "amount": 1,
+   "unit": "item",
+   "price": 7.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "buys",
+   "item": "Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "buys",
+   "item": "Glass",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 9,
+   "unit": "stack",
+   "price": 2.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 9,
+   "unit": "stack",
+   "price": 2.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 9,
+   "unit": "stack",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 9,
+   "unit": "stack",
+   "price": 1.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Coal Block",
+   "amount": 9,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Coal Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Lapis Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Nether Quartz (item)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "note": "could mean quartz blocks",
+   "assumed": true,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Honey Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Honey Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Crying Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Glowstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Bone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Blackstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Soul Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Gravel",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Nether Brick",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Logs (mixed)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Bamboo Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Wool (assorted)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Prismarine",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Prismarine Brick",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Sea Lantern",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Glass",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 1.5,
+   "note": "Max",
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 1.25,
+   "note": "PvP",
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "God Spear",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "God Crossbow",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "God Bow",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Mace",
+   "amount": 1,
+   "unit": "item",
+   "price": 12.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 54.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Trident",
+   "amount": 1,
+   "unit": "item",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Turtle Helmet",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Netherite Upgrade Template",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Armor Trim",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Armor Trim Set (all 18)",
+   "amount": 1,
+   "unit": "item",
+   "price": 7.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Enchanted Book (unspecified)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Book: Swift Sneak III",
+   "amount": 1,
+   "unit": "item",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Book: Soul Speed III",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 5.0,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.75,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 9,
+   "unit": "stack",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 9.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Respawn Anchor",
+   "amount": 1,
+   "unit": "stack",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Respawn Anchor",
+   "amount": 9,
+   "unit": "stack",
+   "price": 16.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Respawn Anchor",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 35.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 9,
+   "unit": "stack",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 9,
+   "unit": "stack",
+   "price": 2.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 9,
+   "unit": "stack",
+   "price": 2.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "TNT",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "TNT",
+   "amount": 9,
+   "unit": "stack",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "TNT",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Firework Rocket (level 1)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Firework Rocket (level 3)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 4.0,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Dung Deals",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-12-16"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 9,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 27,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 54,
+   "unit": "shulker",
+   "price": 20.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 1.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "God Hoe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "God Bow",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "God Crossbow",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Trident",
+   "amount": 1,
+   "unit": "item",
+   "price": 4.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.75,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 10.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Respawn Anchor",
+   "amount": 1,
+   "unit": "stack",
+   "price": 2.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 9,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 27,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 54,
+   "unit": "shulker",
+   "price": 20.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Firework Rocket (level 1)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Firework Rocket (level 3)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Ender Eye",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Nether Quartz (item)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "note": "could mean quartz blocks",
+   "assumed": true,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Wither Rose",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Name Tag",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Armor Trim",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Netherite Upgrade Template",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 9,
+   "unit": "shulker",
+   "price": 14.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.25,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 9,
+   "unit": "shulker",
+   "price": 12.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 9,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 27,
+   "unit": "shulker",
+   "price": 10.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 6.0,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 16.0,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 1,
+   "unit": "stack",
+   "price": 7.0,
+   "listed": "2026-12-10"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Coal Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Coal Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "TNT",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Glowstone",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Glowstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Bone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Honey Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Honey Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Alt's Block Market",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.5,
+   "listed": "2026-07-20"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.0,
+   "note": "only with sugar cane and gunpowder, a trident or a mace",
+   "bundle_only": true,
+   "listed": "2026-06-22"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Mace",
+   "amount": 1,
+   "unit": "item",
+   "price": 14.0,
+   "note": "Density V",
+   "listed": "2026-06-22"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.5,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 8.0,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Paper and Gunpowder",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Torchflower or Pitcher Plant",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.5,
+   "note": "Silk Touch",
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Trident",
+   "amount": 1,
+   "unit": "item",
+   "price": 4.0,
+   "note": "Riptide III or Channeling",
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.5,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Glass",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.5,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Moss Carpet",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Moss Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Azalea",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "The Grocery Store",
+   "type": "sells",
+   "item": "Flowering Azalea",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-13"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "God Hoe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Netherite God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.75,
+   "price_usd": 0.35,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Netherite God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.75,
+   "price_usd": 0.35,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Netherite God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.75,
+   "price_usd": 0.35,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Netherite God Hoe",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.75,
+   "price_usd": 0.35,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "God Spear",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Netherite God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.0,
+   "price_usd": 0.4,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Netherite God Spear",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.0,
+   "price_usd": 0.4,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 1.25,
+   "price_usd": 0.25,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Netherite God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 5.5,
+   "price_usd": 1.1,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Armor Trim",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "price_usd": 0.2,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Netherite Upgrade Template",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "price_usd": 0.2,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Book: Soul Speed III",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "price_usd": 0.2,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Book: Swift Sneak III",
+   "amount": 1,
+   "unit": "item",
+   "price": 4.0,
+   "price_usd": 0.8,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.0,
+   "price_usd": 0.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Slow Falling Arrow",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Weakness Arrow",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Harming Arrow II",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Slow Falling Arrow",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "price_usd": 1.6,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Weakness Arrow",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "price_usd": 1.6,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Harming Arrow II",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "price_usd": 1.6,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "price_usd": 0.8,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Sculk",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "price_usd": 0.2,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 1.5,
+   "price_usd": 0.3,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "price_usd": 0.8,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Respawn Anchor",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.5,
+   "price_usd": 0.3,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Respawn Anchor",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 32.0,
+   "price_usd": 6.4,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.5,
+   "price_usd": 1.7,
+   "listed": "2026-12-06"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "TNT",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 7.0,
+   "price_usd": 1.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "price_usd": 0.2,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 10.0,
+   "price_usd": 2.0,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 7.75,
+   "price_usd": 1.55,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 18.0,
+   "price_usd": 3.6,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 33.0,
+   "price_usd": 6.6,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "price_usd": 0.2,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "price_usd": 0.8,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 12.0,
+   "price_usd": 2.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 20.0,
+   "price_usd": 4.0,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Firework Rocket (level 1)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Firework Rocket (level 3)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "price_usd": 0.8,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.25,
+   "price_usd": 0.25,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Glass",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.25,
+   "price_usd": 0.3,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Bamboo Planks",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Leather",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Blackstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Soul Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Gravel",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Quartz Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.5,
+   "price_usd": 0.7,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Glowstone",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Glowstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.5,
+   "price_usd": 0.7,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Bone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Crying Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.5,
+   "price_usd": 0.7,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Pointed Dripstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "price_usd": 0.2,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.75,
+   "price_usd": 0.55,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "price_usd": 0.8,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "price_usd": 1.0,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.5,
+   "price_usd": 0.5,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 19.0,
+   "price_usd": 3.8,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.75,
+   "price_usd": 0.35,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 14.0,
+   "price_usd": 2.8,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 3.75,
+   "price_usd": 0.75,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 9.0,
+   "price_usd": 1.8,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 17.0,
+   "price_usd": 3.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 3.75,
+   "price_usd": 0.75,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 9.0,
+   "price_usd": 1.8,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 17.0,
+   "price_usd": 3.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "String",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "price_usd": 0.2,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Honey Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "price_usd": 1.0,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Honey Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "price_usd": 1.0,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Name Tag",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "price_usd": 0.1,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Name Tag",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "price_usd": 2.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "price_usd": 0.2,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 7.5,
+   "price_usd": 1.5,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 19.0,
+   "price_usd": 3.8,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 32.0,
+   "price_usd": 6.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ominous Bottle V",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.75,
+   "price_usd": 0.15,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ominous Bottle V",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 10.0,
+   "price_usd": 2.0,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Amethyst Shard",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Amethyst Shard",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "price_usd": 0.6,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Melon",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Pumpkin",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.5,
+   "price_usd": 0.9,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ender Eye",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "price_usd": 0.05,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ender Eye",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.75,
+   "price_usd": 0.75,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Ender Eye",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 32.0,
+   "price_usd": 6.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.5,
+   "price_usd": 0.2,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 12.0,
+   "price_usd": 2.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 32.0,
+   "price_usd": 6.4,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "Purity Shop",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 60.0,
+   "price_usd": 12.0,
+   "listed": "2026-12-04"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "buys",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.5,
+   "listed": "2026-11-19"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "buys",
+   "item": "Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-11-19"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "buys",
+   "item": "Mace",
+   "amount": 1,
+   "unit": "item",
+   "price": 8.0,
+   "listed": "2026-11-19"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite Upgrade Template",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Armor Trim",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Book: Soul Speed III",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Book: Swift Sneak III",
+   "amount": 1,
+   "unit": "item",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 3.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Bow",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Trident",
+   "amount": 1,
+   "unit": "item",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 1.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 35.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 6.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Armor Set",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 150.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Spear",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 16.0,
+   "note": "listed without a shulker icon",
+   "assumed": true,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Spear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 16.0,
+   "note": "listed without a shulker icon",
+   "assumed": true,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Spear",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Sword",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 54.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Spear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 54.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Hoe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "God Hoe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.75,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.75,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.75,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Hoe",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.75,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Pickaxe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 45.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Axe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 45.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Shovel",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 45.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Netherite God Hoe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 45.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Firework Rocket (level 1)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Firework Rocket (level 3)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "TNT",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 20.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 20.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 20.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 35.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.75,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 10.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Respawn Anchor",
+   "amount": 1,
+   "unit": "stack",
+   "price": 2.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Respawn Anchor",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 35.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Soul Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Gravel",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Stone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Cobblestone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Quartz Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Glowstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Bone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Wool (assorted)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Concrete (any color)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Prismarine Brick",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Prismarine",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Dark Prismarine",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Sea Lantern",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Lapis Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.75,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 7.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Honey Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Honey Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Logs (mixed)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "note": "any type",
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Nether Brick",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Blackstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 10.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 19.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Paper",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Paper",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Paper",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 10.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Paper",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 19.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 6.0,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 16.0,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 1,
+   "unit": "stack",
+   "price": 7.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Name Tag",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ominous Bottle V",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Melon",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Pumpkin",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Leather",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Spider Eye",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Glass Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Wither Rose",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Wither Rose",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 25.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ender Eye",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.5,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ender Eye",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 38.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 14.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 40.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 75.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 20.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 35.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 20.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "AF Shop",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 16.0,
+   "listed": "2026-05-31"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "buys",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-12-19"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Leather",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "String",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Bone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Nautilus Shell",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Cactus",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Turtle Egg",
+   "amount": 1,
+   "unit": "stack",
+   "price": 8.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Comparator",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Redstone Repeater",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Observer",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Hopper",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Piston",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Sticky Piston",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Dropper",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Dispenser",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Blackstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Nether Brick",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Soul Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Gravel",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Cobblestone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Stone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Cobbled Deepslate",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Diorite",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Andesite",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Granite",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Wool (assorted)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "note": "all colors",
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Quartz Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Crying Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 10.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Firework Rocket (level 1)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Firework Rocket (level 3)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Netherite Upgrade Template",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-12-01"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 1.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "God Spear",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "God Hoe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "God Bow",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "God Crossbow",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.5,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Trident",
+   "amount": 1,
+   "unit": "item",
+   "price": 3.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "sells",
+   "item": "Turtle Helmet",
+   "amount": 1,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-11-13"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Coal Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Coal Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Lapis Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Nether Brick",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Nether Brick",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Quartz Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Quartz Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Soul Sand",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Soul Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Crying Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Blackstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Bone Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Bone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Wool (assorted)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Logs (mixed)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "note": "oak, acacia, jungle, spruce, birch",
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Bamboo",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "note": "could mean bamboo blocks",
+   "assumed": true,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Cobblestone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Honey Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ink Sac",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Name Tag",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Spider Eye",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Glass Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Dried Ghast",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ominous Bottle",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "note": "levels 1, 3 and 5",
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ominous Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "note": "levels 1, 3 and 5",
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Pumpkin",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Melon",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Leather",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Wither Skeleton Skull",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Shulker Shell",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 15.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Chest",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 15.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 8.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 20.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Sugar Cane",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-23"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Wind Charge",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Golden Apple",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Firework Rocket (level not stated)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Firework Rocket (level not stated)",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Firework Rocket (level not stated)",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 10.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 10.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 9.0,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 27.0,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 54.0,
+   "unit": "shulker",
+   "price": 9.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Ender Chest",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 10.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "TNT",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "TNT",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 7.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 9.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Obsidian",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Respawn Anchor",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1.0,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Glowstone",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Glowstone",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.5,
+   "listed": "2026-12-21"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1.0,
+   "unit": "set",
+   "price": 1.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 35.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Armor Set",
+   "amount": 1.0,
+   "unit": "set",
+   "price": 6.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Armor Set",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 160.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Turtle Helmet",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Spear",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 19.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Spear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 19.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Sword",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Spear",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Sword",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 50.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Spear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 50.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Bow",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Crossbow",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Trident",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Mace",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 12.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Hoe",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "God Hoe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 12.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Pickaxe",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 1.75,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Axe",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 1.75,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Shovel",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 1.75,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Hoe",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 1.75,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Pickaxe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 42.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Axe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 42.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Shovel",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 42.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite God Hoe",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 42.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Shears",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Flint and Steel",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Shield",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 2.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Armor Trim",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Netherite Upgrade Template",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Book: Swift Sneak III",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 3.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Book: Soul Speed III",
+   "amount": 1.0,
+   "unit": "item",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Enchanted Book (unspecified)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Slow Falling Arrow",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.5,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.25,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 40.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Firework Rocket (level 1)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Firework Rocket (level 3)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 10.0,
+   "unit": "shulker",
+   "price": 38.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Ghast Tear",
+   "amount": 25.0,
+   "unit": "shulker",
+   "price": 18.0,
+   "note": "listed without a shulker icon",
+   "assumed": true,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Gunpowder",
+   "amount": 25.0,
+   "unit": "shulker",
+   "price": 8.0,
+   "note": "listed without a shulker icon",
+   "assumed": true,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Ender Pearl",
+   "amount": 25.0,
+   "unit": "shulker",
+   "price": 5.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Blaze Rod",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1.5,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Gold Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Diamond Deals",
+   "type": "sells",
+   "item": "Iron Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-12-20"
+  },
+  {
+   "shop": "Albert Fish Enterprises",
+   "type": "sells",
+   "item": "Raw Cod",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-09-25"
+  },
+  {
+   "shop": "Albert Fish Enterprises",
+   "type": "sells",
+   "item": "Raw Salmon",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 2.0,
+   "listed": "2026-09-25"
+  },
+  {
+   "shop": "Albert Fish Enterprises",
+   "type": "sells",
+   "item": "Pufferfish",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 3.0,
+   "listed": "2026-09-25"
+  },
+  {
+   "shop": "Albert Fish Enterprises",
+   "type": "sells",
+   "item": "Tropical Fish",
+   "amount": 9,
+   "unit": "stack",
+   "price": 4.0,
+   "listed": "2026-09-25"
+  },
+  {
+   "shop": "Egerd Factory",
+   "type": "sells",
+   "item": "Crying Obsidian",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.25,
+   "note": "no currency written",
+   "assumed": true,
+   "listed": "2026-12-02"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "buys",
+   "item": "Sand",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1,
+   "listed": "2026-12-19"
+  },
+  {
+   "shop": "Spawng00ds",
+   "type": "buys",
+   "item": "Glass",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1,
+   "listed": "2026-12-19"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 3,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 2,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Netherite God Armor Set",
+   "amount": 1,
+   "unit": "set",
+   "price": 7,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 1,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Netherite God Sword",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.25,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 0.75,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Netherite God Pickaxe",
+   "amount": 1,
+   "unit": "item",
+   "price": 2,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Netherite God Axe",
+   "amount": 1,
+   "unit": "item",
+   "price": 2,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Netherite God Shovel",
+   "amount": 1,
+   "unit": "item",
+   "price": 2,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Totem of Undying",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.25,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Diamond",
+   "amount": 1,
+   "unit": "stack",
+   "price": 1,
+   "note": "out of stock",
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Diamond Block",
+   "amount": 1,
+   "unit": "stack",
+   "price": 9,
+   "note": "out of stock",
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 10,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "stack",
+   "price": 0.75,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Golden Carrot",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 1,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Netherite Upgrade Template",
+   "amount": 1,
+   "unit": "item",
+   "price": 1,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Firework Rocket (level 1)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.5,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Firework Rocket (level 3)",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 0.75,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Emerald Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 5,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Redstone Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "Slime Block",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "Da Plug",
+   "type": "sells",
+   "item": "XP Bottle",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 4,
+   "listed": "2026-11-05"
+  },
+  {
+   "shop": "OwO's Mapart Market",
+   "type": "sells",
+   "item": "Map Art (per map)",
+   "amount": 9,
+   "unit": "item",
+   "price": 1,
+   "listed": "2026-09-19"
+  },
+  {
+   "shop": "LARP",
+   "type": "sells",
+   "item": "Custom Armor Set",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 420,
+   "note": "420 to 690, or $50 to $69",
+   "listed": "2026-12-06"
+  }
+ ]
+}

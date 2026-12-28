@@ -1,0 +1,430 @@
+[
+    {
+        "type": 0,
+        "content": "https://discord.gg/PDJNeMwGY",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-12-26T03:03:02.467000+00:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1586217751536472096",
+        "channel_id": "1512516374751219762",
+        "author": {
+            "id": "1234590498220540077",
+            "username": "99th_dutchgold",
+            "avatar": "bafc5833409868fc45899c527d6354e6",
+            "discriminator": "0",
+            "public_flags": 128,
+            "flags": 128,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "UpSid_",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-12-19T20:52:48.728000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1583950253168795649",
+        "channel_id": "1512516374751219762",
+        "author": {
+            "id": "1234590498220540077",
+            "username": "99th_dutchgold",
+            "avatar": "bafc5833409868fc45899c527d6354e6",
+            "discriminator": "0",
+            "public_flags": 128,
+            "flags": 128,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "UpSid_",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1499163104733433866",
+            "message_id": "1516218586354552935",
+            "guild_id": "1492531664679866488"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "**We are now also running a sand program, mine <:shulkerbox:1492538530931671232> <:sand:1492544080352379045> for us in exchange for stuff from our shop, join our discord to enquire about the kit and more**",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-06-15T23:11:20.966000+00:00",
+                    "edited_timestamp": null,
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-12-19T20:52:27.495000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1583950164110872738",
+        "channel_id": "1512516374751219762",
+        "author": {
+            "id": "1234590498220540077",
+            "username": "99th_dutchgold",
+            "avatar": "bafc5833409868fc45899c527d6354e6",
+            "discriminator": "0",
+            "public_flags": 128,
+            "flags": 128,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "UpSid_",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1493349663737381016",
+            "message_id": "1506767357022961754",
+            "guild_id": "1492531664679866488"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "**PAYMENT OPTIONS**\n\nWe accept the following as payment options:\n\n<:ingot:1492538438111723592> \n<:ELY:1492543083101950082> **=1** <:ingot:1492538438111723592> \n<:shulkerbox:1492538530931671232> <:sand:1492544080352379045> **/** <:Glass:1506767145001025567>  **1 =** <:ingot:1492538438111723592> \n**PURITY RANKS/BADGES, 1 \ud83d\udcb5 = 6** <:ingot:1492538438111723592>\n\n**If you have <@&1499159644688355389>, you get 10 percent discount**\n\n**We will deliver for free within 1000 blocks in the nether, after that its 1** <:ingot:1492538438111723592>  **per thousand blocks**",
+                    "mentions": [],
+                    "mention_roles": [
+                        "1499159644688355389"
+                    ],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-20T21:15:32.298000+00:00",
+                    "edited_timestamp": "2026-12-19T20:49:50.825000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-12-11T07:38:19.239000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1580851209915342920",
+        "channel_id": "1512516374751219762",
+        "author": {
+            "id": "1234590498220540077",
+            "username": "99th_dutchgold",
+            "avatar": "bafc5833409868fc45899c527d6354e6",
+            "discriminator": "0",
+            "public_flags": 128,
+            "flags": 128,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "UpSid_",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1492537761708642479",
+            "message_id": "1541533217771884638",
+            "guild_id": "1492531664679866488"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "**Farmables**\n\n<:shulkerbox:1492538530931671232> <:Leather:1541531795114303589> **= 0.5** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:String:1541532201680896001> **= 0.5** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:Bone_Block:1546890817677959178> **= 1** <:ingot:1492538438111723592> \n\n<:stack:1543969064211194016> <:Nautilus_Shell:1543968338395402380> **= 1** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232><:Sugar_Cane:1543968309391790150> **= 0.25** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:Cactus:1546890848313020446> **= 0.5** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:GP1:1492544006251479180> **= 0.25** <:ingot:1492538438111723592>\n\n<:stack:1543969064211194016> <:Turtle_Egg:1570767292407619634> **= 8** <:ingot:1492538438111723592>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-08-24T19:42:39.419000+00:00",
+                    "edited_timestamp": "2026-11-13T11:48:58.714000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-12-11T07:38:13.350000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1580851185215086668",
+        "channel_id": "1512516374751219762",
+        "author": {
+            "id": "1234590498220540077",
+            "username": "99th_dutchgold",
+            "avatar": "bafc5833409868fc45899c527d6354e6",
+            "discriminator": "0",
+            "public_flags": 128,
+            "flags": 128,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "UpSid_",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1492537761708642479",
+            "message_id": "1524841176782340117",
+            "guild_id": "1492531664679866488"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "**Redstone components**\n\n<:shulkerbox:1492538530931671232> <:Comparator:1516200554966028398> **= 4** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:Repeater:1516200525991776330>  **= 4** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Observer:1516201173521273014> **= 6** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:Hopper:1541528263917043752>  **= 4** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Piston:1541528294476881970>  **= 6** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Sticky_Piston:1541528323803320341>  **= 6** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Dropper:1516200583839612938>  **= 6** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Dispenser:1516200616903577742> **= 6** <:ingot:1492538438111723592>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-07-09T18:14:26.724000+00:00",
+                    "edited_timestamp": "2026-12-01T09:22:19.814000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-12-11T07:38:06.760000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1580851157574881291",
+        "channel_id": "1512516374751219762",
+        "author": {
+            "id": "1234590498220540077",
+            "username": "99th_dutchgold",
+            "avatar": "bafc5833409868fc45899c527d6354e6",
+            "discriminator": "0",
+            "public_flags": 128,
+            "flags": 128,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "UpSid_",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1492537761708642479",
+            "message_id": "1508897771187474463",
+            "guild_id": "1492531664679866488"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "**BLOCKS AND BUILDING MATERIALS**\n\n<:shulkerbox:1492538530931671232> <:Blackstone:1504041294958301235> **= 0.5** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Nether_Bricks:1504041323538284676> **= 0.5** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Soul_Sand:1541529689552715838> **= 0.5** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Gravel:1504042760997568613> **= 0.5** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Cobblestone:1504040076835819561> **= 1** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:Stone:1504040042690248755> **= 1** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Cobbled_Deepslate:1504040230100013068>  **= 1** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Diorite:1504040124013477979>  **= 1** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Andesite:1504040166094798889>  **= 1** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Granite:1504040197153882143>  **= 1** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Woolwhite:1541530287891030097> **= 1** <:ingot:1492538438111723592> **(all colors)**\n\n<:shulkerbox:1492538530931671232> <:Block_of_Quartz:1504041383663632461> **= 2** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:Iron1:1492544031161319544> **= 3** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:blockred:1516207419506561197> **= 3** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:Crying_Obsidian:1504041352831434822> **= 4** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Block_of_Gold:1541529303559446598> **= 5** <:ingot:1492538438111723592>  \n\n<:shulkerbox:1492538530931671232> <:Block_of_Emerald:1541529273985278072> **= 5** <:ingot:1492538438111723592>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-26T18:21:02.616000+00:00",
+                    "edited_timestamp": "2026-11-13T11:37:21.671000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-12-11T07:37:51.073000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1580851091778572433",
+        "channel_id": "1512516374751219762",
+        "author": {
+            "id": "1234590498220540077",
+            "username": "99th_dutchgold",
+            "avatar": "bafc5833409868fc45899c527d6354e6",
+            "discriminator": "0",
+            "public_flags": 128,
+            "flags": 128,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "UpSid_",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1492537761708642479",
+            "message_id": "1508897277836529857",
+            "guild_id": "1492531664679866488"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "**PVP AND UTILITIES**\n\n<:shulkerbox:1492538530931671232> <:obby:1577253269032542238>   **= 1** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:crystal1:1492543942946717896>  **= 10** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:pearl:1492538328770150541>  **= 0.25** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:gapple:1492538365726167250>  **= 5** <:ingot:1492538438111723592> \n\n<:shulkerbox:1492538530931671232> <:xp1:1492543981077401722>  **= 5** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:firework1:1492544057891885238>  **(T1) = 0.5** <:ingot:1492538438111723592> \n<:shulkerbox:1492538530931671232> <:firework1:1492544057891885238>  **(T3) = 1** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:Gcarrot1:1492543912177434754>  **= 1** <:ingot:1492538438111723592>\n\n<:shulkerbox:1492538530931671232> <:totem:1492538505287434370> **= 0.25** <:ingot:1492538438111723592>\n\n<:template:1492538408734691499> **= 0.5** <:ingot:1492538438111723592>\n\n<:stack:1543969064211194016> <:echest:1577252884826030213> **=0.5** <:ingot:1492538438111723592> \n<:shulkerbox:1492538530931671232> <:echest:1577252884826030213> **= 8** <:ingot:1492538438111723592>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-05-26T18:19:04.992000+00:00",
+                    "edited_timestamp": "2026-12-01T09:24:04.922000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    },
+    {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-12-11T07:37:43.484000+00:00",
+        "edited_timestamp": null,
+        "flags": 16384,
+        "components": [],
+        "id": "1580851059948003429",
+        "channel_id": "1512516374751219762",
+        "author": {
+            "id": "1234590498220540077",
+            "username": "99th_dutchgold",
+            "avatar": "bafc5833409868fc45899c527d6354e6",
+            "discriminator": "0",
+            "public_flags": 128,
+            "flags": 128,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "UpSid_",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "message_reference": {
+            "type": 1,
+            "channel_id": "1492537761708642479",
+            "message_id": "1493347423039262851",
+            "guild_id": "1492531664679866488"
+        },
+        "message_snapshots": [
+            {
+                "message": {
+                    "type": 0,
+                    "content": "**ARMOR, WEAPONS AND T00LS**\n\n<:Gset1:1492542688460013690> **= 1.5** <:ingot:1492538438111723592> \n\n<:Gsword1:1492542663826604223> **/** <:Gspear1:1493345858068938892> **= 1** <:ingot:1492538438111723592> \n\n<:Gpick1:1492542638803517480> **/** <:Gshovel1:1492543026579374131> **/** <:Gaxe1:1492543055683780798> **/** <:Ghoe1:1493345815476043948> **= 0.5** <:ingot:1492538438111723592>     \n\n<:Gbow1:1492542998058107010> **/** <:Gcrossbow1:1493347178423255200> **= 0.75** <:ingot:1492538438111723592> \n\n<:ELY:1492543083101950082> **= 2.5** <:ingot:1492538438111723592>\n\n<:Trident:1541531231328534659> **= 3** <:ingot:1492538438111723592>\n\n<:Turtle_helmet:1570766522400641124>  **= 1** <:ingot:1492538438111723592>",
+                    "mentions": [],
+                    "mention_roles": [],
+                    "attachments": [],
+                    "embeds": [],
+                    "timestamp": "2026-04-13T20:29:30.706000+00:00",
+                    "edited_timestamp": "2026-11-13T11:45:40.340000+00:00",
+                    "flags": 0,
+                    "components": []
+                }
+            }
+        ]
+    }
+]
