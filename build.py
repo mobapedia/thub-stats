@@ -228,6 +228,7 @@ def rates():
     out = []
 
     def add(t, pair, low, high, value, source, side, who, said, link):
+        # side: i = gives ingots for the other currency, o = takes ingots for it, empty = a sale or neither
         out.append({"t": t, "p": RATES[pair], "v": round(value, 3), "lo": round(low, 3), "hi": round(high, 3), "s": source, "g": side, "a": who, "x": said, "l": link})
 
     # auctions that sold, by the winning bid
@@ -280,13 +281,13 @@ def rates():
             add(day(o["listed"]), r[0], r[1], r[2], r[1], "shop", "i" if r[3] else "o", o["shop"], what, channel[o["shop"]])
     for name, rows in both.items():
         v = med([o["price"] / o["price_usd"] for o in rows])
-        add(day(max(o["listed"] for o in rows)), "usd", v, v, v, "shop", "", name, f"Lists {len(rows)} prices in both ingots and USD", channel[name])
+        add(day(max(o["listed"] for o in rows)), "usd", v, v, v, "shop", "i", name, f"Lists {len(rows)} prices in both ingots and USD", channel[name])
 
     # rates people stated somewhere else
     for r in load("analyzed/rates.json"):
         if "item" in r: continue  # a purchase with no rate, see purchases()
         high = r.get("rate_max", r["rate"])
-        add(day(r["date"]), r["pair"], r["rate"], high, (r["rate"] + high) / 2, r["where"], "", r["trader"], r["said"], r["link"])
+        add(day(r["date"]), r["pair"], r["rate"], high, (r["rate"] + high) / 2, r["where"], {"gives": "i", "takes": "o"}.get(r.get("ingots"), ""), r["trader"], r["said"], r["link"])
     return sorted(out, key=lambda r: r["t"])
 
 
