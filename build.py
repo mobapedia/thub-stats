@@ -97,7 +97,7 @@ def value(text):
     return tidy(ingots), tidy(usd)
 
 
-def trades():
+def trades(with_text=False):
     messages = load("raw/trade_reports_checked.json")
     names, by_id = {}, {}
     for m in messages:
@@ -122,7 +122,7 @@ def trades():
             ingots, usd = value(part)
             at, ok = ms(m["timestamp"]), m["legitReaction"] is True
             rows.append({"t": at, "a": names[m["author"]["id"]], "b": names.get(to, to), "i": ingots, "u": usd,
-                         "c": int(ok), "d": confirmed_at[m["id"]] - at if ok and m["id"] in confirmed_at else None})
+                         **({"text": text} if with_text else {}), "c": int(ok), "d": confirmed_at[m["id"]] - at if ok and m["id"] in confirmed_at else None})
     # a report that expired and was posted again is the same trade, not a failed one
     pairs = {}
     for r in rows:
