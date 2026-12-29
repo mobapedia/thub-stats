@@ -13,7 +13,7 @@ data from auctions, trade-reports, trade-pitches, and shops in pvtradehub as of 
 to run it yourself, open `index.html` (loads the data from this repo) or run `python -m http.server` in the folder and go to http://localhost:8000 (uses your copy of the data)
 
 ## updating data
-thub staff are pretty incompetent so i had to scrape and analyze this data myself. because of this, updating data is kinda a pain and will likely be done rarely. if you want to scrape the data yourself:
+i had to scrape and analyze this data myself. because of this, updating official data is kinda a pain and will likely be done rarely. this project could be massively improved with data from the bot but we all know that's never happening.. if you want to scrape the data yourself:
 1. open discord in your browser and paste a script from `tools` into the console with your token at the top
     - `scrape-trade-reports.js` gets trade reports and checks that each ✅ is really from the bot
     - `scrape-auctions.js` gets auctions and their threads
