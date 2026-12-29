@@ -108,7 +108,7 @@ const makeTrades = messages => {
         const lines = text.split("\n").filter(l => /<@!?\d+>/.test(l))
         for (const part of lines.length > 1 ? lines : [text]) { // one message can hold several reports
             const to = part.match(/<@!?(\d+)>/)[1], [i, u] = reportValue(part), t = Date.parse(m.timestamp), ok = m.legitReaction === true
-            rows.push({t, a: names[m.author.id], b: names[to] || to, i, u, c: +ok, d: ok && confirmedAt.has(m.id) ? confirmedAt.get(m.id) - t : null, x: text})
+            rows.push({t, a: names[m.author.id], b: names[to] || to, i, u, c: +ok, d: ok && confirmedAt.has(m.id) ? confirmedAt.get(m.id) - t : null, text})
         }
     }
     // a report that expired and was posted again is the same trade, not a failed one
@@ -295,7 +295,7 @@ const makeSpreadsheets = d => {
                 return p.e.map(o => [n, when(t), who, o.s === "S" ? "selling" : "buying", o.i, o.q, o.u, o.p, o.c, o.e, o.b, o.n, yes(o.k), yes(last.get(group) === n), (p.pay || []).join(", "), p.x])
             })],
         "trades.csv": ["Trades", ["date (UTC)", "reported by", "traded with", "ingots", "usd", "confirmed", "minutes to confirm", "reposted later", "message"],
-            d.trades.map(r => [when(r.t), r.a, r.b, r.i, r.u, r.c ? "yes" : "no", r.d === null ? null : round(r.d / 6e4, 1), yes(r.r), r.x])],
+            d.trades.map(r => [when(r.t), r.a, r.b, r.i, r.u, r.c ? "yes" : "no", r.d === null ? null : round(r.d / 6e4, 1), yes(r.r), r.text])],
         "shops.csv": ["Shops", ["shop", "type", "item", "amount", "unit", "price (ingots)", "price (USD)", "per item", "per stack", "per shulker", "note", "assumed", "bundle only", "date"],
             d.shops.offers.map(o => [o.s, o.b ? "buys" : "sells", o.i, o.q, o.u, o.p, o.d, ...each(o), o.n, yes(o.k), yes(o.x), o.t])],
         "rates.csv": ["Rates", ["date (UTC)", "rate", "value", "lowest", "highest", "source", "side", "who", "what was said", "link or number"],
