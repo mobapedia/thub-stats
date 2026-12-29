@@ -234,7 +234,7 @@ def add_pitches(answers):
                 if o.get("side") not in ("selling", "buying") or not o.get("item") or o.get("unit") not in (None, "item", "stack", "shulker", "set"):
                     print(f"  skipped an offer in {m['id']}: {o}")
                     continue
-                o = {k: o[k] for k in ("side", "item", "amount", "unit", "price", "currency", "note", "unsure") if o.get(k) not in (None, "", False)}
+                o = {k: o[k] for k in ("side", "item", "amount", "unit", "price", "currency", "note", "unsure", "paid_in", "usd_value", "amount_max") if o.get(k) not in (None, "", False)}
                 if "price" in o: o.setdefault("currency", "ingot"); o.setdefault("amount", 1); o.setdefault("unit", "item")
                 price_each(o, items)
                 offers.append(o)
@@ -305,6 +305,9 @@ def spreadsheets():
     write_csv("trades.csv", ["date (UTC)", "reported by", "traded with", "ingots", "usd", "confirmed", "minutes to confirm", "reposted later", "message"],
               [[when(iso(t["t"])), t["a"], t["b"], t["i"], t["u"], "yes" if t["c"] else "no", None if t["d"] is None else round(t["d"] / 6e4, 1), "yes" if t["r"] else "", t["text"]]
                for t in build.trades(with_text=True)])
+    names = {"u": "ingots per 1 USD", "s": "ingots per sand shulker", "d": "ingots per 64 diamond blocks"}
+    write_csv("rates.csv", ["date (UTC)", "rate", "value", "lowest", "highest", "source", "who", "what was said", "link or number"],
+              [[when(iso(r["t"])), names[r["p"]], r["v"], r["lo"], r["hi"], r["s"], r["a"], r["x"], r["l"]] for r in build.rates()])
     shops = load("analyzed/shops.json")
 
     def unit_prices(o):

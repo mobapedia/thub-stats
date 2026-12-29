@@ -167,10 +167,113 @@ def pitches():
             row = {"s": "S" if o["side"] == "selling" else "B", **{b: o[a] for a, b in keys if a in o}}
             if o.get("unsure"):
                 row["k"] = 1
+            if o.get("paid_in"):
+                row["w"] = o["paid_in"]
             offers.append(row)
-        t = {"e": offers, "n": p.get("note"), "x": p["text"], "pay": p.get("payment_mentioned"), "r": 1}
+        t = {"cx": sorted({x for o in p["offers"] for x in currency_pairs(o)}), "e": offers, "n": p.get("note"), "x": p["text"], "pay": p.get("payment_mentioned"), "r": 1}
         texts[group] = {k: v for k, v in t.items() if v or k == "e"}
     return {"posts": posts, "texts": texts}
+
+
+# ---- conversion rates between ingots, usd, sand and diamonds
+
+RATES = {"usd": "u", "sand": "s", "diamonds": "d"}
+
+
+def currency_of(item):
+    if item in ("Netherite Ingot", "Netherite Block"): return "i"
+    if item == "Sand": return "s"
+    if item in ("Diamond", "Diamond Block"): return "d"
+    # ranks and gift cards are bought with usd
+    return "u" if re.match(r"USD$|Purity rank|Gift card", item) else None
+
+
+def currency_pairs(offer):
+    """which currencies an offer trades between, like "iu" for ingots and usd"""
+    a = "u" if offer.get("usd_value") else currency_of(offer["item"])
+    pays = {{"ingot": "i", "usd": "u", "sand": "s", "diamond": "d"}[c] for c in [*offer.get("paid_in", []), *([offer["currency"]] if "price" in offer else [])]}
+    return {"".join(sorted(a + b)) for b in pays if a and a != b}
+
+
+def offer_rate(o):
+    """(pair, lowest, highest, does this person give ingots) or None. usd: ingots per $1, sand: per shulker, diamonds: per 64 blocks"""
+    price, n, selling = o.get("price"), o.get("amount"), o["side"] == "selling"
+    if not price or not n or re.search(r"auction|^plus |Vanilla\+", o.get("note", "")): return None
+    item, cur, pcs = o["item"], o["currency"], {"item": 1, "stack": 64, "shulker": 1728}.get(o["unit"])
+    if item in ("Netherite Ingot", "Netherite Block") and cur == "usd":
+        k = (9 if item == "Netherite Block" else 1) * pcs
+        return "usd", n * k / price, o.get("amount_max", n) * k / price, selling
+    if cur != "ingot": return None
+    if o.get("usd_value"): return "usd", *[price / (n * o["usd_value"])] * 2, not selling
+    if item == "Sand": return "sand", *[price / (n * pcs / 1728)] * 2, not selling
+    if item in ("Diamond", "Diamond Block"): return "diamonds", *[price / (n * pcs / (576 if item == "Diamond" else 64))] * 2, not selling
+    return None
+
+
+def rates():
+    med = lambda v: (sorted(v)[(len(v) - 1) // 2] + sorted(v)[len(v) // 2]) / 2
+    num, s = lambda x: f"{round(x, 2):,g}", lambda n: "" if n == 1 else "s"
+    out = []
+
+    def add(t, pair, low, high, value, source, side, who, said, link):
+        out.append({"t": t, "p": RATES[pair], "v": round(value, 3), "lo": round(low, 3), "hi": round(high, 3), "s": source, "g": side, "a": who, "x": said, "l": link})
+
+    # auctions that sold, by the winning bid
+    for a in load("analyzed/auctions.json"):
+        n, price = a["amount"], a["price"]
+        if a["status"] != "sold" or a["fixed_price"] or not price: continue
+        pcs = {"item": 1, "stack": 64, "shulker": 1728}.get(a["unit"])
+        if a["item"] == "Netherite Block" and a["currency"] in ("usd", "dollars"): pair, v, what = "usd", n * pcs * 9 / price, f"{num(n * pcs)} netherite blocks for ${num(price)}"
+        elif a["currency"] != "ingot": continue
+        elif a["item"] == "Sand": pair, v, what = "sand", price / (n * pcs / 1728), f"{num(n * pcs / 1728)} shulkers for {num(price)} ingots"
+        elif a["item"] == "Diamond Block": pair, v, what = "diamonds", price / (n * pcs / 64), f"{num(n * pcs)} diamond blocks for {num(price)} ingots"
+        else: continue
+        add(ms(a["posted"]), pair, v, v, v, "auction", "", a["seller"], what, a["number"])
+
+    # pitches. several prices in one pitch count once, and so does the same person repeating a rate within a month
+    seen, first = set(), {}
+    for p in load("analyzed/trade_pitches.json"):
+        offers = first.setdefault(p["same_as"], p)["offers"]
+        found = {}
+        for o in offers:
+            r = offer_rate(o)
+            if r: found.setdefault(r[0], []).append((r, o))
+        for pair, rows in found.items():
+            v = med([(r[1] + r[2]) / 2 for r, _ in rows])
+            key = (p["trader"], pair, round(v, 3), p["posted"][:7])
+            if key in seen: continue
+            seen.add(key)
+            o, more = rows[0][1], len(rows) - 1
+            unit = {"item": "", "stack": " stack" + s(o["amount"]), "shulker": " shulker" + s(o["amount"])}[o["unit"]]
+            amount = num(o["amount"]) + (f"–{num(o['amount_max'])}" if o.get("amount_max") else "")
+            price = "$" + num(o["price"]) if o["currency"] == "usd" else f"{num(o['price'])} ingot" + s(o["price"])
+            item = f"{o['item']} (${num(o['usd_value'])})" if o.get("usd_value") else o["item"]
+            item = re.sub(r" worth [\d.]+ USD", "", item)
+            item = {"Netherite Ingot": "ingot" + s(o["amount"]), "Netherite Block": "netherite block" + s(o["amount"]), "Sand": "sand", "Diamond Block": "diamond blocks", "Diamond": "diamonds"}.get(item, item)
+            if unit: item = "of " + item
+            said = f"{'Selling' if o['side'] == 'selling' else 'Buying'} {amount}{unit} {item} for {price}" + (f", and {more} more price{s(more)}" if more else "")
+            if "up to" in o.get("note", ""): said += ", in bulk"
+            add(ms(p["posted"]), pair, min(r[1] for r, _ in rows), max(r[2] for r, _ in rows), v, "pitch", "i" if rows[0][0][3] else "o", p["trader"], said, p["number"])
+
+    # shops: sand and diamond prices, and shops that list everything in both ingots and usd
+    shop, day = load("analyzed/shops.json"), lambda d: ms(d + "T12:00:00.000Z")
+    channel = {x["name"]: "https://discord.com/channels/1510397209072373881/" + x["channel_id"] for x in shop["shops"]}
+    both = {}
+    for o in shop["prices"]:
+        if o.get("price_usd") and o["price"]: both.setdefault(o["shop"], []).append(o)
+        r = offer_rate({"side": "buying" if o["type"] == "buys" else "selling", "currency": "ingot", **o, "note": ""})
+        if r:
+            what = f"{'Buys' if o['type'] == 'buys' else 'Sells'} {o['item'].lower()} at {num(o['price'])} ingot{s(o['price'])} per {o['unit']}"
+            add(day(o["listed"]), r[0], r[1], r[2], r[1], "shop", "i" if r[3] else "o", o["shop"], what, channel[o["shop"]])
+    for name, rows in both.items():
+        v = med([o["price"] / o["price_usd"] for o in rows])
+        add(day(max(o["listed"] for o in rows)), "usd", v, v, v, "shop", "", name, f"Lists {len(rows)} prices in both ingots and USD", channel[name])
+
+    # rates people stated somewhere else
+    for r in load("analyzed/rates.json"):
+        high = r.get("rate_max", r["rate"])
+        add(day(r["date"]), r["pair"], r["rate"], high, (r["rate"] + high) / 2, r["where"], "", r["trader"], r["said"], r["link"])
+    return sorted(out, key=lambda r: r["t"])
 
 
 # ---- put it together
@@ -184,13 +287,13 @@ def dump(x):
 def main():
     a = auctions()
     data = {"auctions": a, "trades": trades(), "threads": threads({x["ch"]: x["n"] for x in a}),
-            "pitches": pitches(), "shops": shops()}
+            "pitches": pitches(), "shops": shops(), "rates": rates()}
     script = lambda name: (SRC / name).read_text(encoding="utf-8")
     page = script("page.html")
     parts = {"DATA": "".join(f'\n<script type="application/json" id="d-{k}">{dump(v)}</script>' for k, v in data.items()),
              "LIB": script("vendor/lightweight-charts.js").replace("</script", "<\\/script"),
              "CHART": script("chart.js"), "TRADES": script("trades.js"), "SHOPS": script("shops.js"),
-             "PITCHES": script("pitches.js"), "AUCTIONS": script("auctions.js")}
+             "PITCHES": script("pitches.js"), "RATES": script("rates.js"), "AUCTIONS": script("auctions.js")}
     for name, text in parts.items():
         assert page.count(f"@@{name}@@") == 1, name
         page = page.replace(f"@@{name}@@", text)
