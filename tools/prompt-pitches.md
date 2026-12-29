@@ -8,8 +8,10 @@ If it isn't a pitch (chatter, a question, a reply), use {"message_id": "...", "s
 
 - side: selling or buying
 - amount, unit, price and currency: leave out what isn't stated. unit is item, stack, shulker or set. currency is ingot or usd
-- when someone trades one currency for another (netherite ingots or blocks, USD, sand, diamonds, purity ranks, gift cards) and says what they pay or take but not how much, add "paid_in": ["ingot"], with ingot, usd, sand or diamond
-- purity ranks and gift cards: add "usd_value": 30 if the post says what they're worth
+- when someone trades one currency for another (netherite ingots or blocks, USD, sand, diamonds, purity ranks, gift cards) and says what they pay or take but not how much, add "paid_in": ["ingot"], with ingot, usd, rank, sand or diamond
+- ranks are "Purity rank: Gold", upgrades are "Purity rank: Silver to Gold upgrade", perks are "Purity rank: Purist" or "Purity rank: FullJoin", badges are "Badge: name"
+- ranks and badges: add "usd_value": 30 only if the post says what they're worth
+- minecraft keys and codes are "Minecraft key", accounts that already exist are "Minecraft account"
 - "7 to 8 ingots per $" is amount 7, "amount_max": 8, price 1, currency usd
 - price is for the whole amount
 - list every item, including long lists without prices. for vague things use names like Relics, Player Heads, Starter Kit, Other items

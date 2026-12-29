@@ -177,34 +177,46 @@ def pitches():
 
 # ---- conversion rates between ingots, usd, sand and diamonds
 
-RATES = {"usd": "u", "sand": "s", "diamonds": "d"}
+RATES = {"usd": "u", "ranks": "r", "sand": "s", "diamonds": "d"}
 
 
 def currency_of(item):
     if item in ("Netherite Ingot", "Netherite Block"): return "i"
     if item == "Sand": return "s"
     if item in ("Diamond", "Diamond Block"): return "d"
-    # ranks and gift cards are bought with usd
-    return "u" if re.match(r"USD$|Purity rank|Gift card", item) else None
+    if item.startswith("Purity rank"): return "r"
+    return "u" if re.match(r"USD$|Gift card", item) else None
+
+
+def store_price(item):
+    """what a rank, perk or minecraft key costs in usd. an upgrade costs the difference between the two ranks"""
+    store = load("analyzed/store_prices.json")
+    if item == "Minecraft key": return store["minecraft_key"]
+    name = re.sub(r"^Purity (rank|perk): ", "", item)
+    m = re.match(r"(\w+) to (\w+) upgrade$", name)
+    if m and m[1] in store["ranks"] and m[2] in store["ranks"]: return round(store["ranks"][m[2]] - store["ranks"][m[1]], 2)
+    return {**store["ranks"], **store["perks"]}.get(name) if name != item else None
 
 
 def currency_pairs(offer):
     """which currencies an offer trades between, like "iu" for ingots and usd"""
-    a = "u" if offer.get("usd_value") else currency_of(offer["item"])
-    pays = {{"ingot": "i", "usd": "u", "sand": "s", "diamond": "d"}[c] for c in [*offer.get("paid_in", []), *([offer["currency"]] if "price" in offer else [])]}
+    a = currency_of(offer["item"])
+    pays = {{"ingot": "i", "usd": "u", "rank": "r", "sand": "s", "diamond": "d"}[c] for c in [*offer.get("paid_in", []), *([offer["currency"]] if "price" in offer else [])]}
     return {"".join(sorted(a + b)) for b in pays if a and a != b}
 
 
 def offer_rate(o):
     """(pair, lowest, highest, does this person give ingots) or None. usd: ingots per $1, sand: per shulker, diamonds: per 64 blocks"""
     price, n, selling = o.get("price"), o.get("amount"), o["side"] == "selling"
-    if not price or not n or re.search(r"auction|^plus |Vanilla\+", o.get("note", "")): return None
+    if not price or not n or re.search(r"auction|plus a|^plus |Vanilla\+", o.get("note", "")): return None
     item, cur, pcs = o["item"], o["currency"], {"item": 1, "stack": 64, "shulker": 1728}.get(o["unit"])
     if item in ("Netherite Ingot", "Netherite Block") and cur == "usd":
         k = (9 if item == "Netherite Block" else 1) * pcs
         return "usd", n * k / price, o.get("amount_max", n) * k / price, selling
     if cur != "ingot": return None
-    if o.get("usd_value"): return "usd", *[price / (n * o["usd_value"])] * 2, not selling
+    if item.startswith("Purity rank"):
+        usd = store_price(item) or o.get("usd_value")
+        return ("ranks", *[price / (n * usd)] * 2, not selling) if usd else None
     if item == "Sand": return "sand", *[price / (n * pcs / 1728)] * 2, not selling
     if item in ("Diamond", "Diamond Block"): return "diamonds", *[price / (n * pcs / (576 if item == "Diamond" else 64))] * 2, not selling
     return None
@@ -247,7 +259,8 @@ def rates():
             unit = {"item": "", "stack": " stack" + s(o["amount"]), "shulker": " shulker" + s(o["amount"])}[o["unit"]]
             amount = num(o["amount"]) + (f"–{num(o['amount_max'])}" if o.get("amount_max") else "")
             price = "$" + num(o["price"]) if o["currency"] == "usd" else f"{num(o['price'])} ingot" + s(o["price"])
-            item = f"{o['item']} (${num(o['usd_value'])})" if o.get("usd_value") else o["item"]
+            item = o["item"]
+            if item.startswith("Purity rank"): item = f"{item} (${num(store_price(item) or o['usd_value'])})"
             item = re.sub(r" worth [\d.]+ USD", "", item)
             item = {"Netherite Ingot": "ingot" + s(o["amount"]), "Netherite Block": "netherite block" + s(o["amount"]), "Sand": "sand", "Diamond Block": "diamond blocks", "Diamond": "diamonds"}.get(item, item)
             if unit: item = "of " + item
@@ -271,8 +284,49 @@ def rates():
 
     # rates people stated somewhere else
     for r in load("analyzed/rates.json"):
+        if "item" in r: continue  # a purchase with no rate, see purchases()
         high = r.get("rate_max", r["rate"])
         add(day(r["date"]), r["pair"], r["rate"], high, (r["rate"] + high) / 2, r["where"], "", r["trader"], r["said"], r["link"])
+    return sorted(out, key=lambda r: r["t"])
+
+
+# ---- things that cost real money, sold for ingots: ranks, badges, minecraft keys and the rest
+
+
+def purchase_kind(item):
+    if re.match(r"Purity (rank|perk)", item): return "rank"
+    if re.match(r"Badge", item) or re.search(r"snowball", item, re.I): return "badge"
+    if item == "Minecraft key": return "key"
+    if re.search(r"Minecraft account|Nitro|Cape Code|cape codes|Robux|Hypixel|battle pass|Skyblock coins|Gift card", item): return "other"
+    return None
+
+
+def purchases():
+    out, seen, first = [], set(), {}
+
+    def add(t, item, price, usd, status, who, link, note=""):
+        kind = purchase_kind(item)
+        name = re.sub(r"^(Purity rank: |Badge: |Not an item: |Cape Code: (?=.))", "", item) + (" cape code" if item.startswith("Cape Code") else "")
+        if re.search("snowball", item, re.I): name = "Tree badge (snowball relic)"
+        name = re.sub(r"^(Purity rank upgrade|Purity rank|Badge) worth [\d.]+ USD$", r"\1, not named", name).replace("Purity rank", "Rank")
+        out.append({"t": t, "c": kind, "i": name[0].upper() + name[1:], "p": price, **({"d": usd, "v": round(price / usd, 3)} if usd else {}),
+                    "s": status, "a": who, "l": link, **({"n": note} if note else {})})
+
+    for a in load("analyzed/auctions.json"):
+        if a["status"] == "sold" and a["price"] and a["currency"] == "ingot" and purchase_kind(a["item"]):
+            add(ms(a["posted"]), a["item"], a["price"], None, "sold", a["seller"], a["number"])
+    for p in load("analyzed/trade_pitches.json"):
+        for o in first.setdefault(p["same_as"], p)["offers"]:
+            if not o.get("price") or o["currency"] != "ingot" or not purchase_kind(o["item"]) or re.search(r"auction|^from$", o.get("note", "")): continue
+            price, note = o["price"] / (o.get("amount") or 1), o.get("note", "")
+            key = (p["trader"], o["item"], price, p["posted"][:7])
+            if key in seen: continue
+            seen.add(key)
+            extra = re.search(r"plus a.*", note)  # paid with something on top, so there's no exact rate
+            usd = None if extra else store_price(o["item"]) or o.get("usd_value")
+            add(ms(p["posted"]), o["item"], price, usd, "asked" if o["side"] == "selling" else "offered", p["trader"], p["number"], extra[0] if extra else "")
+    for r in load("analyzed/rates.json"):
+        if "item" in r: add(ms(r["date"] + "T12:00:00.000Z"), r["item"], r["price"], None, "sold", r["trader"], r["link"], r["said"])
     return sorted(out, key=lambda r: r["t"])
 
 
@@ -287,7 +341,7 @@ def dump(x):
 def main():
     a = auctions()
     data = {"auctions": a, "trades": trades(), "threads": threads({x["ch"]: x["n"] for x in a}),
-            "pitches": pitches(), "shops": shops(), "rates": rates()}
+            "pitches": pitches(), "shops": shops(), "rates": rates(), "purchases": purchases(), "store": load("analyzed/store_prices.json")}
     script = lambda name: (SRC / name).read_text(encoding="utf-8")
     page = script("page.html")
     parts = {"DATA": "".join(f'\n<script type="application/json" id="d-{k}">{dump(v)}</script>' for k, v in data.items()),

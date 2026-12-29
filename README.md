@@ -8,7 +8,7 @@ data from auctions, trade-reports, trade-pitches, and shops in purity trade hub 
  - auctions: every auction and its thread
  - shops: shop prices compared to each other and to auctions
  - pitches: everything people offered to buy or sell. asking prices only, there's no way to tell if a trade went through
- - rates: what ingots, usd, sand, and diamonds are worth in each other over time, with a converter. mostly asking prices, since few of these trades say what was paid
+ - rates: what ingots, usd, sand, and diamonds are worth in each other over time, with a converter. ranks are counted separately, and shop rates are off by default. mostly asking prices, since few of these trades say what was paid
  - trades: trade reports by time, trader, and size
 
 **good to know:**
@@ -21,6 +21,7 @@ data from auctions, trade-reports, trade-pitches, and shops in purity trade hub 
  - `data/raw` is straight from discord
  - `data/analyzed` is what the llm got from it
  - `data/analyzed/rates.json` is rates from chats and shops, added by hand. the other rates are worked out from the auctions, pitches, and shops
+ - `data/analyzed/store_prices.json` is what ranks, perks, and minecraft keys cost in usd
  - `data/csv` is the same thing as spreadsheets
  - `src` is the site's code. run `python build.py` after changing it
 
