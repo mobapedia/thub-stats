@@ -1,9 +1,11 @@
 // auctions: gets every post, then every message inside each auction's thread
-// paste into the browser console on discord.com. downloads auctions_with_threads.json
+// paste into the browser console on discord.com and choose the current auctions_with_threads.json.
+// stops at the last auction in it and downloads the updated file
 {
     const token = "" // your discord token, never share or upload it
     const channel = "1510397210813272104"
-    const stopAt = "1582984118206074911" // id of a message you already have, only gets newer ones. "" = everything. update.py keeps this up to date
+    const recheckDays = 7 // also checks the last few days again, for auctions that were still going. 0 = only new ones
+    const fileName = "auctions_with_threads.json"
     const messageDelay = 5000
     const threadDelay = 1500
     const startOver = false // true = forget an unfinished run and start from the beginning
@@ -67,6 +69,47 @@
     const byId = (a, b) => BigInt(a.id) < BigInt(b.id) ? -1 : 1 // ids are too big for normal numbers so they need BigInt
     const idToTime = id => Number(BigInt(id) >> 22n) + 1420070400000
 
+    // asks for the file you already have, so only newer messages are scraped and then added to it
+    const start = then => {
+        const box = document.createElement("div")
+        box.style.cssText = "position:fixed;top:20px;left:50%;transform:translateX(-50%);z-index:99999;background:#111;color:#eee;padding:16px;border-radius:6px;font:14px sans-serif;display:flex;gap:8px;align-items:center"
+        const button = (text, click) => { const b = document.createElement("button"); b.textContent = text; b.style.cssText = "padding:6px 10px;cursor:pointer"; b.onclick = click; box.append(b) }
+        box.append(fileName)
+        button("Choose the current file", () => {
+            const input = document.createElement("input")
+            input.type = "file"
+            input.accept = ".json"
+            input.onchange = async () => {
+                const file = input.files[0]
+                let known
+                try { known = JSON.parse(await file.text()) } catch {}
+                if (!Array.isArray(known) || !known.length || !known.every(m => m.id && m.channel_id) || !known.every(m => m.channel_id === channel && "threadMessages" in m)) return log(`${file.name} isn't the right file`)
+                box.remove()
+                known.sort(byId)
+                then(known, file.name)
+            }
+            input.click()
+        })
+        button("Scrape everything", () => { box.remove(); then([], fileName) })
+        button("Cancel", () => box.remove())
+        document.body.append(box)
+        log("choose the current " + fileName + " in the box at the top of the page")
+    }
+    // the last message to go back to. messages from the last few days before it are checked again
+    const lastKnown = known => {
+        if (!known.length) return ""
+        const cutoff = Date.parse(known.at(-1).timestamp) - recheckDays * 864e5
+        return known.filter(m => Date.parse(m.timestamp) <= cutoff).at(-1)?.id || ""
+    }
+    const addTo = (known, fresh) => {
+        const all = new Map(known.map(m => [m.id, m]))
+        for (const m of fresh) all.set(m.id, m)
+        log(`${all.size - known.length} new messages, ${fresh.length - all.size + known.length} checked again, ${all.size} in total`)
+        return [...all.values()].sort(byId)
+    }
+
+    let known = [], stopAt = ""
+
     // progress is kept in the browser's storage, so an unfinished run survives closing the tab
     let db
     const storage = (mode, action) => new Promise((resolve, reject) => {
@@ -96,7 +139,7 @@
                 }
                 if (fresh.length === 0 || fresh.length < data.length) {
                     clearInterval(int)
-                    if (found.size === 0) return log("STOPPED: nothing new")
+                    if (found.size === 0) return log("nothing new, your file is up to date")
                     const messages = [...found.values()].sort(byId) // oldest first
                     log(`PART 1 done in ${time(Date.now() - startedAt)}: ${messages.length} messages, ${duplicates} duplicates removed`)
                     log(`first: ${new Date(messages[0].timestamp).toLocaleString()}, last: ${new Date(messages.at(-1).timestamp).toLocaleString()}`)
@@ -149,7 +192,10 @@
                 })
                 log(`PART 2 done in ${time(Date.now() - startedAt)}: ${full.filter(m => m.threadMessages).length} threads with ${full.reduce((n, m) => n + (m.threadMessages?.length || 0), 0)} messages`)
                 log(`this run: ${failed} threads couldn't be opened, ${short} had fewer messages than discord's own count`)
-                download("auctions_with_threads.json", full)
+                // keep the old chat if a thread was deleted since
+                const old = new Map(known.map(m => [m.id, m]))
+                for (const m of full) if (!m.threadMessages && old.get(m.id)?.threadMessages) m.threadMessages = old.get(m.id).threadMessages
+                download(fileName, addTo(known, full))
                 storage("readwrite", s => s.clear()).catch(() => {})
                 log("all done")
                 return
@@ -176,7 +222,9 @@
     const opening = indexedDB.open("auction-scrape", 1)
     opening.onupgradeneeded = () => opening.result.createObjectStore("progress")
     opening.onerror = () => log(`STOPPED: the browser's storage isn't available (${opening.error.message})`)
-    opening.onsuccess = async () => {
+    opening.onsuccess = () => start(async list => {
+        known = list
+        stopAt = lastKnown(known)
         db = opening.result
         if (startOver) await storage("readwrite", s => s.clear())
         const messages = await storage("readonly", s => s.get("messages"))
@@ -189,5 +237,5 @@
         for (const key of keys) threads.set(key.slice(7), await storage("readonly", s => s.get(key)))
         log(`continuing the unfinished run, its newest message is from ${new Date(messages.at(-1).timestamp).toLocaleString()} (set startOver to true to start from scratch)`)
         scrapeThreads(messages, threads)
-    }
+    })
 }

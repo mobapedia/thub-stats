@@ -1,10 +1,12 @@
 // trade reports: gets every message, then checks that each ✅ is really from the bot
-// paste into the browser console on discord.com. downloads trade_reports_checked.json
+// paste into the browser console on discord.com and choose the current trade_reports_checked.json.
+// stops at the last message in it and downloads the updated file
 {
     const token = "" // your discord token, never share or upload it
     const channel = "1510397210620330223"
     const botId = "1121272356476833793"
-    const stopAt = "1584410695867441337" // id of a message you already have, only gets newer ones. "" = everything. update.py keeps this up to date
+    const recheckDays = 3 // also checks the last few days again, for reports that got confirmed later. 0 = only new messages
+    const fileName = "trade_reports_checked.json"
     const messageDelay = 5000
     const reactionDelay = 1500
     // only to continue after the tab was closed: paste the file contents in place of the []
@@ -67,6 +69,46 @@
     const hideMe = m => { for (const r of m.reactions || []) r.me = r.me_burst = r.burst_me = false; return m }
     const byId = (a, b) => BigInt(a.id) < BigInt(b.id) ? -1 : 1 // ids are too big for normal numbers so they need BigInt
     const idToTime = id => Number(BigInt(id) >> 22n) + 1420070400000
+    // asks for the file you already have, so only newer messages are scraped and then added to it
+    const start = then => {
+        const box = document.createElement("div")
+        box.style.cssText = "position:fixed;top:20px;left:50%;transform:translateX(-50%);z-index:99999;background:#111;color:#eee;padding:16px;border-radius:6px;font:14px sans-serif;display:flex;gap:8px;align-items:center"
+        const button = (text, click) => { const b = document.createElement("button"); b.textContent = text; b.style.cssText = "padding:6px 10px;cursor:pointer"; b.onclick = click; box.append(b) }
+        box.append(fileName)
+        button("Choose the current file", () => {
+            const input = document.createElement("input")
+            input.type = "file"
+            input.accept = ".json"
+            input.onchange = async () => {
+                const file = input.files[0]
+                let known
+                try { known = JSON.parse(await file.text()) } catch {}
+                if (!Array.isArray(known) || !known.length || !known.every(m => m.id && m.channel_id) || !known.every(m => m.channel_id === channel && "legitReaction" in m)) return log(`${file.name} isn't the right file`)
+                box.remove()
+                known.sort(byId)
+                then(known, file.name)
+            }
+            input.click()
+        })
+        button("Scrape everything", () => { box.remove(); then([], fileName) })
+        button("Cancel", () => box.remove())
+        document.body.append(box)
+        log("choose the current " + fileName + " in the box at the top of the page")
+    }
+    // the last message to go back to. messages from the last few days before it are checked again
+    const lastKnown = known => {
+        if (!known.length) return ""
+        const cutoff = Date.parse(known.at(-1).timestamp) - recheckDays * 864e5
+        return known.filter(m => Date.parse(m.timestamp) <= cutoff).at(-1)?.id || ""
+    }
+    const addTo = (known, fresh) => {
+        const all = new Map(known.map(m => [m.id, m]))
+        for (const m of fresh) all.set(m.id, m)
+        log(`${all.size - known.length} new messages, ${fresh.length - all.size + known.length} checked again, ${all.size} in total`)
+        return [...all.values()].sort(byId)
+    }
+
+    let known = [], stopAt = ""
     const hasCheck = m => Boolean(m.reactions?.some(r => r.emoji.name === "✅"))
 
     // part 1: get every message
@@ -88,7 +130,7 @@
                 }
                 if (fresh.length === 0 || fresh.length < data.length) {
                     clearInterval(int)
-                    if (found.size === 0) return log("STOPPED: nothing new")
+                    if (found.size === 0) return log("nothing new, your file is up to date")
                     const messages = [...found.values()].sort(byId) // oldest first
                     log(`PART 1 done in ${time(Date.now() - startedAt)}: ${messages.length} messages, ${duplicates} duplicates removed`)
                     log(`first: ${new Date(messages[0].timestamp).toLocaleString()}, last: ${new Date(messages.at(-1).timestamp).toLocaleString()}`)
@@ -121,7 +163,7 @@
         let i = 0, after = "", reactors = 0, byBot = 0, notByBot = 0, deleted = 0
         startedAt = Date.now()
         log(`PART 2: reactions, ${messages.length} messages: ${alreadyDone} done earlier, ${noReaction} have no ✅, ${todo.length} to check = ~${time(todo.length * reactionDelay)}`)
-        window.unfinishedRun = {messages, results}
+        window.unfinishedRun = {known, messages, results}
         window.stopScript = () => { clearInterval(int); log("stopped, paste the script again in this tab to continue"); save() }
 
         const next = (id, confirmed, extra) => {
@@ -146,7 +188,9 @@
                 log(`PART 2 done in ${time(Date.now() - startedAt)}: ${count(true)}/${messages.length} confirmed by the bot (${(count(true) / messages.length * 100).toFixed(1)}%)`)
                 log(`${count(false)} have a ✅ that isn't from the bot, ${count(null)} have no ✅ or were deleted (${deleted} deleted this run)`)
                 save()
-                download("trade_reports_checked.json", checked)
+                const all = addTo(known, checked)
+                download("trade_reports.json", all.map(({legitReaction, ...m}) => m))
+                download(fileName, all)
                 delete window.unfinishedRun
                 log("all done")
                 return
@@ -176,7 +220,12 @@
         }, reactionDelay)
     }
 
-    if (savedMessages.length) checkReactions(savedMessages, savedResults)
-    else if (window.unfinishedRun) checkReactions(unfinishedRun.messages, [...unfinishedRun.results.values()])
-    else scrape()
+    if (window.unfinishedRun) {
+        known = unfinishedRun.known
+        checkReactions(unfinishedRun.messages, [...unfinishedRun.results.values()])
+    } else start(list => {
+        known = list
+        stopAt = lastKnown(known)
+        savedMessages.length ? checkReactions(savedMessages, savedResults) : scrape()
+    })
 }

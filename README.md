@@ -16,33 +16,33 @@ data from auctions, trade-reports, trade-pitches, and shops in purity trade hub 
  - items that get cheaper in bulk are adjusted for lot size by default, you can turn this off
  - averages leave out mixed lots, fixed price auctions, and anything unconfirmed
 
+**links:** the address bar always has what you're looking at, so just copy it. examples: `#prices/xp-bottle`, `#auctions/1362`, `#shops/shop/dung-deals`, `#rates/sand`, `#trades/lukkez22`
+
+**settings (top right):** theme, use your own data files instead of the ones here, download everything as spreadsheets
+
 **files:**
- - `index.html` is the whole site with the data inside, so it also works offline
+ - `index.html` and `src` are the site. there's nothing to build, it reads the files in `data` when it opens
  - `data/raw` is straight from discord
  - `data/analyzed` is what the llm got from it
  - `data/analyzed/rates.json` is rates from chats and shops, added by hand. the other rates are worked out from the auctions, pitches, and shops
  - `data/analyzed/store_prices.json` is what ranks, perks, and minecraft keys cost in usd
- - `data/csv` is the same thing as spreadsheets
- - `src` is the site's code. run `python build.py` after changing it
+
+to run it yourself, open `index.html` (loads the data from this repo) or run `python -m http.server` in the folder and go to http://localhost:8000 (uses your copy of the data)
 
 ## updating the data
 
-you need python 3.8+ and nothing else
-
-1. open discord in your browser, paste a script from `tools` into the console with your token at the top, and wait for the download
+1. open discord in your browser and paste a script from `tools` into the console with your token at the top
     - `scrape-trade-reports.js` gets trade reports and checks that each ✅ is really from the bot
     - `scrape-auctions.js` gets auctions and their threads
-    - `scrape-trade-pitches.js` gets trade pitches
-2. run `python tools/update.py` with the files you downloaded:
-    ```
-    python tools/update.py trade_reports_checked.json auctions_with_threads.json trade_pitches.json
-    ```
-    this adds the new messages and rebuilds the site. trade reports are done at this point
-3. new auctions and pitches still need an llm. the last step made files in `todo` with the instructions already in them, so give each one to an llm and save its reply as a .json file
-4. run `python tools/update.py` again with the replies
+    - `scrape-trade-pitches.js` gets trade pitches, and also works for shops
+2. choose the current file from `data/raw` when it asks. it scrapes until the last message in that file, adds the new ones, and downloads the full updated file
+3. replace the old file with it. trade reports are done at this point
+4. new auctions and pitches still have to be read by an llm. open `tools/llm.html` on the site (or your own copy), give the files it makes to an llm, add the replies, and put what it downloads in `data/analyzed`
 
-the scripts only get what's new. `stopAt` is the id of the message they stop at, and `update.py` moves it forward each time. it goes back 3 days for trade reports and 7 for auctions, to catch late confirmations and auctions that were still open. set it to `""` to get the whole channel.
+trade reports from the last 3 days and auctions from the last 7 are checked again, to catch late confirmations and auctions that were still going. change `recheckDays` to 0 to only get new messages.
 
-for shops, use `scrape-trade-pitches.js` with the shop's channel id and `stopAt` set to `""`, put the file in `data/raw/shops`, and edit `data/analyzed/shops.json`. there's no script for that part
+shops: choose "scrape everything" for a new shop (and change `channel`), since shops edit their old messages. prices go in `data/analyzed/shops.json` by hand
+
+`auctions_with_threads.json` is too big for github's website, so use git or github desktop
 
 **never share your token or commit it, anyone who has it has your account.** using it in a script is also against discord's tos, so do it at your own risk

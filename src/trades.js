@@ -45,7 +45,7 @@ function rowsOf(id,title,note,items,color){const c=$(id);c.replaceChildren(el("h
 const who=n=>el("button",{className:"link",textContent:n,onclick(){set({person:n});scrollTo({top:0})}})
 
 function inPeriod(r,last){if(S.period==="all")return true;if(S.period[0]==="d")return r.t>last-S.period.slice(1)*864e5;return r.mo===+S.period.slice(1)}
-function draw(){if(!ALL.length||!shown)return;stamp()
+function draw(){if(!ALL.length||!shown)return;setPath("trades",S.person);stamp()
  const last=ALL.at(-1).t,P=S.person,inP=ALL.filter(r=>inPeriod(r,last)),mine=P?inP.filter(r=>r.a===P||r.b===P):inP
  const T=S.which==="c"?mine.filter(r=>r.c):mine,judged=mine.filter(r=>!r.r),ok=judged.filter(r=>r.c)
  const H=Array(24).fill(0);for(const r of T)H[r.h]++
@@ -95,7 +95,7 @@ function tchart(T,keep){cT=T;if(!ch){ch=tvChart($("chart"),{kind:"sum",fmt:mf,va
   legend(h,g){const b=(x,y)=>[x?x+" ":"",el("b",{textContent:y})];if(!h){$("lg").replaceChildren(...b("",(S.heat==="v"?CUR():"Trades")+" per "+GN[g]));return}$("lg").replaceChildren(...b("",when(h,g)),...b("Trades",nf(h.r.length)),...b(CUR(),nf(sum(h.r.map(val)),2)))},
   range(x){$("inv").replaceChildren("On screen",...[["Trades",nf(x.length)],["Ingots",nf(sum(x.map(r=>r.i||0)),0)],["Dollars",usdf(sum(x.map(r=>r.u||0)))],["Traders",nf(new Set(x.flatMap(r=>[r.a,r.b])).size)]].map(([a,c])=>el("span",{},a+" ",el("b",{textContent:c}))))},
   click(h,g){pick=[h,when(h,g)];list(cT)},auto:v=>$("auto").setAttribute("aria-pressed",v)});chartTools($("tools"),ch);$("auto").onclick=()=>{ch.S.auto=true;ch.chart.priceScale("right").applyOptions({autoScale:true});$("auto").setAttribute("aria-pressed","true")}}
- Object.assign(ch.S,{color:S.heat==="v"?"#a98a4a":"#6590b5",view:S.view,group:["auto","m","h"].includes(S.grp)?S.grp:+S.grp});const s=[S.period,S.person,S.tz,S.which,ALL.length].join(),end=ALL.at(-1).x;ch.S.end=end;ch.data(T,end+4*DAY);if(s!==sig||!keep&&!T.length){sig=s;pick=null;const a=T.length?T[0].x:A0,z=T.length?T.at(-1).x:end;ch.show(Math.max(A0-DAY,a-(z-a>40*DAY?7:1)*DAY),z+(z-a>40*DAY?4:1)*DAY)}else ch.refresh()}
+ Object.assign(ch.S,{color:S.heat==="v"?"i":"n",view:S.view,group:["auto","m","h"].includes(S.grp)?S.grp:+S.grp});const s=[S.period,S.person,S.tz,S.which,ALL.length].join(),end=ALL.at(-1).x;ch.S.end=end;ch.data(T,end+4*DAY);if(s!==sig||!keep&&!T.length){sig=s;pick=null;const a=T.length?T[0].x:A0,z=T.length?T.at(-1).x:end;ch.show(Math.max(A0-DAY,a-(z-a>40*DAY?7:1)*DAY),z+(z-a>40*DAY?4:1)*DAY)}else ch.refresh()}
 function list(T){const v=(pick?pick[0].r:T).slice(-200).reverse();$("lt").textContent=pick?"Trades, "+pick[1]:"Recent trades";$("all").hidden=!pick;$("list").replaceChildren(el("thead",{},el("tr",{},...["Time","Reported by","Traded with","Value","Confirmed"].map((h,j)=>el("th",{className:j<3?"l":"",textContent:h})))),el("tbody",{},...v.map(r=>el("tr",{},el("td",{textContent:dName(r.x)+", "+new Date(r.x).toISOString().slice(11,16)}),el("td",{className:"l"},who(r.a)),el("td",{className:"l"},who(r.b)),el("td",{textContent:r.i!=null?nf(r.i,2)+" ingots":r.u!=null?usdf(r.u):"–"}),el("td",{className:r.c?"":"dn",textContent:r.c?r.d!=null?dur(r.d/6e4):"yes":"no"})))))}
 function board(inP){const M=new Map(),g=n=>{if(!M.has(n))M.set(n,{name:n,n:0,i:0,u:0,sz:[],j:0,k:0,p:new Set(),h:Array(24).fill(0)});return M.get(n)}
  for(const r of inP)for(const[n,o]of r.a===r.b?[[r.a,r.b]]:[[r.a,r.b],[r.b,r.a]]){const x=g(n);if(!r.r){x.j++;x.k+=r.c}if(S.which==="c"&&!r.c)continue;x.n++;x.i+=r.i||0;x.u+=r.u||0;if(r.i!=null)x.sz.push(r.i);x.p.add(o);x.h[r.h]++}
@@ -106,7 +106,7 @@ function board(inP){const M=new Map(),g=n=>{if(!M.has(n))M.set(n,{name:n,n:0,i:0
  $("more").hidden=L.length<=S.shown;$("more").textContent=`Show more (${nf(L.length-S.shown)} left)`}
 
 function set(ch){Object.assign(S,ch);sync();draw();try{localStorage.setItem("trading-stats-trades",JSON.stringify({tz:S.tz===local?undefined:S.tz,cur:S.cur,which:S.which,view:S.view}))}catch{}}
-function sync(){if(location.hash==="#trades"&&document.activeElement!==document.getElementById("find"))document.getElementById("find").value=S.person;for(const k of["period","tz","cur","which"])$(k).value=S[k];for(const[i,k]of[["m","heat"],["view","view"],["grp","grp"]])for(const b of $(i).children)b.setAttribute("aria-pressed",b.dataset.v===S[k])}
+function sync(){if(/^#trades\b/.test(location.hash)&&document.activeElement!==document.getElementById("find"))document.getElementById("find").value=S.person;for(const k of["period","tz","cur","which"])$(k).value=S[k];for(const[i,k]of[["m","heat"],["view","view"],["grp","grp"]])for(const b of $(i).children)b.setAttribute("aria-pressed",b.dataset.v===S[k])}
 function load(rows,msg){ALL=rows.sort((x,y)=>x.t-y.t);stamped="";stamp();const cnt=new Map();for(const r of ALL)for(const n of[r.a,r.b])cnt.set(n,(cnt.get(n)||0)+1)
  names=[...cnt].sort((x,y)=>y[1]-x[1]).map(x=>x[0]);$("people").replaceChildren(...names.map(n=>el("option",{value:n})))
  const ms=[...new Set(ALL.map(r=>r.mo))].reverse();$("period").replaceChildren(el("option",{value:"all",textContent:"All time"}),el("option",{value:"d30",textContent:"Last 30 days"}),el("option",{value:"d90",textContent:"Last 90 days"}),...ms.map(m=>el("option",{value:"m"+m,textContent:mName(m,{month:"long",year:"numeric"})})))
@@ -118,6 +118,7 @@ try{const o=JSON.parse(localStorage.getItem("trading-stats-trades"));if(o){if(zo
 for(const k of["period","tz","cur","which"])$(k).onchange=e=>set({[k]:e.target.value})
 window.tradeFind=(x,go)=>{const v=x.trim().toLowerCase(),m=names.find(n=>n.toLowerCase()===v)||go&&v&&(names.find(n=>n.toLowerCase().startsWith(v))||names.find(n=>n.toLowerCase().includes(v)));$("msg").textContent=go&&v&&!m?`No trader called "${x}".`:"";if(go&&m)document.getElementById("find").value=m;if((!v||m)&&(m||"")!==S.person){S.person=m||"";draw()}}
 window.tradePerson=()=>S.person
+ROUTES.trades=n=>{if(n!==S.person&&(!n||names.includes(n)))set({person:n})}
 window.tradeSpan=()=>[ALL[0].t,ALL.at(-1).t]
 $("reset").onclick=()=>{$("msg").textContent="";set({...base});document.getElementById("find").value=""}
 $("seg").onclick=e=>{const m=e.target.dataset.m;if(m)set({heat:m})}
@@ -127,5 +128,5 @@ for(const k of["view","grp"])$(k).onclick=e=>{const v=e.target.dataset.v;if(v){S
 $("all").onclick=()=>{pick=null;list(cT)}
 // drawn the first time the tab opens
 let shown=false;document.addEventListener("view",e=>{if(e.detail==="trades"&&!shown){shown=true;if(ALL.length)draw()}})
-window.tradeState=()=>({...S});window.tradeBoot=d=>{if(d)Object.assign(S,d);load(JSON.parse(document.getElementById("d-trades").textContent))}
+load(DATA.trades.slice())
 }

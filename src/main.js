@@ -1,0 +1,45 @@
+// starts everything: settings first, so a bad data source can always be changed back, then the data, then the tabs
+const slug = name => name.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")
+// each tab adds what to do with the part of the link after its name
+const ROUTES = {}
+// puts what's open in the address bar so it can be shared. replace = don't add a step to the back button
+const setPath = (tab, sub, replace) => {
+    const now = location.hash, next = "#" + tab + (sub === "" || sub == null ? "" : "/" + String(sub).split("/").map(encodeURIComponent).join("/"))
+    if (now === next || now && !now.startsWith("#" + tab)) return
+    history[replace || !now.includes("/") ? "replaceState" : "pushState"](null, "", next)
+}
+
+// hover text
+{
+    const tip = document.getElementById("tip")
+    const show = e => {
+        const target = e.target.closest?.("[data-tip]")
+        if (!target?.dataset.tip) return tip.style.display = "none"
+        tip.textContent = target.dataset.tip
+        tip.style.display = "block"
+        tip.style.left = Math.max(6, Math.min(innerWidth - tip.offsetWidth - 6, e.clientX + 12)) + "px"
+        tip.style.top = (e.clientY - tip.offsetHeight - 10 < 4 ? e.clientY + 18 : e.clientY - tip.offsetHeight - 10) + "px"
+    }
+    document.addEventListener("pointermove", show)
+    document.addEventListener("pointerdown", show)
+}
+
+const addScript = name => new Promise((resolve, reject) => {
+    const script = document.createElement("script")
+    script.src = `src/${name}.js`
+    script.onload = resolve
+    script.onerror = () => reject(new Error(`couldn't load src/${name}.js`))
+    document.body.append(script)
+})
+let DATA
+;(async () => {
+    await addScript("settings")
+    try {
+        DATA = await loadAll()
+        for (const name of ["trades", "shops", "pitches", "rates", "auctions"]) await addScript(name)
+    } catch (e) {
+        console.error(e)
+        const box = document.getElementById("load")
+        if (box) box.textContent = `Something went wrong: ${e.message}.` + (setting("data") || document.querySelector(".fr .own") ? " Check the data source in the settings at the top right." : " Try reloading the page.")
+    }
+})()
