@@ -1,0 +1,710 @@
+﻿shop,type,item,amount,unit,price (ingots),price (USD),per item,per stack,per shulker,note,assumed,bundle only,date
+Sillyteam Incorporated,sells,God Sword,1,item,0.25,,0.25,0.25,6.75,ask for kb1/kb2,,,2026-12-20
+Sillyteam Incorporated,sells,God Sword,1,item,0.5,,0.5,0.5,13.5,pick between kb1/kb2 and fire aspect,,,2026-12-20
+Sillyteam Incorporated,sells,God Pickaxe,1,item,0.25,,0.25,0.25,6.75,silk/fortune,,,2026-12-20
+Sillyteam Incorporated,sells,God Shovel,1,item,0.25,,0.25,0.25,6.75,silk/fortune,,,2026-12-20
+Sillyteam Incorporated,sells,God Axe,1,item,0.5,,0.5,0.5,13.5,silk/fortune,,,2026-12-20
+Sillyteam Incorporated,sells,God Hoe,1,item,0.25,,0.25,0.25,6.75,silk/fortune,,,2026-12-20
+Sillyteam Incorporated,sells,God Armor Set,1,set,1.25,,1.25,1.25,33.75,Thorns III +0.5,,,2026-12-20
+Sillyteam Incorporated,sells,Elytra,1,item,2.5,,2.5,2.5,67.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Turtle Helmet,1,item,1.0,,1.0,1.0,27.0,,,,2026-12-20
+Sillyteam Incorporated,sells,God Crossbow,1,item,0.25,,0.25,0.25,6.75,multishot/piercing,,,2026-12-20
+Sillyteam Incorporated,sells,God Bow,1,item,0.5,,0.5,0.5,13.5,infinity/mending,,,2026-12-20
+Sillyteam Incorporated,sells,God Spear,1,item,0.5,,0.5,0.5,13.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Shears,1,item,0.25,,0.25,0.25,6.75,,,,2026-12-20
+Sillyteam Incorporated,sells,Flint and Steel,1,item,0.25,,0.25,0.25,6.75,,,,2026-12-20
+Sillyteam Incorporated,sells,Fishing Rod,1,item,0.25,,0.25,0.25,6.75,,,,2026-12-20
+Sillyteam Incorporated,sells,Prismarine,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Prismarine Brick,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-20
+Sillyteam Incorporated,sells,Dark Prismarine,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-20
+Sillyteam Incorporated,sells,Sea Lantern,1,shulker,1.5,,0.00087,0.0556,1.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Emerald Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-20
+Sillyteam Incorporated,sells,Redstone Block,1,shulker,1.5,,0.00087,0.0556,1.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Glowstone,1,shulker,3.5,,0.00203,0.1296,3.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Spruce Log,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Oak Log,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Birch Log,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Concrete (any color),1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-20
+Sillyteam Incorporated,sells,Brick Block,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-20
+Sillyteam Incorporated,sells,Ender Pearl,9.0,shulker,1.5,,0.00039,0.0062,0.167,,,,2026-12-20
+Sillyteam Incorporated,sells,Totem of Undying,9.0,shulker,1.0,,0.00412,0.0041,0.111,,,,2026-12-20
+Sillyteam Incorporated,sells,Glass Bottle,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Firework Rocket (level 3),1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-20
+Sillyteam Incorporated,sells,XP Bottle,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-20
+Sillyteam Incorporated,sells,Golden Carrot,1,shulker,0.75,,0.00043,0.0278,0.75,,,,2026-12-20
+Sillyteam Incorporated,sells,Golden Apple,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-20
+Sillyteam Incorporated,sells,Gunpowder,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-20
+Sillyteam Incorporated,sells,Chest,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-20
+Sillyteam Incorporated,sells,Empty Map,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-20
+Sillyteam Incorporated,buys,Elytra,1,item,1.5,,1.5,1.5,40.5,,,,2026-12-20
+Sillyteam Incorporated,buys,Sand,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-20
+Dung Deals,sells,Shulker Shell,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-01
+Dung Deals,sells,Shulker Shell,9,stack,1.5,,0.0026,0.1667,4.5,,,,2026-12-01
+Dung Deals,sells,Shulker Shell,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-01
+Dung Deals,sells,Ender Eye,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-01
+Dung Deals,sells,Ender Eye,9,stack,2.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Dung Deals,sells,Ender Eye,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-01
+Dung Deals,sells,Ghast Tear,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Blaze Rod,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-01
+Dung Deals,sells,Leather,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,String,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Dried Ghast,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-12-01
+Dung Deals,sells,Nautilus Shell,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-12-01
+Dung Deals,sells,Glass Bottle,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Spider Eye,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Sea Pickle,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-01
+Dung Deals,sells,Name Tag,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Dragon Head,1,item,0.5,,0.5,32.0,864.0,"read from the emoji name ""Dragon""",yes,,2026-12-01
+Dung Deals,buys,Elytra,1,item,1.25,,1.25,1.25,33.75,,,,2026-12-01
+Dung Deals,buys,Mace,1,item,7.0,,7.0,7.0,189.0,,,,2026-12-01
+Dung Deals,buys,Sand,1,shulker,0.75,,0.00043,0.0278,0.75,,,,2026-12-01
+Dung Deals,buys,Glass,1,shulker,0.75,,0.00043,0.0278,0.75,,,,2026-12-01
+Dung Deals,sells,Emerald Block,9,stack,2.5,,0.00434,0.2778,7.5,,,,2026-12-01
+Dung Deals,sells,Emerald Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-01
+Dung Deals,sells,Gold Block,9,stack,2.5,,0.00434,0.2778,7.5,,,,2026-12-01
+Dung Deals,sells,Gold Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-01
+Dung Deals,sells,Redstone Block,9,stack,2.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Dung Deals,sells,Redstone Block,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-01
+Dung Deals,sells,Iron Block,9,stack,1.5,,0.0026,0.1667,4.5,,,,2026-12-01
+Dung Deals,sells,Iron Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-01
+Dung Deals,sells,Coal Block,9,stack,1.0,,0.00174,0.1111,3.0,,,,2026-12-01
+Dung Deals,sells,Coal Block,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-01
+Dung Deals,sells,Lapis Block,1,stack,2.0,,0.03125,2.0,54.0,,,,2026-12-01
+Dung Deals,sells,Nether Quartz (item),1,shulker,1.0,,0.00058,0.037,1.0,could mean quartz blocks,yes,,2026-12-01
+Dung Deals,sells,Honey Block,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-12-01
+Dung Deals,sells,Honey Block,1,shulker,6.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Dung Deals,sells,Slime Block,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-12-01
+Dung Deals,sells,Slime Block,1,shulker,6.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Dung Deals,sells,Crying Obsidian,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-01
+Dung Deals,sells,Glowstone,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-01
+Dung Deals,sells,Obsidian,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Bone Block,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Blackstone,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Soul Sand,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Gravel,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Nether Brick,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Logs (mixed),1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-01
+Dung Deals,sells,Bamboo Block,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-01
+Dung Deals,sells,Chest,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-01
+Dung Deals,sells,Wool (assorted),1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Prismarine,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-01
+Dung Deals,sells,Prismarine Brick,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Sea Lantern,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-01
+Dung Deals,sells,Sand,1,shulker,1.5,,0.00087,0.0556,1.5,,,,2026-12-01
+Dung Deals,sells,Glass,1,shulker,1.5,,0.00087,0.0556,1.5,,,,2026-12-01
+Dung Deals,sells,God Armor Set,1,set,1.5,,1.5,1.5,40.5,Max,,,2026-12-01
+Dung Deals,sells,God Armor Set,1,set,1.25,,1.25,1.25,33.75,PvP,,,2026-12-01
+Dung Deals,sells,God Sword,1,item,1.0,,1.0,1.0,27.0,,,,2026-12-01
+Dung Deals,sells,God Spear,1,item,0.75,,0.75,0.75,20.25,,,,2026-12-01
+Dung Deals,sells,God Axe,1,item,0.75,,0.75,0.75,20.25,,,,2026-12-01
+Dung Deals,sells,God Pickaxe,1,item,0.5,,0.5,0.5,13.5,,,,2026-12-01
+Dung Deals,sells,God Shovel,1,item,0.5,,0.5,0.5,13.5,,,,2026-12-01
+Dung Deals,sells,God Crossbow,1,item,0.75,,0.75,0.75,20.25,,,,2026-12-01
+Dung Deals,sells,God Bow,1,item,0.75,,0.75,0.75,20.25,,,,2026-12-01
+Dung Deals,sells,Mace,1,item,12.0,,12.0,12.0,324.0,,,,2026-12-01
+Dung Deals,sells,Elytra,1,item,2.5,,2.5,2.5,67.5,,,,2026-12-01
+Dung Deals,sells,Elytra,1,shulker,54.0,,2.0,2.0,54.0,,,,2026-12-01
+Dung Deals,sells,Trident,1,item,4.0,,4.0,4.0,108.0,,,,2026-12-01
+Dung Deals,sells,Turtle Helmet,1,item,2.0,,2.0,2.0,54.0,,,,2026-12-01
+Dung Deals,sells,Netherite Upgrade Template,1,item,0.5,,0.5,32.0,864.0,,,,2026-12-01
+Dung Deals,sells,Armor Trim,1,item,0.5,,0.5,32.0,864.0,,,,2026-12-01
+Dung Deals,sells,Armor Trim Set (all 18),1,item,7.5,,7.5,7.5,202.5,,,,2026-12-01
+Dung Deals,sells,Enchanted Book (unspecified),1,shulker,1.0,,0.03704,0.037,1.0,,,,2026-12-01
+Dung Deals,sells,Book: Swift Sneak III,1,item,4.0,,4.0,4.0,108.0,,,,2026-12-01
+Dung Deals,sells,Book: Soul Speed III,1,item,0.5,,0.5,0.5,13.5,,,,2026-12-01
+Dung Deals,sells,Totem of Undying,1,shulker,0.25,,0.00926,0.0093,0.25,,,,2026-12-01
+Dung Deals,sells,Totem of Undying,5.0,shulker,1.0,,0.00741,0.0074,0.2,,,,2026-12-01
+Dung Deals,sells,End Crystal,1,stack,0.75,,0.01172,0.75,20.25,,,,2026-12-01
+Dung Deals,sells,End Crystal,9,stack,4.0,,0.00694,0.4444,12.0,,,,2026-12-01
+Dung Deals,sells,End Crystal,1,shulker,9.0,,0.00521,0.3333,9.0,,,,2026-12-01
+Dung Deals,sells,Respawn Anchor,1,stack,2.0,,0.03125,2.0,54.0,,,,2026-12-01
+Dung Deals,sells,Respawn Anchor,9,stack,16.0,,0.02778,1.7778,48.0,,,,2026-12-01
+Dung Deals,sells,Respawn Anchor,1,shulker,35.0,,0.02025,1.2963,35.0,,,,2026-12-01
+Dung Deals,sells,XP Bottle,9,stack,2.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Dung Deals,sells,XP Bottle,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-01
+Dung Deals,sells,Golden Apple,9,stack,2.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Dung Deals,sells,Golden Apple,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-01
+Dung Deals,sells,Ender Pearl,1,shulker,0.5,,0.00116,0.0185,0.5,,,,2026-12-01
+Dung Deals,sells,Ender Pearl,9.0,shulker,4.0,,0.00103,0.0165,0.444,,,,2026-12-01
+Dung Deals,sells,Wither Skeleton Skull,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-01
+Dung Deals,sells,Wither Skeleton Skull,9,stack,2.5,,0.00434,0.2778,7.5,,,,2026-12-01
+Dung Deals,sells,Wither Skeleton Skull,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-01
+Dung Deals,sells,TNT,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-01
+Dung Deals,sells,TNT,9,stack,4.0,,0.00694,0.4444,12.0,,,,2026-12-01
+Dung Deals,sells,TNT,1,shulker,8.0,,0.00463,0.2963,8.0,,,,2026-12-01
+Dung Deals,sells,Firework Rocket (level 1),1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-16
+Dung Deals,sells,Firework Rocket (level 3),1,shulker,0.75,,0.00043,0.0278,0.75,,,,2026-12-16
+Dung Deals,sells,Gunpowder,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-16
+Dung Deals,sells,Gunpowder,9.0,shulker,4.0,,0.00026,0.0165,0.444,,,,2026-12-16
+Dung Deals,sells,Sugar Cane,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-16
+Dung Deals,sells,Sugar Cane,9.0,shulker,4.0,,0.00026,0.0165,0.444,,,,2026-12-16
+Dung Deals,sells,Golden Carrot,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-16
+Dung Deals,sells,Nether Star,1,item,0.5,,0.5,32.0,864.0,,,,2026-12-16
+Dung Deals,sells,Nether Star,4.0,item,1.0,,0.25,16.0,432.0,,,,2026-12-16
+Dung Deals,sells,Ender Chest,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-12-16
+Dung Deals,sells,Ender Chest,1,shulker,12.0,,0.00694,0.4444,12.0,,,,2026-12-16
+Alt's Block Market,sells,Totem of Undying,1,shulker,0.5,,0.01852,0.0185,0.5,,,,2026-12-10
+Alt's Block Market,sells,Totem of Undying,9,shulker,4.0,,0.01646,0.0165,0.444,,,,2026-12-10
+Alt's Block Market,sells,Totem of Undying,27,shulker,12.0,,0.01646,0.0165,0.444,,,,2026-12-10
+Alt's Block Market,sells,Totem of Undying,54,shulker,20.0,,0.01372,0.0137,0.37,,,,2026-12-10
+Alt's Block Market,sells,XP Bottle,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-10
+Alt's Block Market,sells,God Armor Set,1,set,1.5,,1.5,1.5,40.5,,,,2026-12-10
+Alt's Block Market,sells,Elytra,1,item,2.5,,2.5,2.5,67.5,,,,2026-12-10
+Alt's Block Market,sells,God Sword,1,item,0.75,,0.75,0.75,20.25,,,,2026-12-10
+Alt's Block Market,sells,God Pickaxe,1,item,0.5,,0.5,0.5,13.5,,,,2026-12-10
+Alt's Block Market,sells,God Shovel,1,item,0.5,,0.5,0.5,13.5,,,,2026-12-10
+Alt's Block Market,sells,God Axe,1,item,0.5,,0.5,0.5,13.5,,,,2026-12-10
+Alt's Block Market,sells,God Hoe,1,item,0.5,,0.5,0.5,13.5,,,,2026-12-10
+Alt's Block Market,sells,God Bow,1,item,0.75,,0.75,0.75,20.25,,,,2026-12-10
+Alt's Block Market,sells,God Crossbow,1,item,0.75,,0.75,0.75,20.25,,,,2026-12-10
+Alt's Block Market,sells,Trident,1,item,4.0,,4.0,4.0,108.0,,,,2026-12-10
+Alt's Block Market,sells,End Crystal,1,stack,0.75,,0.01172,0.75,20.25,,,,2026-12-10
+Alt's Block Market,sells,End Crystal,1,shulker,10.0,,0.00579,0.3704,10.0,,,,2026-12-10
+Alt's Block Market,sells,Respawn Anchor,1,stack,2.0,,0.03125,2.0,54.0,,,,2026-12-10
+Alt's Block Market,sells,Obsidian,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-10
+Alt's Block Market,sells,Golden Apple,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-10
+Alt's Block Market,sells,Golden Apple,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-10
+Alt's Block Market,sells,Ender Pearl,1,shulker,0.5,,0.00116,0.0185,0.5,,,,2026-12-10
+Alt's Block Market,sells,Ender Pearl,9,shulker,4.0,,0.00103,0.0165,0.444,,,,2026-12-10
+Alt's Block Market,sells,Ender Pearl,27,shulker,12.0,,0.00103,0.0165,0.444,,,,2026-12-10
+Alt's Block Market,sells,Ender Pearl,54,shulker,20.0,,0.00086,0.0137,0.37,,,,2026-12-10
+Alt's Block Market,sells,Golden Carrot,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-06
+Alt's Block Market,sells,Firework Rocket (level 1),1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-06
+Alt's Block Market,sells,Firework Rocket (level 3),1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-06
+Alt's Block Market,sells,Ender Eye,1,shulker,4.5,,0.0026,0.1667,4.5,,,,2026-12-06
+Alt's Block Market,sells,Nether Quartz (item),1,shulker,1.0,,0.00058,0.037,1.0,could mean quartz blocks,yes,,2026-12-06
+Alt's Block Market,sells,Wither Rose,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-06
+Alt's Block Market,sells,Name Tag,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-06
+Alt's Block Market,sells,Armor Trim,1,item,1.0,,1.0,64.0,1728.0,,,,2026-12-06
+Alt's Block Market,sells,Netherite Upgrade Template,1,item,1.0,,1.0,64.0,1728.0,,,,2026-12-06
+Alt's Block Market,sells,Shulker Shell,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-10
+Alt's Block Market,sells,Shulker Shell,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-10
+Alt's Block Market,sells,Blaze Rod,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-10
+Alt's Block Market,sells,Blaze Rod,9,shulker,14.0,,0.0009,0.0576,1.556,,,,2026-12-10
+Alt's Block Market,sells,Ghast Tear,1,shulker,1.25,,0.00072,0.0463,1.25,,,,2026-12-10
+Alt's Block Market,sells,Ghast Tear,9,shulker,12.5,,0.0008,0.0514,1.389,,,,2026-12-10
+Alt's Block Market,sells,Wither Skeleton Skull,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-10
+Alt's Block Market,sells,Wither Skeleton Skull,1,shulker,8.0,,0.00463,0.2963,8.0,,,,2026-12-10
+Alt's Block Market,sells,Gunpowder,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-10
+Alt's Block Market,sells,Gunpowder,9,shulker,4.0,,0.00026,0.0165,0.444,,,,2026-12-10
+Alt's Block Market,sells,Gunpowder,27,shulker,10.0,,0.00021,0.0137,0.37,,,,2026-12-10
+Alt's Block Market,sells,Nether Star,6.0,item,1.0,,0.16667,10.6667,288.0,,,,2026-12-10
+Alt's Block Market,sells,Nether Star,16.0,item,2.0,,0.125,8.0,216.0,,,,2026-12-10
+Alt's Block Market,sells,Nether Star,1,stack,7.0,,0.10938,7.0,189.0,,,,2026-12-10
+Alt's Block Market,sells,Ender Chest,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-12-06
+Alt's Block Market,sells,Emerald Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-06
+Alt's Block Market,sells,Emerald Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-06
+Alt's Block Market,sells,Gold Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-06
+Alt's Block Market,sells,Gold Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-06
+Alt's Block Market,sells,Iron Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-06
+Alt's Block Market,sells,Iron Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-06
+Alt's Block Market,sells,Coal Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-06
+Alt's Block Market,sells,Coal Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-06
+Alt's Block Market,sells,Redstone Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-06
+Alt's Block Market,sells,Redstone Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-06
+Alt's Block Market,sells,TNT,1,shulker,8.0,,0.00463,0.2963,8.0,,,,2026-12-06
+Alt's Block Market,sells,Glowstone,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-06
+Alt's Block Market,sells,Glowstone,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-06
+Alt's Block Market,sells,Bone Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-06
+Alt's Block Market,sells,Honey Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-06
+Alt's Block Market,sells,Honey Block,1,shulker,8.0,,0.00463,0.2963,8.0,,,,2026-12-06
+Alt's Block Market,sells,Slime Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-06
+Alt's Block Market,sells,Slime Block,1,shulker,8.0,,0.00463,0.2963,8.0,,,,2026-12-06
+The Grocery Store,sells,Emerald Block,1,shulker,4.5,,0.0026,0.1667,4.5,,,,2026-07-20
+The Grocery Store,sells,Elytra,1,item,2.0,,2.0,2.0,54.0,"only with sugar cane and gunpowder, a trident or a mace",,yes,2026-06-22
+The Grocery Store,sells,Mace,1,item,14.0,,14.0,14.0,378.0,Density V,,,2026-06-22
+The Grocery Store,sells,XP Bottle,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-13
+The Grocery Store,sells,Golden Apple,1,shulker,3.5,,0.00203,0.1296,3.5,,,,2026-12-13
+The Grocery Store,sells,Golden Carrot,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-13
+The Grocery Store,sells,Ender Pearl,1,shulker,0.5,,0.00116,0.0185,0.5,,,,2026-12-13
+The Grocery Store,sells,Totem of Undying,8.0,shulker,1.0,,0.00463,0.0046,0.125,,,,2026-12-13
+The Grocery Store,sells,Paper and Gunpowder,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-13
+The Grocery Store,sells,Torchflower or Pitcher Plant,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-12-13
+The Grocery Store,sells,God Pickaxe,1,shulker,6.5,,0.24074,0.2407,6.5,Silk Touch,,,2026-12-13
+The Grocery Store,sells,Trident,1,item,4.0,,4.0,4.0,108.0,Riptide III or Channeling,,,2026-12-13
+The Grocery Store,sells,Elytra,1,item,2.5,,2.5,2.5,67.5,,,,2026-12-13
+The Grocery Store,sells,Glass,1,shulker,1.5,,0.00087,0.0556,1.5,,,,2026-12-13
+The Grocery Store,sells,Redstone Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-13
+The Grocery Store,sells,Moss Carpet,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-13
+The Grocery Store,sells,Moss Block,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-13
+The Grocery Store,sells,Azalea,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-13
+The Grocery Store,sells,Flowering Azalea,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-13
+Purity Shop,sells,God Pickaxe,1,item,0.5,0.1,0.5,0.5,13.5,,,,2026-12-21
+Purity Shop,sells,God Axe,1,item,0.5,0.1,0.5,0.5,13.5,,,,2026-12-21
+Purity Shop,sells,God Shovel,1,item,0.5,0.1,0.5,0.5,13.5,,,,2026-12-21
+Purity Shop,sells,God Hoe,1,item,0.5,0.1,0.5,0.5,13.5,,,,2026-12-21
+Purity Shop,sells,Netherite God Pickaxe,1,item,1.75,0.35,1.75,1.75,47.25,,,,2026-12-21
+Purity Shop,sells,Netherite God Axe,1,item,1.75,0.35,1.75,1.75,47.25,,,,2026-12-21
+Purity Shop,sells,Netherite God Shovel,1,item,1.75,0.35,1.75,1.75,47.25,,,,2026-12-21
+Purity Shop,sells,Netherite God Hoe,1,item,1.75,0.35,1.75,1.75,47.25,,,,2026-12-21
+Purity Shop,sells,God Sword,1,item,0.75,0.15,0.75,0.75,20.25,,,,2026-12-21
+Purity Shop,sells,God Spear,1,item,0.75,0.15,0.75,0.75,20.25,,,,2026-12-21
+Purity Shop,sells,Netherite God Sword,1,item,2.0,0.4,2.0,2.0,54.0,,,,2026-12-21
+Purity Shop,sells,Netherite God Spear,1,item,2.0,0.4,2.0,2.0,54.0,,,,2026-12-21
+Purity Shop,sells,God Armor Set,1,set,1.25,0.25,1.25,1.25,33.75,,,,2026-12-21
+Purity Shop,sells,Netherite God Armor Set,1,set,5.5,1.1,5.5,5.5,148.5,,,,2026-12-21
+Purity Shop,sells,Armor Trim,1,item,1.0,0.2,1.0,64.0,1728.0,,,,2026-12-04
+Purity Shop,sells,Netherite Upgrade Template,1,item,1.0,0.2,1.0,64.0,1728.0,,,,2026-12-04
+Purity Shop,sells,Book: Soul Speed III,1,item,1.0,0.2,1.0,1.0,27.0,,,,2026-12-04
+Purity Shop,sells,Book: Swift Sneak III,1,item,4.0,0.8,4.0,4.0,108.0,,,,2026-12-04
+Purity Shop,sells,Elytra,1,item,2.0,0.4,2.0,2.0,54.0,,,,2026-12-04
+Purity Shop,sells,Slow Falling Arrow,1,stack,0.5,0.1,0.00781,0.5,13.5,,,,2026-12-06
+Purity Shop,sells,Weakness Arrow,1,stack,0.5,0.1,0.00781,0.5,13.5,,,,2026-12-06
+Purity Shop,sells,Harming Arrow II,1,stack,0.5,0.1,0.00781,0.5,13.5,,,,2026-12-06
+Purity Shop,sells,Slow Falling Arrow,1,shulker,8.0,1.6,0.00463,0.2963,8.0,,,,2026-12-06
+Purity Shop,sells,Weakness Arrow,1,shulker,8.0,1.6,0.00463,0.2963,8.0,,,,2026-12-06
+Purity Shop,sells,Harming Arrow II,1,shulker,8.0,1.6,0.00463,0.2963,8.0,,,,2026-12-06
+Purity Shop,sells,XP Bottle,1,shulker,4.0,0.8,0.00231,0.1481,4.0,,,,2026-12-06
+Purity Shop,sells,Sculk,1,shulker,1.0,0.2,0.00058,0.037,1.0,,,,2026-12-06
+Purity Shop,sells,Totem of Undying,1,shulker,0.25,0.05,0.00926,0.0093,0.25,,,,2026-12-06
+Purity Shop,sells,Totem of Undying,9.0,shulker,1.5,0.3,0.00617,0.0062,0.167,,,,2026-12-06
+Purity Shop,sells,Golden Apple,1,stack,0.5,0.1,0.00781,0.5,13.5,,,,2026-12-06
+Purity Shop,sells,Golden Apple,1,shulker,4.0,0.8,0.00231,0.1481,4.0,,,,2026-12-06
+Purity Shop,sells,Respawn Anchor,1,stack,1.5,0.3,0.02344,1.5,40.5,,,,2026-12-06
+Purity Shop,sells,Respawn Anchor,1,shulker,32.0,6.4,0.01852,1.1852,32.0,,,,2026-12-06
+Purity Shop,sells,End Crystal,1,stack,0.5,0.1,0.00781,0.5,13.5,,,,2026-12-06
+Purity Shop,sells,End Crystal,1,shulker,8.5,1.7,0.00492,0.3148,8.5,,,,2026-12-06
+Purity Shop,sells,TNT,1,shulker,7.0,1.4,0.00405,0.2593,7.0,,,,2026-12-04
+Purity Shop,sells,Ender Chest,1,stack,1.0,0.2,0.01562,1.0,27.0,,,,2026-12-04
+Purity Shop,sells,Ender Chest,1,shulker,10.0,2.0,0.00579,0.3704,10.0,,,,2026-12-04
+Purity Shop,sells,Obsidian,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Obsidian,1,shulker,0.75,0.15,0.00043,0.0278,0.75,,,,2026-12-04
+Purity Shop,sells,Obsidian,9.0,shulker,7.75,1.55,0.0005,0.0319,0.861,,,,2026-12-04
+Purity Shop,sells,Obsidian,27.0,shulker,18.0,3.6,0.00039,0.0247,0.667,,,,2026-12-04
+Purity Shop,sells,Obsidian,54.0,shulker,33.0,6.6,0.00035,0.0226,0.611,,,,2026-12-04
+Purity Shop,sells,Ender Pearl,1,shulker,1.0,0.2,0.00231,0.037,1.0,,,,2026-12-04
+Purity Shop,sells,Ender Pearl,9.0,shulker,4.0,0.8,0.00103,0.0165,0.444,,,,2026-12-04
+Purity Shop,sells,Ender Pearl,27.0,shulker,12.0,2.4,0.00103,0.0165,0.444,,,,2026-12-04
+Purity Shop,sells,Ender Pearl,54.0,shulker,20.0,4.0,0.00086,0.0137,0.37,,,,2026-12-04
+Purity Shop,sells,Golden Carrot,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Golden Carrot,1,shulker,0.75,0.15,0.00043,0.0278,0.75,,,,2026-12-04
+Purity Shop,sells,Firework Rocket (level 1),1,shulker,0.25,0.05,0.00014,0.0093,0.25,,,,2026-12-04
+Purity Shop,sells,Firework Rocket (level 3),1,shulker,0.5,0.1,0.00029,0.0185,0.5,,,,2026-12-04
+Purity Shop,sells,Emerald Block,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Emerald Block,1,shulker,4.0,0.8,0.00231,0.1481,4.0,,,,2026-12-04
+Purity Shop,sells,Sand,1,shulker,1.25,0.25,0.00072,0.0463,1.25,,,,2026-12-04
+Purity Shop,sells,Glass,1,shulker,1.25,0.3,0.00072,0.0463,1.25,,,,2026-12-04
+Purity Shop,sells,Bamboo Planks,1,shulker,0.5,0.1,0.00029,0.0185,0.5,,,,2026-12-04
+Purity Shop,sells,Leather,1,shulker,0.75,0.15,0.00043,0.0278,0.75,,,,2026-12-04
+Purity Shop,sells,Blackstone,1,shulker,0.75,0.15,0.00043,0.0278,0.75,,,,2026-12-04
+Purity Shop,sells,Soul Sand,1,shulker,0.75,0.15,0.00043,0.0278,0.75,,,,2026-12-04
+Purity Shop,sells,Gravel,1,shulker,0.75,0.15,0.00043,0.0278,0.75,,,,2026-12-04
+Purity Shop,sells,Quartz Block,1,shulker,3.5,0.7,0.00203,0.1296,3.5,,,,2026-12-04
+Purity Shop,sells,Glowstone,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Glowstone,1,shulker,3.5,0.7,0.00203,0.1296,3.5,,,,2026-12-04
+Purity Shop,sells,Bone Block,1,shulker,0.75,0.15,0.00043,0.0278,0.75,,,,2026-12-04
+Purity Shop,sells,Crying Obsidian,1,shulker,3.5,0.7,0.00203,0.1296,3.5,,,,2026-12-04
+Purity Shop,sells,Pointed Dripstone,1,shulker,1.0,0.2,0.00058,0.037,1.0,,,,2026-12-04
+Purity Shop,sells,Redstone Block,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Redstone Block,1,shulker,2.75,0.55,0.00159,0.1019,2.75,,,,2026-12-04
+Purity Shop,sells,Iron Block,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Iron Block,1,shulker,4.0,0.8,0.00231,0.1481,4.0,,,,2026-12-04
+Purity Shop,sells,Gold Block,1,stack,0.5,0.1,0.00781,0.5,13.5,,,,2026-12-04
+Purity Shop,sells,Gold Block,1,shulker,5.0,1.0,0.00289,0.1852,5.0,,,,2026-12-04
+Purity Shop,sells,Shulker Shell,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Shulker Shell,1,shulker,2.5,0.5,0.00145,0.0926,2.5,,,,2026-12-04
+Purity Shop,sells,Shulker Shell,9.0,shulker,19.0,3.8,0.00122,0.0782,2.111,,,,2026-12-04
+Purity Shop,sells,Chest,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Chest,1,shulker,1.75,0.35,0.00101,0.0648,1.75,,,,2026-12-04
+Purity Shop,sells,Chest,9.0,shulker,14.0,2.8,0.0009,0.0576,1.556,,,,2026-12-04
+Purity Shop,sells,Gunpowder,1,shulker,0.5,0.1,0.00029,0.0185,0.5,,,,2026-12-04
+Purity Shop,sells,Gunpowder,9.0,shulker,3.75,0.75,0.00024,0.0154,0.417,,,,2026-12-04
+Purity Shop,sells,Gunpowder,27.0,shulker,9.0,1.8,0.00019,0.0123,0.333,,,,2026-12-04
+Purity Shop,sells,Gunpowder,54.0,shulker,17.0,3.4,0.00018,0.0117,0.315,,,,2026-12-04
+Purity Shop,sells,Sugar Cane,1,shulker,0.5,0.1,0.00029,0.0185,0.5,,,,2026-12-04
+Purity Shop,sells,Sugar Cane,9.0,shulker,3.75,0.75,0.00024,0.0154,0.417,,,,2026-12-04
+Purity Shop,sells,Sugar Cane,27.0,shulker,9.0,1.8,0.00019,0.0123,0.333,,,,2026-12-04
+Purity Shop,sells,Sugar Cane,54.0,shulker,17.0,3.4,0.00018,0.0117,0.315,,,,2026-12-04
+Purity Shop,sells,String,1,shulker,1.0,0.2,0.00058,0.037,1.0,,,,2026-12-04
+Purity Shop,sells,Slime Block,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Honey Block,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Slime Block,1,shulker,5.0,1.0,0.00289,0.1852,5.0,,,,2026-12-04
+Purity Shop,sells,Honey Block,1,shulker,5.0,1.0,0.00289,0.1852,5.0,,,,2026-12-04
+Purity Shop,sells,Name Tag,1,stack,0.5,0.1,0.00781,0.5,13.5,,,,2026-12-04
+Purity Shop,sells,Name Tag,1,shulker,12.0,2.4,0.00694,0.4444,12.0,,,,2026-12-04
+Purity Shop,sells,Ghast Tear,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Ghast Tear,1,shulker,1.0,0.2,0.00058,0.037,1.0,,,,2026-12-04
+Purity Shop,sells,Ghast Tear,9.0,shulker,7.5,1.5,0.00048,0.0309,0.833,,,,2026-12-04
+Purity Shop,sells,Ghast Tear,27.0,shulker,19.0,3.8,0.00041,0.0261,0.704,,,,2026-12-04
+Purity Shop,sells,Ghast Tear,54.0,shulker,32.0,6.4,0.00034,0.0219,0.593,,,,2026-12-04
+Purity Shop,sells,Ominous Bottle V,1,stack,0.75,0.15,0.01172,0.75,20.25,,,,2026-12-04
+Purity Shop,sells,Ominous Bottle V,1,shulker,10.0,2.0,0.00579,0.3704,10.0,,,,2026-12-04
+Purity Shop,sells,Amethyst Shard,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Amethyst Shard,1,shulker,3.0,0.6,0.00174,0.1111,3.0,,,,2026-12-04
+Purity Shop,sells,Melon,1,shulker,0.25,0.05,0.00014,0.0093,0.25,,,,2026-12-04
+Purity Shop,sells,Pumpkin,1,shulker,0.25,0.05,0.00014,0.0093,0.25,,,,2026-12-04
+Purity Shop,sells,Wither Skeleton Skull,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Wither Skeleton Skull,1,shulker,4.5,0.9,0.0026,0.1667,4.5,,,,2026-12-04
+Purity Shop,sells,Ender Eye,1,stack,0.25,0.05,0.00391,0.25,6.75,,,,2026-12-04
+Purity Shop,sells,Ender Eye,1,shulker,3.75,0.75,0.00217,0.1389,3.75,,,,2026-12-04
+Purity Shop,sells,Ender Eye,9.0,shulker,32.0,6.4,0.00206,0.1317,3.556,,,,2026-12-04
+Purity Shop,sells,Blaze Rod,1,shulker,1.5,0.2,0.00087,0.0556,1.5,,,,2026-12-04
+Purity Shop,sells,Blaze Rod,9.0,shulker,12.0,2.4,0.00077,0.0494,1.333,,,,2026-12-04
+Purity Shop,sells,Blaze Rod,27.0,shulker,32.0,6.4,0.00069,0.0439,1.185,,,,2026-12-04
+Purity Shop,sells,Blaze Rod,54.0,shulker,60.0,12.0,0.00064,0.0412,1.111,,,,2026-12-04
+AF Shop,buys,Elytra,1,item,1.5,,1.5,1.5,40.5,,,,2026-11-19
+AF Shop,buys,Sand,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-11-19
+AF Shop,buys,Mace,1,item,8.0,,8.0,8.0,216.0,,,,2026-11-19
+AF Shop,sells,Netherite Upgrade Template,1,item,1.0,,1.0,64.0,1728.0,,,,2026-05-31
+AF Shop,sells,Armor Trim,1,item,1.0,,1.0,64.0,1728.0,,,,2026-05-31
+AF Shop,sells,Book: Soul Speed III,1,item,2.0,,2.0,2.0,54.0,,,,2026-05-31
+AF Shop,sells,Book: Swift Sneak III,1,item,4.0,,4.0,4.0,108.0,,,,2026-05-31
+AF Shop,sells,Elytra,1,item,3.0,,3.0,3.0,81.0,,,,2026-05-31
+AF Shop,sells,God Bow,1,item,0.75,,0.75,0.75,20.25,,,,2026-05-31
+AF Shop,sells,Trident,1,item,4.0,,4.0,4.0,108.0,,,,2026-05-31
+AF Shop,sells,God Armor Set,1,set,1.5,,1.5,1.5,40.5,,,,2026-05-31
+AF Shop,sells,God Armor Set,1,shulker,35.0,,1.2963,1.2963,35.0,,,,2026-05-31
+AF Shop,sells,Netherite God Armor Set,1,set,6.0,,6.0,6.0,162.0,,,,2026-05-31
+AF Shop,sells,Netherite God Armor Set,1,shulker,150.0,,5.55556,5.5556,150.0,,,,2026-05-31
+AF Shop,sells,God Sword,1,item,1.0,,1.0,1.0,27.0,,,,2026-05-31
+AF Shop,sells,God Spear,1,item,1.0,,1.0,1.0,27.0,,,,2026-05-31
+AF Shop,sells,God Sword,1,shulker,16.0,,0.59259,0.5926,16.0,listed without a shulker icon,yes,,2026-05-31
+AF Shop,sells,God Spear,1,shulker,16.0,,0.59259,0.5926,16.0,listed without a shulker icon,yes,,2026-05-31
+AF Shop,sells,Netherite God Sword,1,item,2.0,,2.0,2.0,54.0,,,,2026-05-31
+AF Shop,sells,Netherite God Spear,1,item,2.0,,2.0,2.0,54.0,,,,2026-05-31
+AF Shop,sells,Netherite God Sword,1,shulker,54.0,,2.0,2.0,54.0,,,,2026-05-31
+AF Shop,sells,Netherite God Spear,1,shulker,54.0,,2.0,2.0,54.0,,,,2026-05-31
+AF Shop,sells,God Pickaxe,1,item,0.5,,0.5,0.5,13.5,,,,2026-05-31
+AF Shop,sells,God Axe,1,item,0.5,,0.5,0.5,13.5,,,,2026-05-31
+AF Shop,sells,God Shovel,1,item,0.5,,0.5,0.5,13.5,,,,2026-05-31
+AF Shop,sells,God Hoe,1,item,0.5,,0.5,0.5,13.5,,,,2026-05-31
+AF Shop,sells,God Pickaxe,1,shulker,12.0,,0.44444,0.4444,12.0,,,,2026-05-31
+AF Shop,sells,God Axe,1,shulker,12.0,,0.44444,0.4444,12.0,,,,2026-05-31
+AF Shop,sells,God Shovel,1,shulker,12.0,,0.44444,0.4444,12.0,,,,2026-05-31
+AF Shop,sells,God Hoe,1,shulker,12.0,,0.44444,0.4444,12.0,,,,2026-05-31
+AF Shop,sells,Netherite God Pickaxe,1,item,1.75,,1.75,1.75,47.25,,,,2026-05-31
+AF Shop,sells,Netherite God Axe,1,item,1.75,,1.75,1.75,47.25,,,,2026-05-31
+AF Shop,sells,Netherite God Shovel,1,item,1.75,,1.75,1.75,47.25,,,,2026-05-31
+AF Shop,sells,Netherite God Hoe,1,item,1.75,,1.75,1.75,47.25,,,,2026-05-31
+AF Shop,sells,Netherite God Pickaxe,1,shulker,45.0,,1.66667,1.6667,45.0,,,,2026-05-31
+AF Shop,sells,Netherite God Axe,1,shulker,45.0,,1.66667,1.6667,45.0,,,,2026-05-31
+AF Shop,sells,Netherite God Shovel,1,shulker,45.0,,1.66667,1.6667,45.0,,,,2026-05-31
+AF Shop,sells,Netherite God Hoe,1,shulker,45.0,,1.66667,1.6667,45.0,,,,2026-05-31
+AF Shop,sells,XP Bottle,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-05-31
+AF Shop,sells,Firework Rocket (level 1),1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-05-31
+AF Shop,sells,Firework Rocket (level 3),1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-05-31
+AF Shop,sells,TNT,1,shulker,8.0,,0.00463,0.2963,8.0,,,,2026-05-31
+AF Shop,sells,Ender Chest,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-05-31
+AF Shop,sells,Ender Chest,1,shulker,12.0,,0.00694,0.4444,12.0,,,,2026-05-31
+AF Shop,sells,Totem of Undying,1,shulker,0.5,,0.01852,0.0185,0.5,,,,2026-05-31
+AF Shop,sells,Totem of Undying,9.0,shulker,4.0,,0.01646,0.0165,0.444,,,,2026-05-31
+AF Shop,sells,Totem of Undying,27.0,shulker,12.0,,0.01646,0.0165,0.444,,,,2026-05-31
+AF Shop,sells,Totem of Undying,54.0,shulker,20.0,,0.01372,0.0137,0.37,,,,2026-05-31
+AF Shop,sells,Ender Pearl,1,shulker,0.5,,0.00116,0.0185,0.5,,,,2026-05-31
+AF Shop,sells,Ender Pearl,9.0,shulker,4.0,,0.00103,0.0165,0.444,,,,2026-05-31
+AF Shop,sells,Ender Pearl,27.0,shulker,12.0,,0.00103,0.0165,0.444,,,,2026-05-31
+AF Shop,sells,Ender Pearl,54.0,shulker,20.0,,0.00086,0.0137,0.37,,,,2026-05-31
+AF Shop,sells,Obsidian,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-05-31
+AF Shop,sells,Obsidian,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Obsidian,9.0,shulker,8.0,,0.00051,0.0329,0.889,,,,2026-05-31
+AF Shop,sells,Obsidian,27.0,shulker,20.0,,0.00043,0.0274,0.741,,,,2026-05-31
+AF Shop,sells,Obsidian,54.0,shulker,35.0,,0.00038,0.024,0.648,,,,2026-05-31
+AF Shop,sells,Golden Carrot,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-05-31
+AF Shop,sells,Golden Carrot,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Golden Apple,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-05-31
+AF Shop,sells,Golden Apple,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-05-31
+AF Shop,sells,End Crystal,1,stack,0.75,,0.01172,0.75,20.25,,,,2026-05-31
+AF Shop,sells,End Crystal,1,shulker,10.0,,0.00579,0.3704,10.0,,,,2026-05-31
+AF Shop,sells,Respawn Anchor,1,stack,2.0,,0.03125,2.0,54.0,,,,2026-05-31
+AF Shop,sells,Respawn Anchor,1,shulker,35.0,,0.02025,1.2963,35.0,,,,2026-05-31
+AF Shop,sells,Soul Sand,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Gravel,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Stone,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Cobblestone,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Quartz Block,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-05-31
+AF Shop,sells,Glowstone,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-05-31
+AF Shop,sells,Bone Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-05-31
+AF Shop,sells,Wool (assorted),1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Concrete (any color),1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-05-31
+AF Shop,sells,Prismarine Brick,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-05-31
+AF Shop,sells,Prismarine,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-05-31
+AF Shop,sells,Dark Prismarine,1,shulker,6.0,,0.00347,0.2222,6.0,,,,2026-05-31
+AF Shop,sells,Sea Lantern,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-05-31
+AF Shop,sells,Lapis Block,1,stack,1.5,,0.02344,1.5,40.5,,,,2026-05-31
+AF Shop,sells,Redstone Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-05-31
+AF Shop,sells,Redstone Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-05-31
+AF Shop,sells,Iron Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-05-31
+AF Shop,sells,Iron Block,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-05-31
+AF Shop,sells,Gold Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-05-31
+AF Shop,sells,Gold Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-05-31
+AF Shop,sells,Emerald Block,1,stack,0.75,,0.01172,0.75,20.25,,,,2026-05-31
+AF Shop,sells,Emerald Block,1,shulker,7.0,,0.00405,0.2593,7.0,,,,2026-05-31
+AF Shop,sells,Slime Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-05-31
+AF Shop,sells,Honey Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-05-31
+AF Shop,sells,Slime Block,1,shulker,8.0,,0.00463,0.2963,8.0,,,,2026-05-31
+AF Shop,sells,Honey Block,1,shulker,8.0,,0.00463,0.2963,8.0,,,,2026-05-31
+AF Shop,sells,Logs (mixed),1,shulker,2.0,,0.00116,0.0741,2.0,any type,,,2026-05-31
+AF Shop,sells,Nether Brick,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-05-31
+AF Shop,sells,Blackstone,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Gunpowder,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-05-31
+AF Shop,sells,Gunpowder,9.0,shulker,4.0,,0.00026,0.0165,0.444,,,,2026-05-31
+AF Shop,sells,Gunpowder,27.0,shulker,10.0,,0.00021,0.0137,0.37,,,,2026-05-31
+AF Shop,sells,Gunpowder,54.0,shulker,19.0,,0.0002,0.013,0.352,,,,2026-05-31
+AF Shop,sells,Paper,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-05-31
+AF Shop,sells,Paper,9.0,shulker,4.0,,0.00026,0.0165,0.444,,,,2026-05-31
+AF Shop,sells,Paper,27.0,shulker,10.0,,0.00021,0.0137,0.37,,,,2026-05-31
+AF Shop,sells,Paper,54.0,shulker,19.0,,0.0002,0.013,0.352,,,,2026-05-31
+AF Shop,sells,Nether Star,6.0,item,1.0,,0.16667,10.6667,288.0,,,,2026-05-31
+AF Shop,sells,Nether Star,16.0,item,2.0,,0.125,8.0,216.0,,,,2026-05-31
+AF Shop,sells,Nether Star,1,stack,7.0,,0.10938,7.0,189.0,,,,2026-05-31
+AF Shop,sells,Name Tag,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-05-31
+AF Shop,sells,Ominous Bottle V,1,shulker,12.0,,0.00694,0.4444,12.0,,,,2026-05-31
+AF Shop,sells,Melon,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Pumpkin,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Leather,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Spider Eye,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Glass Bottle,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Wither Skeleton Skull,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-05-31
+AF Shop,sells,Wither Skeleton Skull,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-05-31
+AF Shop,sells,Wither Rose,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-05-31
+AF Shop,sells,Wither Rose,9.0,shulker,25.0,,0.00161,0.1029,2.778,,,,2026-05-31
+AF Shop,sells,Ender Eye,1,shulker,4.5,,0.0026,0.1667,4.5,,,,2026-05-31
+AF Shop,sells,Ender Eye,9.0,shulker,38.0,,0.00244,0.1564,4.222,,,,2026-05-31
+AF Shop,sells,Blaze Rod,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-05-31
+AF Shop,sells,Blaze Rod,9.0,shulker,14.0,,0.0009,0.0576,1.556,,,,2026-05-31
+AF Shop,sells,Blaze Rod,27.0,shulker,40.0,,0.00086,0.0549,1.481,,,,2026-05-31
+AF Shop,sells,Blaze Rod,54.0,shulker,75.0,,0.0008,0.0514,1.389,,,,2026-05-31
+AF Shop,sells,Ghast Tear,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-05-31
+AF Shop,sells,Ghast Tear,9.0,shulker,8.0,,0.00051,0.0329,0.889,,,,2026-05-31
+AF Shop,sells,Ghast Tear,27.0,shulker,20.0,,0.00043,0.0274,0.741,,,,2026-05-31
+AF Shop,sells,Ghast Tear,54.0,shulker,35.0,,0.00038,0.024,0.648,,,,2026-05-31
+AF Shop,sells,Shulker Shell,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-05-31
+AF Shop,sells,Shulker Shell,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-05-31
+AF Shop,sells,Shulker Shell,9.0,shulker,20.0,,0.00129,0.0823,2.222,,,,2026-05-31
+AF Shop,sells,Chest,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-05-31
+AF Shop,sells,Chest,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-05-31
+AF Shop,sells,Chest,9.0,shulker,16.0,,0.00103,0.0658,1.778,,,,2026-05-31
+Spawng00ds,buys,Elytra,1,item,1.0,,1.0,1.0,27.0,,,,2026-12-19
+Spawng00ds,sells,Leather,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-11-13
+Spawng00ds,sells,String,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-11-13
+Spawng00ds,sells,Bone Block,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-11-13
+Spawng00ds,sells,Nautilus Shell,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-11-13
+Spawng00ds,sells,Sugar Cane,1,shulker,0.25,,0.00014,0.0093,0.25,,,,2026-11-13
+Spawng00ds,sells,Cactus,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-11-13
+Spawng00ds,sells,Gunpowder,1,shulker,0.25,,0.00014,0.0093,0.25,,,,2026-11-13
+Spawng00ds,sells,Turtle Egg,1,stack,8.0,,0.125,8.0,216.0,,,,2026-11-13
+Spawng00ds,sells,Comparator,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-01
+Spawng00ds,sells,Redstone Repeater,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-01
+Spawng00ds,sells,Observer,1,shulker,6.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Spawng00ds,sells,Hopper,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-01
+Spawng00ds,sells,Piston,1,shulker,6.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Spawng00ds,sells,Sticky Piston,1,shulker,6.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Spawng00ds,sells,Dropper,1,shulker,6.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Spawng00ds,sells,Dispenser,1,shulker,6.0,,0.00347,0.2222,6.0,,,,2026-12-01
+Spawng00ds,sells,Blackstone,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-11-13
+Spawng00ds,sells,Nether Brick,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-11-13
+Spawng00ds,sells,Soul Sand,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-11-13
+Spawng00ds,sells,Gravel,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-11-13
+Spawng00ds,sells,Cobblestone,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-11-13
+Spawng00ds,sells,Stone,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-11-13
+Spawng00ds,sells,Cobbled Deepslate,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-11-13
+Spawng00ds,sells,Diorite,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-11-13
+Spawng00ds,sells,Andesite,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-11-13
+Spawng00ds,sells,Granite,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-11-13
+Spawng00ds,sells,Wool (assorted),1,shulker,1.0,,0.00058,0.037,1.0,all colors,,,2026-11-13
+Spawng00ds,sells,Quartz Block,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-11-13
+Spawng00ds,sells,Iron Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-11-13
+Spawng00ds,sells,Redstone Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-11-13
+Spawng00ds,sells,Crying Obsidian,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-11-13
+Spawng00ds,sells,Gold Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-11-13
+Spawng00ds,sells,Emerald Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-11-13
+Spawng00ds,sells,Obsidian,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Spawng00ds,sells,End Crystal,1,shulker,10.0,,0.00579,0.3704,10.0,,,,2026-12-01
+Spawng00ds,sells,Ender Pearl,1,shulker,0.25,,0.00058,0.0093,0.25,,,,2026-12-01
+Spawng00ds,sells,Golden Apple,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-01
+Spawng00ds,sells,XP Bottle,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-01
+Spawng00ds,sells,Firework Rocket (level 1),1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-01
+Spawng00ds,sells,Firework Rocket (level 3),1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Spawng00ds,sells,Golden Carrot,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-01
+Spawng00ds,sells,Totem of Undying,1,shulker,0.25,,0.00926,0.0093,0.25,,,,2026-12-01
+Spawng00ds,sells,Netherite Upgrade Template,1,item,0.5,,0.5,32.0,864.0,,,,2026-12-01
+Spawng00ds,sells,Ender Chest,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-01
+Spawng00ds,sells,Ender Chest,1,shulker,8.0,,0.00463,0.2963,8.0,,,,2026-12-01
+Spawng00ds,sells,God Armor Set,1,set,1.5,,1.5,1.5,40.5,,,,2026-11-13
+Spawng00ds,sells,God Sword,1,item,1.0,,1.0,1.0,27.0,,,,2026-11-13
+Spawng00ds,sells,God Spear,1,item,1.0,,1.0,1.0,27.0,,,,2026-11-13
+Spawng00ds,sells,God Pickaxe,1,item,0.5,,0.5,0.5,13.5,,,,2026-11-13
+Spawng00ds,sells,God Shovel,1,item,0.5,,0.5,0.5,13.5,,,,2026-11-13
+Spawng00ds,sells,God Axe,1,item,0.5,,0.5,0.5,13.5,,,,2026-11-13
+Spawng00ds,sells,God Hoe,1,item,0.5,,0.5,0.5,13.5,,,,2026-11-13
+Spawng00ds,sells,God Bow,1,item,0.75,,0.75,0.75,20.25,,,,2026-11-13
+Spawng00ds,sells,God Crossbow,1,item,0.75,,0.75,0.75,20.25,,,,2026-11-13
+Spawng00ds,sells,Elytra,1,item,2.5,,2.5,2.5,67.5,,,,2026-11-13
+Spawng00ds,sells,Trident,1,item,3.0,,3.0,3.0,81.0,,,,2026-11-13
+Spawng00ds,sells,Turtle Helmet,1,item,1.0,,1.0,1.0,27.0,,,,2026-11-13
+Egerd Factory,sells,Emerald Block,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-02
+Egerd Factory,sells,Emerald Block,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-02
+Egerd Factory,sells,Gold Block,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-02
+Egerd Factory,sells,Gold Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-02
+Egerd Factory,sells,Iron Block,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-02
+Egerd Factory,sells,Iron Block,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-02
+Egerd Factory,sells,Redstone Block,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-02
+Egerd Factory,sells,Redstone Block,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-02
+Egerd Factory,sells,Coal Block,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-02
+Egerd Factory,sells,Coal Block,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-02
+Egerd Factory,sells,Lapis Block,1,stack,1.5,,0.02344,1.5,40.5,,,,2026-12-02
+Egerd Factory,sells,Nether Brick,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-02
+Egerd Factory,sells,Nether Brick,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-02
+Egerd Factory,sells,Quartz Block,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-02
+Egerd Factory,sells,Quartz Block,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-02
+Egerd Factory,sells,Soul Sand,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-02
+Egerd Factory,sells,Soul Sand,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-02
+Egerd Factory,sells,Crying Obsidian,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-02
+Egerd Factory,sells,Blackstone,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-02
+Egerd Factory,sells,Bone Block,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-02
+Egerd Factory,sells,Bone Block,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-02
+Egerd Factory,sells,Wool (assorted),1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-02
+Egerd Factory,sells,Logs (mixed),1,shulker,2.0,,0.00116,0.0741,2.0,"oak, acacia, jungle, spruce, birch",,,2026-12-02
+Egerd Factory,sells,Bamboo,1,shulker,0.5,,0.00029,0.0185,0.5,could mean bamboo blocks,yes,,2026-12-02
+Egerd Factory,sells,Cobblestone,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-02
+Egerd Factory,sells,Slime Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-02
+Egerd Factory,sells,Honey Block,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-02
+Egerd Factory,sells,Ink Sac,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-23
+Egerd Factory,sells,Name Tag,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-23
+Egerd Factory,sells,Spider Eye,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-23
+Egerd Factory,sells,Glass Bottle,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-23
+Egerd Factory,sells,Dried Ghast,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-23
+Egerd Factory,sells,Ominous Bottle,1,stack,0.25,,0.00391,0.25,6.75,"levels 1, 3 and 5",,,2026-12-23
+Egerd Factory,sells,Ominous Bottle,1,shulker,5.0,,0.00289,0.1852,5.0,"levels 1, 3 and 5",,,2026-12-23
+Egerd Factory,sells,Pumpkin,1,shulker,0.25,,0.00014,0.0093,0.25,,,,2026-12-23
+Egerd Factory,sells,Melon,1,shulker,0.25,,0.00014,0.0093,0.25,,,,2026-12-23
+Egerd Factory,sells,Leather,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-23
+Egerd Factory,sells,Wither Skeleton Skull,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-23
+Egerd Factory,sells,Wither Skeleton Skull,1,shulker,5.0,,0.00289,0.1852,5.0,,,,2026-12-23
+Egerd Factory,sells,Shulker Shell,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-23
+Egerd Factory,sells,Shulker Shell,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-23
+Egerd Factory,sells,Shulker Shell,9.0,shulker,15.0,,0.00096,0.0617,1.667,,,,2026-12-23
+Egerd Factory,sells,Chest,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-23
+Egerd Factory,sells,Chest,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-12-23
+Egerd Factory,sells,Chest,9.0,shulker,15.0,,0.00096,0.0617,1.667,,,,2026-12-23
+Egerd Factory,sells,Ghast Tear,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-23
+Egerd Factory,sells,Ghast Tear,9.0,shulker,8.0,,0.00051,0.0329,0.889,,,,2026-12-23
+Egerd Factory,sells,Ghast Tear,27.0,shulker,20.0,,0.00043,0.0274,0.741,,,,2026-12-23
+Egerd Factory,sells,Sugar Cane,1,shulker,0.25,,0.00014,0.0093,0.25,,,,2026-12-23
+Egerd Factory,sells,Sugar Cane,9.0,shulker,2.0,,0.00013,0.0082,0.222,,,,2026-12-23
+Egerd Factory,sells,Sugar Cane,27.0,shulker,5.0,,0.00011,0.0069,0.185,,,,2026-12-23
+Egerd Factory,sells,Gunpowder,1,shulker,0.25,,0.00014,0.0093,0.25,,,,2026-12-23
+Egerd Factory,sells,Gunpowder,9.0,shulker,2.0,,0.00013,0.0082,0.222,,,,2026-12-23
+Egerd Factory,sells,Gunpowder,27.0,shulker,5.0,,0.00011,0.0069,0.185,,,,2026-12-23
+Egerd Factory,sells,Wind Charge,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-21
+Egerd Factory,sells,XP Bottle,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-21
+Egerd Factory,sells,XP Bottle,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-21
+Egerd Factory,sells,Golden Apple,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-21
+Egerd Factory,sells,Golden Apple,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-21
+Egerd Factory,sells,Golden Carrot,1,shulker,0.75,,0.00043,0.0278,0.75,,,,2026-12-21
+Egerd Factory,sells,Firework Rocket (level not stated),1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-21
+Egerd Factory,sells,Firework Rocket (level not stated),9.0,shulker,4.0,,0.00026,0.0165,0.444,,,,2026-12-21
+Egerd Factory,sells,Firework Rocket (level not stated),27.0,shulker,10.0,,0.00021,0.0137,0.37,,,,2026-12-21
+Egerd Factory,sells,Ender Pearl,1,shulker,0.5,,0.00116,0.0185,0.5,,,,2026-12-21
+Egerd Factory,sells,Ender Pearl,9.0,shulker,4.0,,0.00103,0.0165,0.444,,,,2026-12-21
+Egerd Factory,sells,Ender Pearl,27.0,shulker,10.0,,0.00086,0.0137,0.37,,,,2026-12-21
+Egerd Factory,sells,Totem of Undying,1,shulker,0.25,,0.00926,0.0093,0.25,,,,2026-12-21
+Egerd Factory,sells,Totem of Undying,9.0,shulker,2.0,,0.00823,0.0082,0.222,,,,2026-12-21
+Egerd Factory,sells,Totem of Undying,27.0,shulker,5.0,,0.00686,0.0069,0.185,,,,2026-12-21
+Egerd Factory,sells,Totem of Undying,54.0,shulker,9.0,,0.00617,0.0062,0.167,,,,2026-12-21
+Egerd Factory,sells,Ender Chest,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-12-21
+Egerd Factory,sells,Ender Chest,1,shulker,10.0,,0.00579,0.3704,10.0,,,,2026-12-21
+Egerd Factory,sells,TNT,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-21
+Egerd Factory,sells,TNT,1,shulker,7.0,,0.00405,0.2593,7.0,,,,2026-12-21
+Egerd Factory,sells,End Crystal,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-21
+Egerd Factory,sells,End Crystal,1,shulker,9.0,,0.00521,0.3333,9.0,,,,2026-12-21
+Egerd Factory,sells,Obsidian,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-21
+Egerd Factory,sells,Obsidian,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-21
+Egerd Factory,sells,Respawn Anchor,1,stack,1.0,,0.01562,1.0,27.0,,,,2026-12-21
+Egerd Factory,sells,Glowstone,1,stack,0.25,,0.00391,0.25,6.75,,,,2026-12-21
+Egerd Factory,sells,Glowstone,1,shulker,3.5,,0.00203,0.1296,3.5,,,,2026-12-21
+Egerd Factory,sells,God Armor Set,1.0,set,1.5,,1.5,1.5,40.5,,,,2026-12-02
+Egerd Factory,sells,God Armor Set,1,shulker,35.0,,1.2963,1.2963,35.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Armor Set,1.0,set,6.0,,6.0,6.0,162.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Armor Set,1,shulker,160.0,,5.92593,5.9259,160.0,,,,2026-12-02
+Egerd Factory,sells,Turtle Helmet,1.0,item,1.0,,1.0,1.0,27.0,,,,2026-12-02
+Egerd Factory,sells,God Sword,1.0,item,0.75,,0.75,0.75,20.25,,,,2026-12-02
+Egerd Factory,sells,God Spear,1.0,item,0.75,,0.75,0.75,20.25,,,,2026-12-02
+Egerd Factory,sells,God Sword,1,shulker,19.0,,0.7037,0.7037,19.0,,,,2026-12-02
+Egerd Factory,sells,God Spear,1,shulker,19.0,,0.7037,0.7037,19.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Sword,1.0,item,2.0,,2.0,2.0,54.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Spear,1.0,item,2.0,,2.0,2.0,54.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Sword,1,shulker,50.0,,1.85185,1.8519,50.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Spear,1,shulker,50.0,,1.85185,1.8519,50.0,,,,2026-12-02
+Egerd Factory,sells,God Bow,1.0,item,0.75,,0.75,0.75,20.25,,,,2026-12-02
+Egerd Factory,sells,God Crossbow,1.0,item,0.75,,0.75,0.75,20.25,,,,2026-12-02
+Egerd Factory,sells,Trident,1.0,item,2.0,,2.0,2.0,54.0,,,,2026-12-02
+Egerd Factory,sells,Mace,1.0,item,12.0,,12.0,12.0,324.0,,,,2026-12-02
+Egerd Factory,sells,God Pickaxe,1.0,item,0.5,,0.5,0.5,13.5,,,,2026-12-02
+Egerd Factory,sells,God Axe,1.0,item,0.5,,0.5,0.5,13.5,,,,2026-12-02
+Egerd Factory,sells,God Shovel,1.0,item,0.5,,0.5,0.5,13.5,,,,2026-12-02
+Egerd Factory,sells,God Hoe,1.0,item,0.5,,0.5,0.5,13.5,,,,2026-12-02
+Egerd Factory,sells,God Pickaxe,1,shulker,12.0,,0.44444,0.4444,12.0,,,,2026-12-02
+Egerd Factory,sells,God Axe,1,shulker,12.0,,0.44444,0.4444,12.0,,,,2026-12-02
+Egerd Factory,sells,God Shovel,1,shulker,12.0,,0.44444,0.4444,12.0,,,,2026-12-02
+Egerd Factory,sells,God Hoe,1,shulker,12.0,,0.44444,0.4444,12.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Pickaxe,1.0,item,1.75,,1.75,1.75,47.25,,,,2026-12-02
+Egerd Factory,sells,Netherite God Axe,1.0,item,1.75,,1.75,1.75,47.25,,,,2026-12-02
+Egerd Factory,sells,Netherite God Shovel,1.0,item,1.75,,1.75,1.75,47.25,,,,2026-12-02
+Egerd Factory,sells,Netherite God Hoe,1.0,item,1.75,,1.75,1.75,47.25,,,,2026-12-02
+Egerd Factory,sells,Netherite God Pickaxe,1,shulker,42.0,,1.55556,1.5556,42.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Axe,1,shulker,42.0,,1.55556,1.5556,42.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Shovel,1,shulker,42.0,,1.55556,1.5556,42.0,,,,2026-12-02
+Egerd Factory,sells,Netherite God Hoe,1,shulker,42.0,,1.55556,1.5556,42.0,,,,2026-12-02
+Egerd Factory,sells,Shears,1.0,item,0.5,,0.5,0.5,13.5,,,,2026-12-02
+Egerd Factory,sells,Flint and Steel,1.0,item,0.5,,0.5,0.5,13.5,,,,2026-12-02
+Egerd Factory,sells,Shield,1.0,item,0.5,,0.5,0.5,13.5,,,,2026-12-02
+Egerd Factory,sells,Elytra,1.0,item,2.5,,2.5,2.5,67.5,,,,2026-12-02
+Egerd Factory,sells,Armor Trim,1.0,item,0.5,,0.5,32.0,864.0,,,,2026-12-02
+Egerd Factory,sells,Netherite Upgrade Template,1.0,item,0.5,,0.5,32.0,864.0,,,,2026-12-02
+Egerd Factory,sells,Book: Swift Sneak III,1.0,item,3.0,,3.0,3.0,81.0,,,,2026-12-02
+Egerd Factory,sells,Book: Soul Speed III,1.0,item,0.5,,0.5,0.5,13.5,,,,2026-12-02
+Egerd Factory,sells,Enchanted Book (unspecified),1,shulker,1.0,,0.03704,0.037,1.0,,,,2026-12-02
+Egerd Factory,sells,Slow Falling Arrow,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-02
+Diamond Deals,sells,Elytra,1,item,2.25,,2.25,2.25,60.75,,,,2026-12-20
+Diamond Deals,sells,Elytra,1,shulker,40.0,,1.48148,1.4815,40.0,,,,2026-12-20
+Diamond Deals,sells,Firework Rocket (level 1),1,shulker,0.25,,0.00014,0.0093,0.25,,,,2026-12-20
+Diamond Deals,sells,Firework Rocket (level 3),1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-20
+Diamond Deals,sells,Golden Carrot,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-20
+Diamond Deals,sells,XP Bottle,1,shulker,4.0,,0.00231,0.1481,4.0,,,,2026-12-20
+Diamond Deals,sells,XP Bottle,10.0,shulker,38.0,,0.0022,0.1407,3.8,,,,2026-12-20
+Diamond Deals,sells,Ghast Tear,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-20
+Diamond Deals,sells,Ghast Tear,25.0,shulker,18.0,,0.00042,0.0267,0.72,listed without a shulker icon,yes,,2026-12-20
+Diamond Deals,sells,Gunpowder,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-12-20
+Diamond Deals,sells,Gunpowder,25.0,shulker,8.0,,0.00019,0.0119,0.32,listed without a shulker icon,yes,,2026-12-20
+Diamond Deals,sells,Ender Pearl,1,shulker,0.5,,0.00116,0.0185,0.5,,,,2026-12-20
+Diamond Deals,sells,Ender Pearl,25.0,shulker,5.0,,0.00046,0.0074,0.2,,,,2026-12-20
+Diamond Deals,sells,Blaze Rod,1,shulker,1.0,,0.00058,0.037,1.0,,,,2026-12-20
+Diamond Deals,sells,Totem of Undying,1,shulker,0.25,,0.00926,0.0093,0.25,,,,2026-12-20
+Diamond Deals,sells,Emerald Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-20
+Diamond Deals,sells,Redstone Block,1,shulker,1.5,,0.00087,0.0556,1.5,,,,2026-12-20
+Diamond Deals,sells,Gold Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-20
+Diamond Deals,sells,Iron Block,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-12-20
+Albert Fish Enterprises,sells,Raw Cod,1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-09-25
+Albert Fish Enterprises,sells,Raw Salmon,1,shulker,2.0,,0.00116,0.0741,2.0,,,,2026-09-25
+Albert Fish Enterprises,sells,Pufferfish,1,shulker,3.0,,0.00174,0.1111,3.0,,,,2026-09-25
+Albert Fish Enterprises,sells,Tropical Fish,9,stack,4.0,,0.00694,0.4444,12.0,,,,2026-09-25
+Egerd Factory,sells,Crying Obsidian,1,stack,0.25,,0.00391,0.25,6.75,no currency written,yes,,2026-12-02
+Spawng00ds,buys,Sand,1,shulker,1,,0.00058,0.037,1.0,,,,2026-12-19
+Spawng00ds,buys,Glass,1,shulker,1,,0.00058,0.037,1.0,,,,2026-12-19
+Da Plug,sells,Elytra,1,item,3,,3.0,3.0,81.0,,,,2026-11-05
+Da Plug,sells,God Armor Set,1,set,2,,2.0,2.0,54.0,,,,2026-11-05
+Da Plug,sells,Netherite God Armor Set,1,set,7,,7.0,7.0,189.0,,,,2026-11-05
+Da Plug,sells,God Sword,1,item,1,,1.0,1.0,27.0,,,,2026-11-05
+Da Plug,sells,Netherite God Sword,1,item,2.25,,2.25,2.25,60.75,,,,2026-11-05
+Da Plug,sells,God Pickaxe,1,item,0.75,,0.75,0.75,20.25,,,,2026-11-05
+Da Plug,sells,God Axe,1,item,0.75,,0.75,0.75,20.25,,,,2026-11-05
+Da Plug,sells,God Shovel,1,item,0.75,,0.75,0.75,20.25,,,,2026-11-05
+Da Plug,sells,Netherite God Pickaxe,1,item,2,,2.0,2.0,54.0,,,,2026-11-05
+Da Plug,sells,Netherite God Axe,1,item,2,,2.0,2.0,54.0,,,,2026-11-05
+Da Plug,sells,Netherite God Shovel,1,item,2,,2.0,2.0,54.0,,,,2026-11-05
+Da Plug,sells,Totem of Undying,1,shulker,0.25,,0.00926,0.0093,0.25,,,,2026-11-05
+Da Plug,sells,Diamond,1,stack,1,,0.01562,1.0,27.0,out of stock,,,2026-11-05
+Da Plug,sells,Diamond Block,1,stack,9,,0.14062,9.0,243.0,out of stock,,,2026-11-05
+Da Plug,sells,End Crystal,1,shulker,10,,0.00579,0.3704,10.0,,,,2026-11-05
+Da Plug,sells,End Crystal,1,stack,0.75,,0.01172,0.75,20.25,,,,2026-11-05
+Da Plug,sells,Golden Carrot,1,shulker,1,,0.00058,0.037,1.0,,,,2026-11-05
+Da Plug,sells,Netherite Upgrade Template,1,item,1,,1.0,64.0,1728.0,,,,2026-11-05
+Da Plug,sells,Firework Rocket (level 1),1,shulker,0.5,,0.00029,0.0185,0.5,,,,2026-11-05
+Da Plug,sells,Firework Rocket (level 3),1,shulker,0.75,,0.00043,0.0278,0.75,,,,2026-11-05
+Da Plug,sells,Emerald Block,1,shulker,5,,0.00289,0.1852,5.0,,,,2026-11-05
+Da Plug,sells,Redstone Block,1,shulker,4,,0.00231,0.1481,4.0,,,,2026-11-05
+Da Plug,sells,Slime Block,1,shulker,4,,0.00231,0.1481,4.0,,,,2026-11-05
+Da Plug,sells,XP Bottle,1,shulker,4,,0.00231,0.1481,4.0,,,,2026-11-05
+OwO's Mapart Market,sells,Map Art (per map),9,item,1,,0.11111,7.1111,192.0,,,,2026-09-19
+LARP,sells,Custom Armor Set,1,shulker,420,,15.55556,15.5556,420.0,"420 to 690, or $50 to $69",,,2026-12-06

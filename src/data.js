@@ -108,7 +108,7 @@ const makeTrades = messages => {
         const lines = text.split("\n").filter(l => /<@!?\d+>/.test(l))
         for (const part of lines.length > 1 ? lines : [text]) { // one message can hold several reports
             const to = part.match(/<@!?(\d+)>/)[1], [i, u] = reportValue(part), t = Date.parse(m.timestamp), ok = m.legitReaction === true
-            rows.push({t, a: names[m.author.id], b: names[to] || to, i, u, c: +ok, d: ok && confirmedAt.has(m.id) ? confirmedAt.get(m.id) - t : null})
+            rows.push({t, a: names[m.author.id], b: names[to] || to, i, u, c: +ok, d: ok && confirmedAt.has(m.id) ? confirmedAt.get(m.id) - t : null, x: text})
         }
     }
     // a report that expired and was posted again is the same trade, not a failed one
@@ -276,6 +276,39 @@ const makePurchases = ({auctions, pitches, rates, store}) => {
     for (const r of rates) if (r.item) add(Date.parse(r.date + "T12:00:00Z"), r.item, r.price, null, "sold", r.trader, r.link, r.said)
     return out.sort((a, b) => a.t - b.t)
 }
+
+// ---- the files in data/csv: name -> [button text, columns, rows]
+
+const makeSpreadsheets = d => {
+    const when = t => new Date(t).toISOString().slice(0, 16).replace("T", " "), yes = x => x ? "yes" : "", key = (o, v) => Object.keys(o).find(k => o[k] === v) || ""
+    const last = new Map(d.pitches.posts.map(([n, , , , group]) => [group, n]))
+    const each = o => {
+        const size = d.shops.items[o.i][1], stack = size === "set" ? 1 : size, one = o.p / o.q / {item: 1, set: 1, stack, shulker: 27 * stack}[o.u]
+        return [round(one, 5), round(one * stack, 4), round(one * 27 * stack, 3)]
+    }
+    return {
+        "auctions.csv": ["Auctions", ["auction", "date (UTC)", "item", "amount", "unit", "status", "seller", "winner or top bidder", "price", "currency", "price each", "per", "confidence", "confirmed by", "fixed price", "note", "thread"],
+            d.auctions.map(a => [a.n, when(a.t), a.item, a.q, a.u, a.s, a.a, a.w, a.p, a.c, a.e, a.b, key(CONFIDENCE, a.k), key(CONFIRMED, a.v), yes(a.f), a.note, discord(a.ch)])],
+        "trade_pitches.csv": ["Pitches", ["pitch", "date (UTC)", "trader", "side", "item", "amount", "unit", "price", "currency", "price each", "per", "note", "unsure", "newest repost", "payment mentioned", "text"],
+            d.pitches.posts.flatMap(([n, t, who, , group]) => {
+                const p = d.pitches.texts[group]
+                return p.e.map(o => [n, when(t), who, o.s === "S" ? "selling" : "buying", o.i, o.q, o.u, o.p, o.c, o.e, o.b, o.n, yes(o.k), yes(last.get(group) === n), (p.pay || []).join(", "), p.x])
+            })],
+        "trades.csv": ["Trades", ["date (UTC)", "reported by", "traded with", "ingots", "usd", "confirmed", "minutes to confirm", "reposted later", "message"],
+            d.trades.map(r => [when(r.t), r.a, r.b, r.i, r.u, r.c ? "yes" : "no", r.d === null ? null : round(r.d / 6e4, 1), yes(r.r), r.x])],
+        "shops.csv": ["Shops", ["shop", "type", "item", "amount", "unit", "price (ingots)", "price (USD)", "per item", "per stack", "per shulker", "note", "assumed", "bundle only", "date"],
+            d.shops.offers.map(o => [o.s, o.b ? "buys" : "sells", o.i, o.q, o.u, o.p, o.d, ...each(o), o.n, yes(o.k), yes(o.x), o.t])],
+        "rates.csv": ["Rates", ["date (UTC)", "rate", "value", "lowest", "highest", "source", "side", "who", "what was said", "link or number"],
+            d.rates.map(r => [when(r.t), {u: "ingots per 1 USD", r: "ingots per 1 USD of ranks", m: "ingots per 1 USD of minecraft keys", s: "ingots per sand shulker", d: "ingots per 64 diamond blocks"}[r.p], r.v, r.lo, r.hi, r.s, {i: "bid", o: "ask"}[r.g], r.a, r.x, r.l])],
+        "ranks_badges_keys.csv": ["Ranks, badges and keys", ["date (UTC)", "item", "type", "ingots", "store price (USD)", "ingots per 1 USD", "status", "who", "note", "link or number"],
+            d.purchases.map(r => [when(r.t), r.i, r.c, r.p, r.d, r.v, r.s, r.a, r.n, r.l])],
+    }
+}
+const toCsv = (head, rows) => "\ufeff" + [head, ...rows].map(row => row.map(v => {
+    if (v == null) return ""
+    if (typeof v === "string" && /^[=+@-]/.test(v)) v = "'" + v // so excel doesn't run it
+    return /[",\r\n]/.test(v) ? `"${v.replaceAll('"', '""')}"` : v
+}).join(",") + "\n").join("")
 
 const makeAll = raw => ({
     auctions: makeAuctions(raw.auctions), trades: makeTrades(raw.reports), shops: makeShops(raw.shops), pitches: makePitches(raw.pitches),

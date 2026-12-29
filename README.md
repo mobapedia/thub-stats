@@ -18,12 +18,13 @@ data from auctions, trade-reports, trade-pitches, and shops in purity trade hub 
 
 **links:** the address bar always has what you're looking at, so just copy it. examples: `#prices/xp-bottle`, `#auctions/1362`, `#shops/shop/dung-deals`, `#rates/sand`, `#trades/lukkez22`
 
-**settings (top right):** theme, use your own data files instead of the ones here, download everything as spreadsheets
+**settings (top right):** theme, use your own data files instead of the ones here, download the spreadsheets
 
 **files:**
  - `index.html` and `src` are the site. there's nothing to build, it reads the files in `data` when it opens
  - `data/raw` is straight from discord
  - `data/analyzed` is what the llm got from it
+ - `data/csv` is everything as spreadsheets
  - `data/analyzed/rates.json` is rates from chats and shops, added by hand. the other rates are worked out from the auctions, pitches, and shops
  - `data/analyzed/store_prices.json` is what ranks, perks, and minecraft keys cost in usd
 
@@ -38,6 +39,7 @@ to run it yourself, open `index.html` (loads the data from this repo) or run `py
 2. choose the current file from `data/raw` when it asks. it scrapes until the last message in that file, adds the new ones, and downloads the full updated file
 3. replace the old file with it. trade reports are done at this point
 4. new auctions and pitches still have to be read by an llm. open `tools/llm.html` on the site (or your own copy), give the files it makes to an llm, add the replies, and put what it downloads in `data/analyzed`
+5. for the spreadsheets, open the site with the new data, click "All" under spreadsheets in the settings, and replace the files in `data/csv`
 
 trade reports from the last 3 days and auctions from the last 7 are checked again, to catch late confirmations and auctions that were still going. change `recheckDays` to 0 to only get new messages.
 

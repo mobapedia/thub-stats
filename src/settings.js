@@ -21,26 +21,11 @@
         } catch { message.textContent = `${file.name} isn't a ${FILES[name][0].toLowerCase()} file. It should look like data/${FILES[name][1]}.` }
     })
 
-    const table = (name, head, rows) => el("button", {textContent: name, onclick() {
-        const cell = v => { v = v == null ? "" : String(v); if (/^[=+@-]/.test(v) && isNaN(v)) v = "'" + v; return /[",\n]/.test(v) ? `"${v.replaceAll('"', '""')}"` : v } // ' so excel doesn't run it
-        const a = el("a", {href: URL.createObjectURL(new Blob(["\ufeff" + [head, ...rows()].map(r => r.map(cell).join(",")).join("\n")], {type: "text/csv"})), download: `thub-${slug(name)}.csv`})
-        a.click()
-    }})
-    const when = t => new Date(t).toISOString().slice(0, 16).replace("T", " ")
-    const downloads = [
-        table("Auctions", ["auction", "date (UTC)", "item", "amount", "unit", "status", "seller", "winner or top bidder", "price", "currency", "price each", "per", "note"],
-            () => DATA.auctions.map(a => [a.n, when(a.t), a.item, a.q, a.u, a.s, a.a, a.w, a.p, a.c, a.e, a.b, a.note])),
-        table("Pitches", ["pitch", "date (UTC)", "trader", "side", "item", "amount", "unit", "price", "currency", "price each", "per", "note", "text"],
-            () => DATA.pitches.posts.flatMap(([n, t, who, , group]) => DATA.pitches.texts[group].e.map(o => [n, when(t), who, o.s === "S" ? "selling" : "buying", o.i, o.q, o.u, o.p, o.c, o.e, o.b, o.n, DATA.pitches.texts[group].x]))),
-        table("Shops", ["shop", "type", "item", "amount", "unit", "price (ingots)", "price (USD)", "note", "date"],
-            () => DATA.shops.offers.map(o => [o.s, o.b ? "buys" : "sells", o.i, o.q, o.u, o.p, o.d, o.n, o.t])),
-        table("Trades", ["date (UTC)", "reported by", "traded with", "ingots", "usd", "confirmed", "minutes to confirm"],
-            () => DATA.trades.map(r => [when(r.t), r.a, r.b, r.i, r.u, r.c ? "yes" : "no", r.d == null ? null : +(r.d / 6e4).toFixed(1)])),
-        table("Rates", ["date (UTC)", "rate", "value", "lowest", "highest", "side", "source", "who", "what was said"],
-            () => DATA.rates.map(r => [when(r.t), {u: "ingots per $1", r: "ingots per $1 of ranks", m: "ingots per $1 of minecraft keys", s: "ingots per sand shulker", d: "ingots per 64 diamond blocks"}[r.p], r.v, r.lo, r.hi, {i: "bid", o: "ask"}[r.g], r.s, r.a, r.x])),
-        table("Ranks, badges and keys", ["date (UTC)", "item", "ingots", "store price (USD)", "ingots per $1", "status", "who", "note"],
-            () => DATA.purchases.map(r => [when(r.t), r.i, r.p, r.d, r.v, r.s, r.a, r.n])),
-    ]
+    // the same files as in data/csv, made from whatever data is loaded
+    const save = names => {
+        const all = makeSpreadsheets(DATA)
+        for (const name of names) el("a", {href: URL.createObjectURL(new Blob([toCsv(...all[name].slice(1))], {type: "text/csv"})), download: name}).click()
+    }
 
     const draw = () => {
         let theme = "system"
@@ -67,9 +52,9 @@
                     el("button", {textContent: "Choose file", onclick: () => choose(name)}))),
                 el("div", {className: "fr"}, url, el("button", {textContent: "Use", onclick: use})), message,
                 ...(custom ? [el("button", {textContent: "Reset everything to default", onclick: () => { setting("data", ""); storage("readwrite", s => s.clear()).finally(() => location.reload()) }})] : [])),
-            el("div", {}, el("h2", {textContent: "Download as a spreadsheet"}), el("div", {className: "dl"}, ...downloads)),
+            el("div", {}, el("h2", {textContent: "Download as a spreadsheet"}), el("div", {className: "dl"}, ...(DATA ? [el("button", {textContent: "All", onclick: () => save(Object.keys(makeSpreadsheets(DATA)))}),
+                ...Object.entries(makeSpreadsheets(DATA)).map(([name, [label]]) => el("button", {textContent: label, onclick: () => save([name])}))] : []))),
             el("div", {}, el("a", {href: GITHUB, target: "_blank", rel: "noopener", textContent: "GitHub"})))
-        for (const b of downloads) b.disabled = !DATA
     }
     const toggle = open => { menu.hidden = !open; gear.setAttribute("aria-expanded", open); if (open) { message.textContent = ""; draw() } }
     gear.onclick = () => toggle(menu.hidden)
