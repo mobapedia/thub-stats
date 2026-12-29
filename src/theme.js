@@ -1,3 +1,5 @@
+document.title = "Thub Stats"
+
 // runs before the page is drawn so it doesn't flash the wrong theme
 {
     const system = matchMedia("(prefers-color-scheme: light)")
