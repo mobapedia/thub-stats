@@ -305,9 +305,9 @@ def spreadsheets():
     write_csv("trades.csv", ["date (UTC)", "reported by", "traded with", "ingots", "usd", "confirmed", "minutes to confirm", "reposted later", "message"],
               [[when(iso(t["t"])), t["a"], t["b"], t["i"], t["u"], "yes" if t["c"] else "no", None if t["d"] is None else round(t["d"] / 6e4, 1), "yes" if t["r"] else "", t["text"]]
                for t in build.trades(with_text=True)])
-    names = {"u": "ingots per 1 USD", "r": "ingots per 1 USD of ranks", "s": "ingots per sand shulker", "d": "ingots per 64 diamond blocks"}
+    names = {"u": "ingots per 1 USD", "r": "ingots per 1 USD of ranks", "m": "ingots per 1 USD of minecraft keys", "s": "ingots per sand shulker", "d": "ingots per 64 diamond blocks"}
     write_csv("rates.csv", ["date (UTC)", "rate", "value", "lowest", "highest", "source", "side", "who", "what was said", "link or number"],
-              [[when(iso(r["t"])), names[r["p"]], r["v"], r["lo"], r["hi"], r["s"], {"i": "gives ingots", "o": "takes ingots"}.get(r["g"], ""), r["a"], r["x"], r["l"]] for r in build.rates()])
+              [[when(iso(r["t"])), names[r["p"]], r["v"], r["lo"], r["hi"], r["s"], {"i": "bid", "o": "ask"}.get(r["g"], ""), r["a"], r["x"], r["l"]] for r in build.rates()])
     write_csv("ranks_badges_keys.csv", ["date (UTC)", "item", "type", "ingots", "store price (USD)", "ingots per 1 USD", "status", "who", "note", "link or number"],
               [[when(iso(r["t"])), r["i"], r["c"], r["p"], r.get("d"), r.get("v"), r["s"], r["a"], r.get("n"), r["l"]] for r in build.purchases()])
     shops = load("analyzed/shops.json")

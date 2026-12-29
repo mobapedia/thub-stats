@@ -8,7 +8,7 @@ data from auctions, trade-reports, trade-pitches, and shops in purity trade hub 
  - auctions: every auction and its thread
  - shops: shop prices compared to each other and to auctions
  - pitches: everything people offered to buy or sell. asking prices only, there's no way to tell if a trade went through
- - rates: what ingots, usd, sand, and diamonds are worth in each other over time, with a converter. buying and selling are separate, ranks are counted separately, and shop rates are off by default. mostly asking prices, since few of these trades say what was paid
+ - rates: what ingots, usd, sand, and diamonds are worth in each other over time, with a converter. bid and ask are separate, ranks and minecraft keys are counted separately from plain usd, and shop rates are off by default. mostly asking prices, since few of these trades say what was paid
  - trades: trade reports by time, trader, and size
 
 **good to know:**

@@ -177,7 +177,7 @@ def pitches():
 
 # ---- conversion rates between ingots, usd, sand and diamonds
 
-RATES = {"usd": "u", "ranks": "r", "sand": "s", "diamonds": "d"}
+RATES = {"usd": "u", "ranks": "r", "keys": "m", "sand": "s", "diamonds": "d"}
 
 
 def currency_of(item):
@@ -185,6 +185,7 @@ def currency_of(item):
     if item == "Sand": return "s"
     if item in ("Diamond", "Diamond Block"): return "d"
     if item.startswith("Purity rank"): return "r"
+    if item == "Minecraft key": return "m"
     return "u" if re.match(r"USD$|Gift card", item) else None
 
 
@@ -214,6 +215,7 @@ def offer_rate(o):
         k = (9 if item == "Netherite Block" else 1) * pcs
         return "usd", n * k / price, o.get("amount_max", n) * k / price, selling
     if cur != "ingot": return None
+    if item == "Minecraft key": return "keys", *[price / (n * store_price(item))] * 2, not selling
     if item.startswith("Purity rank"):
         usd = store_price(item) or o.get("usd_value")
         return ("ranks", *[price / (n * usd)] * 2, not selling) if usd else None
@@ -228,7 +230,7 @@ def rates():
     out = []
 
     def add(t, pair, low, high, value, source, side, who, said, link):
-        # side: i = gives ingots for the other currency, o = takes ingots for it, empty = a sale or neither
+        # side: i = bid (gives ingots for the other currency), o = ask (takes ingots for it), empty = a sale or neither
         out.append({"t": t, "p": RATES[pair], "v": round(value, 3), "lo": round(low, 3), "hi": round(high, 3), "s": source, "g": side, "a": who, "x": said, "l": link})
 
     # auctions that sold, by the winning bid

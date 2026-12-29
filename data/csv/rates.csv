@@ -1,93 +1,95 @@
 ﻿date (UTC),rate,value,lowest,highest,source,side,who,what was said,link or number
-2026-06-11 21:39,ingots per 1 USD,7.375,6.75,8.0,pitch,gives ingots,.infectable,Selling 6.75–8 ingots for $1,42
-2026-06-13 12:44,ingots per 1 USD,8.229,7.2,9.095,pitch,gives ingots,lukkez22,"Selling 16 netherite blocks for $20, and 4 more prices",56
-2026-06-16 22:26,ingots per 1 USD,7.5,7.0,8.0,pitch,gives ingots,.infectable,Selling 7–8 ingots for $1,84
-2026-06-25 12:00,ingots per 1 USD,9.09,9.09,9.09,chat,takes ingots,dystopiandustin,"Wanted at least 192 netherite blocks for $190, no bids",https://discord.com/channels/1510397209072373881/1519814739201359923
-2026-06-28 18:01,ingots per 1 USD,8.0,8.0,8.0,pitch,gives ingots,ht0027,"Selling 8 ingots for $1, in bulk",175
-2026-07-01 10:39,ingots per 1 USD,8.0,8.0,8.0,pitch,gives ingots,ht0027,"Selling 8 ingots for $1, in bulk",199
-2026-07-02 11:19,ingots per 1 USD,8.229,7.2,9.095,pitch,gives ingots,lukkez22,"Selling 16 netherite blocks for $20, and 4 more prices",213
+2026-06-11 21:39,ingots per 1 USD,7.375,6.75,8.0,pitch,bid,.infectable,Selling 6.75–8 ingots for $1,42
+2026-06-13 12:44,ingots per 1 USD,8.229,7.2,9.095,pitch,bid,lukkez22,"Selling 16 netherite blocks for $20, and 4 more prices",56
+2026-06-16 22:26,ingots per 1 USD,7.5,7.0,8.0,pitch,bid,.infectable,Selling 7–8 ingots for $1,84
+2026-06-25 12:00,ingots per 1 USD,9.09,9.09,9.09,chat,ask,dystopiandustin,"Wanted at least 192 netherite blocks for $190, no bids",https://discord.com/channels/1510397209072373881/1519814739201359923
+2026-06-28 18:01,ingots per 1 USD,8.0,8.0,8.0,pitch,bid,ht0027,"Selling 8 ingots for $1, in bulk",175
+2026-07-01 10:39,ingots per 1 USD,8.0,8.0,8.0,pitch,bid,ht0027,"Selling 8 ingots for $1, in bulk",199
+2026-07-02 11:19,ingots per 1 USD,8.229,7.2,9.095,pitch,bid,lukkez22,"Selling 16 netherite blocks for $20, and 4 more prices",213
 2026-07-08 17:40,ingots per 64 diamond blocks,9.0,9.0,9.0,auction,,kacpi2009._.,64 diamond blocks for 9 ingots,229
-2026-07-10 17:16,ingots per sand shulker,1.0,1.0,1.0,pitch,takes ingots,frostycat73,Selling 1 shulker of sand for 1 ingot,267
+2026-07-10 17:16,ingots per sand shulker,1.0,1.0,1.0,pitch,ask,frostycat73,Selling 1 shulker of sand for 1 ingot,267
 2026-07-11 19:32,ingots per 64 diamond blocks,8.0,8.0,8.0,auction,,sigmasweat186282,64 diamond blocks for 8 ingots,243
 2026-07-13 15:43,ingots per 64 diamond blocks,9.0,9.0,9.0,auction,,sigmasweat186282,64 diamond blocks for 9 ingots,247
-2026-07-15 19:05,ingots per 64 diamond blocks,7.0,7.0,7.0,pitch,gives ingots,snakob,Buying 1 stack of diamond blocks for 7 ingots,305
-2026-07-22 20:56,ingots per sand shulker,1.0,1.0,1.0,pitch,takes ingots,iamkashima,Selling 3 shulkers of sand for 3 ingots,352
-2026-07-25 21:29,ingots per 1 USD of ranks,5.005,5.005,5.005,pitch,takes ingots,tars_3,Selling 1 Purity rank: Purist ($9.99) for 50 ingots,366
+2026-07-15 19:05,ingots per 64 diamond blocks,7.0,7.0,7.0,pitch,bid,snakob,Buying 1 stack of diamond blocks for 7 ingots,305
+2026-07-22 20:56,ingots per sand shulker,1.0,1.0,1.0,pitch,ask,iamkashima,Selling 3 shulkers of sand for 3 ingots,352
+2026-07-25 21:29,ingots per 1 USD of ranks,5.005,5.005,5.005,pitch,ask,tars_3,Selling 1 Purity rank: Purist ($9.99) for 50 ingots,366
 2026-07-28 16:57,ingots per 64 diamond blocks,8.0,8.0,8.0,auction,,sigmasweat186282,64 diamond blocks for 8 ingots,319
 2026-08-01 17:50,ingots per 64 diamond blocks,10.0,10.0,10.0,auction,,sigmasweat186282,64 diamond blocks for 10 ingots,340
-2026-08-01 21:48,ingots per 1 USD,8.0,8.0,8.0,pitch,gives ingots,ht0027,"Selling 8 ingots for $1, in bulk",410
+2026-08-01 21:48,ingots per 1 USD,8.0,8.0,8.0,pitch,bid,ht0027,"Selling 8 ingots for $1, in bulk",410
 2026-08-04 01:15,ingots per 64 diamond blocks,10.0,10.0,10.0,auction,,sigmasweat186282,64 diamond blocks for 10 ingots,362
 2026-08-04 19:59,ingots per 64 diamond blocks,9.0,9.0,9.0,auction,,sigmasweat186282,64 diamond blocks for 9 ingots,364
 2026-08-14 19:46,ingots per sand shulker,0.8,0.8,0.8,auction,,folorianderbaer_42484,5 shulkers for 4 ingots,394
-2026-08-16 20:51,ingots per 1 USD,8.229,7.2,9.095,pitch,gives ingots,lukkez22,"Selling 16 netherite blocks for $20, and 4 more prices",470
+2026-08-16 20:51,ingots per 1 USD,8.229,7.2,9.095,pitch,bid,lukkez22,"Selling 16 netherite blocks for $20, and 4 more prices",470
 2026-08-18 14:30,ingots per 64 diamond blocks,8.5,8.5,8.5,auction,,ht0027,128 diamond blocks for 17 ingots,414
 2026-08-21 11:36,ingots per 64 diamond blocks,8.0,8.0,8.0,auction,,ht0027,128 diamond blocks for 16 ingots,448
-2026-08-22 12:00,ingots per sand shulker,1.0,1,1,chat,gives ingots,bleakunit,Accepts a sand shulker as 1 ingot,https://discord.com/channels/1510397209072373881/1510397210620330222/1540766909203615845
-2026-08-24 00:47,ingots per 64 diamond blocks,8.0,8.0,8.0,pitch,takes ingots,0starzos,Selling 1 stack of diamond blocks for 8 ingots,510
-2026-08-29 08:26,ingots per 1 USD,8.0,8.0,8.0,pitch,gives ingots,imaginealt,Selling 8 ingots for $1,544
-2026-09-01 13:56,ingots per 1 USD,8.0,8.0,8.0,pitch,gives ingots,imaginealt,Selling 8 ingots for $1,564
-2026-09-02 07:32,ingots per 1 USD,9.0,9.0,9.0,pitch,gives ingots,imaginealt,Selling 9 ingots for $1,568
-2026-09-02 07:44,ingots per 1 USD,9.0,9.0,9.0,pitch,gives ingots,ivlucy,Selling 9 ingots for $1,569
-2026-09-02 17:54,ingots per 1 USD of ranks,9.0,9.0,9.0,pitch,gives ingots,raekuuroo,Buying 1 Purity rank: Platinum to Ultimate upgrade ($20) for 180 ingots,572
-2026-09-06 14:28,ingots per 1 USD,9.0,9.0,9.0,pitch,gives ingots,rgd7,Selling 1 netherite block for $1,595
-2026-09-07 18:31,ingots per 1 USD,8.0,8.0,8.0,pitch,gives ingots,ht0027,"Selling 8 ingots for $1, in bulk",602
-2026-09-12 15:16,ingots per sand shulker,1.0,1.0,1.0,pitch,takes ingots,kithandthekin,Selling 5 shulkers of sand for 5 ingots,626
-2026-09-13 15:26,ingots per sand shulker,0.75,0.75,0.75,pitch,gives ingots,raekuuroo,Buying 1 shulker of sand for 0.75 ingots,635
-2026-09-24 04:54,ingots per 1 USD of ranks,6.0,6.0,6.0,pitch,gives ingots,bigstone0831,Buying 1 Purity rank upgrade ($30) for 180 ingots,693
-2026-10-04 14:14,ingots per 1 USD,9.0,9.0,9.0,pitch,gives ingots,imaginealt,Selling 9 ingots for $1,755
-2026-10-05 22:27,ingots per sand shulker,0.5,0.5,0.5,pitch,gives ingots,sigmasweat186282,Buying 1 shulker of sand for 0.5 ingots,762
-2026-10-06 04:47,ingots per sand shulker,0.75,0.75,0.75,pitch,gives ingots,raekuuroo,Buying 1 shulker of sand for 0.75 ingots,764
-2026-10-06 07:59,ingots per sand shulker,1.0,1.0,1.0,pitch,gives ingots,lukkez22,Buying 1 shulker of sand for 1 ingot,767
-2026-10-06 08:06,ingots per sand shulker,0.25,0.25,0.25,pitch,gives ingots,lemon4life_19661,Buying 1 shulker of sand for 0.25 ingots,768
-2026-10-06 08:39,ingots per sand shulker,1.5,1.5,1.5,pitch,takes ingots,snakob,Selling 1 shulker of sand for 1.5 ingots,769
-2026-10-06 14:30,ingots per sand shulker,0.75,0.75,0.75,pitch,gives ingots,sigmasweat186282,Buying 1 shulker of sand for 0.75 ingots,772
-2026-10-06 21:23,ingots per sand shulker,0.25,0.25,0.25,pitch,gives ingots,raekuuroo,Buying 1 shulker of sand for 0.25 ingots,775
-2026-10-13 13:59,ingots per 1 USD of ranks,6.012,6.012,6.012,pitch,gives ingots,raekuuroo,Buying 1 Purity rank: Silver ($4.99) for 30 ingots,810
-2026-10-15 22:57,ingots per sand shulker,0.75,0.75,0.75,pitch,takes ingots,dystopiandustin,Selling 1 shulker of sand for 0.75 ingots,824
+2026-08-22 12:00,ingots per sand shulker,1.0,1,1,chat,bid,bleakunit,Accepts a sand shulker as 1 ingot,https://discord.com/channels/1510397209072373881/1510397210620330222/1540766909203615845
+2026-08-24 00:47,ingots per 64 diamond blocks,8.0,8.0,8.0,pitch,ask,0starzos,Selling 1 stack of diamond blocks for 8 ingots,510
+2026-08-29 08:26,ingots per 1 USD,8.0,8.0,8.0,pitch,bid,imaginealt,Selling 8 ingots for $1,544
+2026-09-01 13:56,ingots per 1 USD,8.0,8.0,8.0,pitch,bid,imaginealt,Selling 8 ingots for $1,564
+2026-09-02 07:32,ingots per 1 USD,9.0,9.0,9.0,pitch,bid,imaginealt,Selling 9 ingots for $1,568
+2026-09-02 07:44,ingots per 1 USD,9.0,9.0,9.0,pitch,bid,ivlucy,Selling 9 ingots for $1,569
+2026-09-02 17:54,ingots per 1 USD of ranks,9.0,9.0,9.0,pitch,bid,raekuuroo,Buying 1 Purity rank: Platinum to Ultimate upgrade ($20) for 180 ingots,572
+2026-09-06 14:28,ingots per 1 USD,9.0,9.0,9.0,pitch,bid,rgd7,Selling 1 netherite block for $1,595
+2026-09-07 18:31,ingots per 1 USD,8.0,8.0,8.0,pitch,bid,ht0027,"Selling 8 ingots for $1, in bulk",602
+2026-09-12 15:16,ingots per sand shulker,1.0,1.0,1.0,pitch,ask,kithandthekin,Selling 5 shulkers of sand for 5 ingots,626
+2026-09-13 15:26,ingots per sand shulker,0.75,0.75,0.75,pitch,bid,raekuuroo,Buying 1 shulker of sand for 0.75 ingots,635
+2026-09-24 04:54,ingots per 1 USD of ranks,6.0,6.0,6.0,pitch,bid,bigstone0831,Buying 1 Purity rank upgrade ($30) for 180 ingots,693
+2026-10-04 14:14,ingots per 1 USD,9.0,9.0,9.0,pitch,bid,imaginealt,Selling 9 ingots for $1,755
+2026-10-05 22:27,ingots per sand shulker,0.5,0.5,0.5,pitch,bid,sigmasweat186282,Buying 1 shulker of sand for 0.5 ingots,762
+2026-10-06 04:47,ingots per sand shulker,0.75,0.75,0.75,pitch,bid,raekuuroo,Buying 1 shulker of sand for 0.75 ingots,764
+2026-10-06 07:59,ingots per sand shulker,1.0,1.0,1.0,pitch,bid,lukkez22,Buying 1 shulker of sand for 1 ingot,767
+2026-10-06 08:06,ingots per sand shulker,0.25,0.25,0.25,pitch,bid,lemon4life_19661,Buying 1 shulker of sand for 0.25 ingots,768
+2026-10-06 08:39,ingots per sand shulker,1.5,1.5,1.5,pitch,ask,snakob,Selling 1 shulker of sand for 1.5 ingots,769
+2026-10-06 14:30,ingots per sand shulker,0.75,0.75,0.75,pitch,bid,sigmasweat186282,Buying 1 shulker of sand for 0.75 ingots,772
+2026-10-06 21:23,ingots per sand shulker,0.25,0.25,0.25,pitch,bid,raekuuroo,Buying 1 shulker of sand for 0.25 ingots,775
+2026-10-13 13:59,ingots per 1 USD of ranks,6.012,6.012,6.012,pitch,bid,raekuuroo,Buying 1 Purity rank: Silver ($4.99) for 30 ingots,810
+2026-10-15 22:57,ingots per sand shulker,0.75,0.75,0.75,pitch,ask,dystopiandustin,Selling 1 shulker of sand for 0.75 ingots,824
 2026-10-18 21:31,ingots per sand shulker,1.296,1.296,1.296,auction,,snakob,27 shulkers for 35 ingots,879
 2026-10-20 13:45,ingots per sand shulker,1.296,1.296,1.296,auction,,dystopiandustin,54 shulkers for 70 ingots,887
 2026-10-21 03:05,ingots per sand shulker,1.185,1.185,1.185,auction,,dystopiandustin,54 shulkers for 64 ingots,896
-2026-10-21 12:00,ingots per sand shulker,0.75,0.75,0.75,chat,gives ingots,wolf025228,Accepts a sand shulker as 0.75 ingots,https://discord.com/channels/1510397209072373881/1510397210620330222/1562464084073386048
+2026-10-21 12:00,ingots per sand shulker,0.75,0.75,0.75,chat,bid,wolf025228,Accepts a sand shulker as 0.75 ingots,https://discord.com/channels/1510397209072373881/1510397210620330222/1562464084073386048
 2026-10-24 00:52,ingots per sand shulker,1.062,1.062,1.062,auction,,mythicframe,16 shulkers for 17 ingots,930
-2026-10-24 12:00,ingots per 64 diamond blocks,9.0,9,9,chat,gives ingots,bigstone0831,Wanted 3 stacks of diamond blocks for 27 ingots,https://discord.com/channels/1510397209072373881/1563585897000345631/1563614632634224823
+2026-10-24 12:00,ingots per 64 diamond blocks,9.0,9,9,chat,bid,bigstone0831,Wanted 3 stacks of diamond blocks for 27 ingots,https://discord.com/channels/1510397209072373881/1563585897000345631/1563614632634224823
 2026-10-24 12:00,ingots per 64 diamond blocks,8.5,8,9,chat,,snakob,"""8 is market price, 9 at a push""",https://discord.com/channels/1510397209072373881/1563585897000345631/1563631110422929469
 2026-10-24 16:12,ingots per 64 diamond blocks,18.0,18.0,18.0,auction,,ht0027,64 diamond blocks for 18 ingots,940
 2026-10-28 16:04,ingots per sand shulker,1.0,1.0,1.0,auction,,kithandthekin,9 shulkers for 9 ingots,957
-2026-10-29 12:11,ingots per 1 USD of ranks,6.0,6.0,6.0,pitch,gives ingots,bigstone0831,Buying 1 Purity rank ($15) for 90 ingots,880
-2026-11-01 12:00,ingots per 1 USD,7.5,7,8,shop,gives ingots,Da Plug,"Sells 7 ingots per USD, 8 for orders of 150 or more",https://discord.com/channels/1510397209072373881/1512751535539617863/1512764692605571152
-2026-11-05 12:00,ingots per 64 diamond blocks,9.0,9.0,9.0,shop,takes ingots,Da Plug,Sells diamond at 1 ingot per stack,https://discord.com/channels/1510397209072373881/1512751535539617863
-2026-11-05 12:00,ingots per 64 diamond blocks,9.0,9.0,9.0,shop,takes ingots,Da Plug,Sells diamond block at 9 ingots per stack,https://discord.com/channels/1510397209072373881/1512751535539617863
-2026-11-07 00:37,ingots per 1 USD of ranks,6.0,6.0,6.0,pitch,gives ingots,bigstone0831,Buying 1 Purity rank: Ultimate to Prestige upgrade ($30) for 180 ingots,924
+2026-10-29 12:11,ingots per 1 USD of ranks,6.0,6.0,6.0,pitch,bid,bigstone0831,Buying 1 Purity rank ($15) for 90 ingots,880
+2026-11-01 12:00,ingots per 1 USD,7.5,7,8,shop,bid,Da Plug,"Sells 7 ingots per USD, 8 for orders of 150 or more",https://discord.com/channels/1510397209072373881/1512751535539617863/1512764692605571152
+2026-11-05 12:00,ingots per 64 diamond blocks,9.0,9.0,9.0,shop,ask,Da Plug,Sells diamond at 1 ingot per stack,https://discord.com/channels/1510397209072373881/1512751535539617863
+2026-11-05 12:00,ingots per 64 diamond blocks,9.0,9.0,9.0,shop,ask,Da Plug,Sells diamond block at 9 ingots per stack,https://discord.com/channels/1510397209072373881/1512751535539617863
+2026-11-07 00:37,ingots per 1 USD of ranks,6.0,6.0,6.0,pitch,bid,bigstone0831,Buying 1 Purity rank: Ultimate to Prestige upgrade ($30) for 180 ingots,924
+2026-11-07 01:28,ingots per 1 USD of minecraft keys,12.857,12.857,12.857,pitch,bid,lake8445,Buying 1 Minecraft key for 180 ingots,925
 2026-11-08 12:00,ingots per sand shulker,0.875,0.75,1,chat,,unsecurable,"""a sand shulker is worth about .75 to 1 ingot""",https://discord.com/channels/1510397209072373881/1568712634885480574/1568797376259555349
 2026-11-10 13:16,ingots per sand shulker,1.185,1.185,1.185,auction,,kithandthekin,27 shulkers for 32 ingots,1048
-2026-11-11 17:53,ingots per sand shulker,1.0,1.0,1.0,pitch,gives ingots,lukkez22,Buying 1 shulker of sand for 1 ingot,944
+2026-11-11 17:53,ingots per sand shulker,1.0,1.0,1.0,pitch,bid,lukkez22,Buying 1 shulker of sand for 1 ingot,944
 2026-11-12 13:40,ingots per sand shulker,1.167,1.167,1.167,auction,,l3nny5665,12 shulkers for 14 ingots,1056
-2026-11-13 23:23,ingots per 1 USD,8.0,8.0,8.0,pitch,takes ingots,creeperwing,Buying 8 ingots for $1,952
-2026-11-14 20:46,ingots per 1 USD,6.5,6.5,6.5,pitch,takes ingots,creeperwing,Buying 6.5 ingots for $1,956
-2026-11-19 12:00,ingots per sand shulker,1.0,1.0,1.0,shop,gives ingots,AF Shop,Buys sand at 1 ingot per shulker,https://discord.com/channels/1510397209072373881/1511803706323112099
-2026-11-19 12:00,ingots per 1 USD,6.0,5,7,shop,gives ingots,AF Shop,Counts 1 USD on PayPal as 5 to 7 ingots,https://discord.com/channels/1510397209072373881/1511803706323112099/1535657485787205632
-2026-11-19 12:00,ingots per 1 USD of ranks,5.0,5,5,shop,gives ingots,AF Shop,Counts 1 USD of ranks as 5 ingots,https://discord.com/channels/1510397209072373881/1511803706323112099/1535657485787205632
-2026-11-23 19:33,ingots per 1 USD,6.0,6.0,6.0,pitch,gives ingots,unsecurable,Selling 6 ingots for $1,1022
-2026-11-27 01:22,ingots per 64 diamond blocks,9.0,9.0,9.0,pitch,takes ingots,m3nacetos0c1ety,Selling 1 stack of diamonds for 1 ingot,1038
-2026-11-29 11:23,ingots per 1 USD,8.0,8.0,8.0,pitch,gives ingots,kithandthekin,Selling 80 ingots for $10,1057
-2026-11-30 07:25,ingots per sand shulker,1.0,1.0,1.0,pitch,gives ingots,mobapedia,Buying 1 shulker of sand for 1 ingot,1063
-2026-11-30 19:17,ingots per 1 USD,8.64,8.64,8.64,pitch,gives ingots,snakob,Selling 48 netherite blocks for $50,1067
-2026-12-01 12:00,ingots per sand shulker,0.75,0.75,0.75,shop,gives ingots,Dung Deals,Buys sand at 0.75 ingots per shulker,https://discord.com/channels/1510397209072373881/1518625835752620184
-2026-12-01 12:00,ingots per sand shulker,1.5,1.5,1.5,shop,takes ingots,Dung Deals,Sells sand at 1.5 ingots per shulker,https://discord.com/channels/1510397209072373881/1518625835752620184
-2026-12-01 12:00,ingots per 1 USD,5.0,5,5,shop,gives ingots,Dung Deals,Counts 1 USD as 5 ingots,https://discord.com/channels/1510397209072373881/1518625835752620184/1537592670837542912
-2026-12-02 05:27,ingots per sand shulker,1.125,1.0,1.25,pitch,gives ingots,mobapedia,"Buying 1 shulker of sand for 1 ingot, and 1 more price",1085
-2026-12-04 12:00,ingots per sand shulker,1.25,1.25,1.25,shop,takes ingots,Purity Shop,Sells sand at 1.25 ingots per shulker,https://discord.com/channels/1510397209072373881/1578410093752614944
-2026-12-10 03:18,ingots per 1 USD,7.0,7.0,7.0,pitch,gives ingots,killa902,Selling 7 ingots for $1,1179
-2026-12-10 21:40,ingots per 1 USD of ranks,7.0,7.0,7.0,pitch,gives ingots,unsecurable,Buying 1 Purity rank: Ultimate to Prestige upgrade ($30) for 210 ingots,1191
-2026-12-10 21:40,ingots per 1 USD,7.0,7.0,7.0,pitch,gives ingots,unsecurable,Selling 7 ingots for $1,1191
-2026-12-13 16:04,ingots per sand shulker,1.0,1.0,1.0,pitch,gives ingots,raekuuroo,Buying 1 shulker of sand for 1 ingot,1233
-2026-12-14 16:05,ingots per sand shulker,1.0,1.0,1.0,pitch,takes ingots,dudesk1,Selling 1 shulker of sand for 1 ingot,1243
+2026-11-13 23:23,ingots per 1 USD,8.0,8.0,8.0,pitch,ask,creeperwing,Buying 8 ingots for $1,952
+2026-11-14 20:46,ingots per 1 USD,6.5,6.5,6.5,pitch,ask,creeperwing,Buying 6.5 ingots for $1,956
+2026-11-19 12:00,ingots per sand shulker,1.0,1.0,1.0,shop,bid,AF Shop,Buys sand at 1 ingot per shulker,https://discord.com/channels/1510397209072373881/1511803706323112099
+2026-11-19 12:00,ingots per 1 USD,6.0,5,7,shop,bid,AF Shop,Counts 1 USD on PayPal as 5 to 7 ingots,https://discord.com/channels/1510397209072373881/1511803706323112099/1535657485787205632
+2026-11-19 12:00,ingots per 1 USD of ranks,5.0,5,5,shop,bid,AF Shop,Counts 1 USD of ranks as 5 ingots,https://discord.com/channels/1510397209072373881/1511803706323112099/1535657485787205632
+2026-11-23 19:33,ingots per 1 USD,6.0,6.0,6.0,pitch,bid,unsecurable,Selling 6 ingots for $1,1022
+2026-11-27 01:22,ingots per 64 diamond blocks,9.0,9.0,9.0,pitch,ask,m3nacetos0c1ety,Selling 1 stack of diamonds for 1 ingot,1038
+2026-11-29 11:23,ingots per 1 USD,8.0,8.0,8.0,pitch,bid,kithandthekin,Selling 80 ingots for $10,1057
+2026-11-30 07:25,ingots per sand shulker,1.0,1.0,1.0,pitch,bid,mobapedia,Buying 1 shulker of sand for 1 ingot,1063
+2026-11-30 19:17,ingots per 1 USD,8.64,8.64,8.64,pitch,bid,snakob,Selling 48 netherite blocks for $50,1067
+2026-12-01 12:00,ingots per sand shulker,0.75,0.75,0.75,shop,bid,Dung Deals,Buys sand at 0.75 ingots per shulker,https://discord.com/channels/1510397209072373881/1518625835752620184
+2026-12-01 12:00,ingots per sand shulker,1.5,1.5,1.5,shop,ask,Dung Deals,Sells sand at 1.5 ingots per shulker,https://discord.com/channels/1510397209072373881/1518625835752620184
+2026-12-01 12:00,ingots per 1 USD,5.0,5,5,shop,bid,Dung Deals,Counts 1 USD as 5 ingots,https://discord.com/channels/1510397209072373881/1518625835752620184/1537592670837542912
+2026-12-02 05:27,ingots per sand shulker,1.125,1.0,1.25,pitch,bid,mobapedia,"Buying 1 shulker of sand for 1 ingot, and 1 more price",1085
+2026-12-04 12:00,ingots per sand shulker,1.25,1.25,1.25,shop,ask,Purity Shop,Sells sand at 1.25 ingots per shulker,https://discord.com/channels/1510397209072373881/1578410093752614944
+2026-12-10 03:18,ingots per 1 USD,7.0,7.0,7.0,pitch,bid,killa902,Selling 7 ingots for $1,1179
+2026-12-10 21:40,ingots per 1 USD of ranks,7.0,7.0,7.0,pitch,bid,unsecurable,Buying 1 Purity rank: Ultimate to Prestige upgrade ($30) for 210 ingots,1191
+2026-12-10 21:40,ingots per 1 USD,7.0,7.0,7.0,pitch,bid,unsecurable,Selling 7 ingots for $1,1191
+2026-12-12 22:22,ingots per 1 USD of minecraft keys,7.857,7.857,7.857,pitch,ask,bradleyneo100,Selling 1 Minecraft key for 110 ingots,1225
+2026-12-13 16:04,ingots per sand shulker,1.0,1.0,1.0,pitch,bid,raekuuroo,Buying 1 shulker of sand for 1 ingot,1233
+2026-12-14 16:05,ingots per sand shulker,1.0,1.0,1.0,pitch,ask,dudesk1,Selling 1 shulker of sand for 1 ingot,1243
 2026-12-15 08:34,ingots per 1 USD,9.29,9.29,9.29,auction,,sooshon,32 netherite blocks for $31,1362
-2026-12-19 12:00,ingots per sand shulker,1.0,1.0,1.0,shop,gives ingots,Spawng00ds,Buys sand at 1 ingot per shulker,https://discord.com/channels/1510397209072373881/1512516374751219762
-2026-12-19 12:00,ingots per 64 diamond blocks,9.0,9,9,chat,gives ingots,miankort,Accepts 8 diamonds as 0.125 ingots,https://discord.com/channels/1510397209072373881/1583930713512612032
-2026-12-19 12:00,ingots per 1 USD of ranks,6.0,6,6,shop,gives ingots,Spawng00ds,Counts 1 USD of ranks or badges as 6 ingots,https://discord.com/channels/1510397209072373881/1512516374751219762/1583950164110872738
-2026-12-20 12:00,ingots per sand shulker,1.0,1.0,1.0,shop,gives ingots,Sillyteam Incorporated,Buys sand at 1 ingot per shulker,https://discord.com/channels/1510397209072373881/1580226698023276664
+2026-12-19 12:00,ingots per sand shulker,1.0,1.0,1.0,shop,bid,Spawng00ds,Buys sand at 1 ingot per shulker,https://discord.com/channels/1510397209072373881/1512516374751219762
+2026-12-19 12:00,ingots per 64 diamond blocks,9.0,9,9,chat,bid,miankort,Accepts 8 diamonds as 0.125 ingots,https://discord.com/channels/1510397209072373881/1583930713512612032
+2026-12-19 12:00,ingots per 1 USD of ranks,6.0,6,6,shop,bid,Spawng00ds,Counts 1 USD of ranks or badges as 6 ingots,https://discord.com/channels/1510397209072373881/1512516374751219762/1583950164110872738
+2026-12-20 12:00,ingots per sand shulker,1.0,1.0,1.0,shop,bid,Sillyteam Incorporated,Buys sand at 1 ingot per shulker,https://discord.com/channels/1510397209072373881/1580226698023276664
 2026-12-20 23:17,ingots per sand shulker,1.0,1.0,1.0,auction,,mythicframe,15 shulkers for 15 ingots,1451
-2026-12-21 12:00,ingots per 1 USD,5.0,5.0,5.0,shop,gives ingots,Purity Shop,Lists 113 prices in both ingots and USD,https://discord.com/channels/1510397209072373881/1578410093752614944
-2026-12-21 22:16,ingots per sand shulker,1.0,1.0,1.0,pitch,takes ingots,m3nacetos0c1ety,Selling 1 shulker of sand for 1 ingot,1340
+2026-12-21 12:00,ingots per 1 USD,5.0,5.0,5.0,shop,bid,Purity Shop,Lists 113 prices in both ingots and USD,https://discord.com/channels/1510397209072373881/1578410093752614944
+2026-12-21 22:16,ingots per sand shulker,1.0,1.0,1.0,pitch,ask,m3nacetos0c1ety,Selling 1 shulker of sand for 1 ingot,1340
 2026-12-23 12:00,ingots per 1 USD,8.0,8,8,chat,,bleakunit,"8 ingots to 1 USD, for a charity auction",https://discord.com/channels/1510397209072373881/1585133167315001397/1585133195115106315
