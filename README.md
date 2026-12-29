@@ -14,7 +14,7 @@ data from auctions, trade-reports, trade-pitches, and shops in purity trade hub 
 **good to know:**
  - prices are in netherite ingots, and are per shulker for most items
  - items that get cheaper in bulk are adjusted for lot size by default, you can turn this off
- - averages leave out mixed lots, fixed price auctions, and anything unconfirmed
+ - averages leave out mixed lots, fixed price auctions, and anything unsure
 
 **links:** the address bar always has what you're looking at, so just copy it. examples: `#prices/xp-bottle`, `#auctions/1362`, `#shops/shop/dung-deals`, `#rates/sand`, `#trades/lukkez22`
 

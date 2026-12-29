@@ -48,16 +48,16 @@ const addAuctions = answers => {
             if (currency === "ingot" && seller !== "Deleted User" && winner !== "Deleted User" && same > used) by = "trade report"
             else if (x.seller_confirmed) by = "seller"
             else {
-                status = "unconfirmed"
-                confidence = "unsure"
-                note = (note + " Highest bid, but the seller never confirmed it and no trade report matches.").trim()
+                if (confidence === "unsure") status = "unconfirmed"
+                else confidence = "fairly sure"
+                note = (note + " The auction ended on this bid, but the seller never confirmed it.").trim()
             }
         }
         const [basis, count] = perUnit(x.item, x.amount, x.unit, known), bids = chat.filter(m => m.author.id !== post.author.id && isBid(m)), old = done.get(x.thread_id)
         if (!old) number++
         done.set(x.thread_id, {number: old?.number ?? number, posted: new Date(posted).toISOString(), item: x.item, amount: x.amount, unit: x.unit, status, seller, winner, price, currency,
             price_each: price !== null && currency === "ingot" && x.unit !== "lot" ? round(price / count, 4) : null, price_each_unit: basis, confidence, confirmed_by: by, fixed_price: Boolean(x.fixed_price),
-            note, bids: bids.length, bidders: new Set(bids.map(m => m.author.id)).size, thread_id: x.thread_id})
+            note, bids: bids.length, bidders: new Set(bids.map(m => m.author.id)).size, thread_id: x.thread_id, ...(x.left_out && {left_out: true})})
         justRead.add(x.thread_id)
         added++
     }

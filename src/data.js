@@ -48,7 +48,7 @@ const CONFIDENCE = {"unsure": 0, "fairly sure": 1, "sure": 2}
 const CONFIRMED = {"trade report": "report", "several auctions add up to a trade report": "sum", "seller": "seller"}
 const makeAuctions = list => list.map(a => ({
     n: a.number, t: Date.parse(a.posted), item: a.item, q: a.amount, u: a.unit, b: a.price_each_unit, s: a.status, a: a.seller, w: a.winner,
-    p: a.price, c: a.currency, e: a.price_each, k: CONFIDENCE[a.confidence], note: a.note, v: CONFIRMED[a.confirmed_by] || "", f: +a.fixed_price,
+    p: a.price, c: a.currency, e: a.price_each, k: CONFIDENCE[a.confidence], note: a.note, v: CONFIRMED[a.confirmed_by] || "", f: +a.fixed_price, ...(a.left_out && {x: 1}),
     ch: a.thread_id, bids: a.bids, ppl: a.bidders,
 }))
 

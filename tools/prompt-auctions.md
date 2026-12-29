@@ -10,7 +10,10 @@ Reply with only a JSON array, one object per auction:
 - price: total for the whole lot. currency is ingot, or for example usd
 - seller_confirmed: true only if the seller said so in the thread (named, tagged or replied to the winner)
 - fixed_price: add "fixed_price": true only if the post sells at a set low price instead of real bidding
-- confidence: sure, fairly sure or unsure. mark everything you had to guess as unsure and say why in note. never state a guess as fact
+- if the auction ended on a normal bid, it's sold even if the seller never replied. use seller_confirmed false for that
+- a bid below the starting price that the seller never accepted is unsold
+- confidence: sure, fairly sure (likely right, say what's uncertain in note) or unsure (only when the price, item or winner really can't be told, like joke bids or a missing amount)
+- left_out: add "left_out": true for real sales where the price says nothing about the item, like a buyer who misread the lot or a giveaway
 
 Rules:
 - the winning bid is usually the one the seller replied to. watch for joke bids, retracted bids and late bids
