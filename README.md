@@ -17,7 +17,7 @@ i had to scrape and analyze this data myself. because of this, updating official
 1. open discord in your browser and paste a script from `tools` into the console with your token at the top
     - `scrape-trade-reports.js` gets trade reports and checks that each ✅ is really from the bot
     - `scrape-auctions.js` gets auctions and their threads
-    - `scrape-trade-pitches.js` gets trade pitches, and also works for shops
+    - `scrape-trade-pitches.js` gets trade pitches, and also works for shops (run for each shop channel)
 2. choose the current file from `data/raw` when it asks. it scrapes until the last message in that file, adds the new ones, and downloads the full updated file
 3. replace the old file with it. trade reports are done at this point
 4. new auctions and pitches still have to be read by an llm. open `tools/llm.html` on the site (or your own copy), give the files it makes to an llm, add the replies, and put what it downloads in `data/analyzed`
