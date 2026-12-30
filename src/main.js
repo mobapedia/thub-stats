@@ -2,9 +2,11 @@
 const slug = name => name.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")
 // each tab adds what to do with the part of the link after its name
 const ROUTES = {}
+// what to put in the link for a search. a plain number would open that auction or pitch instead
+const searchPath = text => { text = text.trim().replace(/^#(?=\d+$)/, "").replaceAll("/", " "); return text }
 // puts what's open in the address bar so it can be shared. replace = don't add a step to the back button
 const setPath = (tab, sub, replace) => {
-    const now = location.hash, next = "#" + tab + (sub === "" || sub == null ? "" : "/" + String(sub).split("/").map(encodeURIComponent).join("/"))
+    const now = location.hash, next = "#" + tab + (sub === "" || sub == null ? "" : "/" + String(sub).split("/").map(x => encodeURIComponent(x).replaceAll("%20", "+")).join("/"))
     if (now === next || now && !now.startsWith("#" + tab)) return
     history[replace || !now.includes("/") ? "replaceState" : "pushState"](null, "", next)
 }

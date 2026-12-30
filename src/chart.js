@@ -42,8 +42,14 @@ function tvChart(box,o){
  line.attachPrimitive({attached(p){redraw=p.requestUpdate},paneViews:()=>[{zOrder:()=>"normal",renderer:()=>({draw:t=>t.useMediaCoordinateSpace(paint)})}]})
  function find(p){if(!p||!S.items.length)return null;if(o.kind==="price"&&(S.g==="x"||S.view==="dots")){let b=null,d=S.g==="x"?60:14;for(const i of S.items){const q=Math.hypot(X(i.x)-p.x,(Y(i.v)-p.y)*(S.g==="x"?.25:1));if(q<d){d=q;b=i}}if(b)return{a:b.x,z:b.x,r:[b],one:b};if(S.g==="x")return null}
   const l=ts.coordinateToLogical(p.x);if(l==null)return null;const t=A0+l*HR;return S.b.find(b=>t>=b.a&&t<b.z)||null}
- c.subscribeCrosshairMove(e=>{const h=find(e.point);if((h&&h.a)!==(S.hit&&S.hit.a)||!!h!==!!S.hit||h&&h.one!==S.hit.one){S.hit=h;o.legend(h,S.g);redraw()}box.style.cursor=h&&h.r.length?"pointer":""})
- c.subscribeClick(e=>{const h=find(e.point);if(h&&h.r.length)o.click(h,S.g)})
+ c.subscribeCrosshairMove(e=>{const h=find(e.point);if((h&&h.a)!==(S.hit&&S.hit.a)||!!h!==!!S.hit||h&&h.one!==S.hit.one){S.hit=h;o.legend(h,S.g);redraw()}})
+ // the wheel scrolls the page unless the graph was clicked or dragged first, so it doesn't catch you on the way down.
+ // ctrl + wheel (or pinching on a trackpad) always zooms, and scrolling sideways always moves the graph
+ let active=false
+ box.addEventListener("pointerdown",()=>{active=true;setting("wheel","1")});box.addEventListener("pointerleave",()=>{active=false})
+ box.addEventListener("wheel",e=>{if(active||e.ctrlKey||e.metaKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)||box.closest(".full"))return;e.stopPropagation();if(!setting("wheel")){setting("wheel","1");const t=document.createElement("div");t.className="zh";t.textContent="Click the graph to zoom with the scroll wheel";box.append(t);setTimeout(()=>t.remove(),2500)}},{capture:true,passive:true})
+ // double click shows what's behind that point in the list below
+ c.subscribeDblClick(e=>{const h=find(e.point);if(h&&h.r.length)o.click(h,S.g)})
  ts.subscribeVisibleLogicalRangeChange(()=>regroup())
  // drag up or down to move prices too, like tradingview does once auto scale is off
  let from=null;const auto=v=>{S.auto=v;ps.applyOptions({autoScale:v});o.auto?.(v)}
