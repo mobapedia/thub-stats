@@ -1,6 +1,6 @@
 **https://mobapedia.github.io/thub-stats**
 
-data from auctions, trade-reports, trade-pitches, and shops in pvtradehub as of dec 24, 2026. auctions, trade pitches, and shops were run through an llm for analysis, so expect some mistakes.
+data from auctions, trade-reports, trade-pitches, and shops in pvtradehub as of jan 1, 2027. auctions, trade pitches, and shops were run through an llm for analysis, so expect some mistakes.
 
 **files:**
  - `index.html` and `src` are the site. there's nothing to build, it reads the files in `data` when it opens

@@ -212,7 +212,7 @@ Alt's Block Market,sells,Slime Block,1,stack,0.5,,0.00781,0.5,13.5,,,,2026-12-06
 Alt's Block Market,sells,Slime Block,1,shulker,8,,0.00463,0.2963,8,,,,2026-12-06
 The Grocery Store,sells,Emerald Block,1,shulker,4.5,,0.0026,0.1667,4.5,,,,2026-07-20
 The Grocery Store,sells,Elytra,1,item,2,,2,2,54,"only with sugar cane and gunpowder, a trident or a mace",,yes,2026-06-22
-The Grocery Store,sells,Mace,1,item,14,,14,14,378,Density V,,,2026-06-22
+The Grocery Store,sells,Mace,1,item,10,,10,10,270,Density V,,,2026-12-30
 The Grocery Store,sells,XP Bottle,1,shulker,4,,0.00231,0.1481,4,,,,2026-12-13
 The Grocery Store,sells,Golden Apple,1,shulker,3.5,,0.00203,0.1296,3.5,,,,2026-12-13
 The Grocery Store,sells,Golden Carrot,1,shulker,1,,0.00058,0.037,1,,,,2026-12-13
@@ -708,3 +708,9 @@ Da Plug,sells,Slime Block,1,shulker,4,,0.00231,0.1481,4,,,,2026-11-05
 Da Plug,sells,XP Bottle,1,shulker,4,,0.00231,0.1481,4,,,,2026-11-05
 OwO's Mapart Market,sells,Map Art (per map),9,item,1,,0.11111,7.1111,192,,,,2026-09-19
 LARP,sells,Custom Armor Set,1,shulker,420,,15.55556,15.5556,420,"420 to 690, or $50 to $69",,,2026-12-06
+KHF Emporium,sells,End Crystal,1,shulker,7.5,,0.00434,0.2778,7.5,,,,2026-12-29
+KHF Emporium,sells,TNT,1,shulker,6,,0.00347,0.2222,6,,,,2026-12-29
+KHF Emporium,sells,Elytra,1,item,2.5,,2.5,2.5,67.5,,,,2026-12-29
+KHF Emporium,sells,Nether Star,6,item,1,,0.16667,10.6667,288,,,,2026-12-29
+KHF Emporium,sells,Nether Star,16,item,2,,0.125,8,216,,,,2026-12-29
+KHF Emporium,sells,Nether Star,1,stack,7,,0.10938,7,189,,,,2026-12-29

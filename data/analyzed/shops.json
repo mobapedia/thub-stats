@@ -57,6 +57,14 @@
    "closed": false
   },
   {
+   "name": "KHF Emporium",
+   "run_by": ".zflip",
+   "channel_id": "1586771575321919519",
+   "updated": "2026-12-29",
+   "note": "Also takes sand: 3 shulkers for an elytra with a shulker of rockets, or 1 shulker for 2 shulkers of totems.",
+   "closed": false
+  },
+  {
    "name": "LARP",
    "run_by": "sooshon and miankort",
    "channel_id": "1577207090412265472",
@@ -84,8 +92,8 @@
    "name": "Sillyteam Incorporated",
    "run_by": "twistedmedia",
    "channel_id": "1580226698023276664",
-   "updated": "2026-12-20",
-   "note": "Minimum order 5 ingots.",
+   "updated": "2026-12-29",
+   "note": "Minimum order 5 ingots. Free map art with orders over 10 ingots until March.",
    "closed": false
   },
   {
@@ -100,7 +108,7 @@
    "name": "The Grocery Store",
    "run_by": "prof_62",
    "channel_id": "1512735740717568010",
-   "updated": "2026-12-13",
+   "updated": "2026-12-30",
    "note": "",
    "closed": false
   }
@@ -2606,9 +2614,9 @@
    "item": "Mace",
    "amount": 1,
    "unit": "item",
-   "price": 14.0,
+   "price": 10.0,
    "note": "Density V",
-   "listed": "2026-06-22"
+   "listed": "2026-12-30"
   },
   {
    "shop": "The Grocery Store",
@@ -7199,6 +7207,60 @@
    "price": 420,
    "note": "420 to 690, or $50 to $69",
    "listed": "2026-12-06"
+  },
+  {
+   "shop": "KHF Emporium",
+   "type": "sells",
+   "item": "End Crystal",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 7.5,
+   "listed": "2026-12-29"
+  },
+  {
+   "shop": "KHF Emporium",
+   "type": "sells",
+   "item": "TNT",
+   "amount": 1,
+   "unit": "shulker",
+   "price": 6.0,
+   "listed": "2026-12-29"
+  },
+  {
+   "shop": "KHF Emporium",
+   "type": "sells",
+   "item": "Elytra",
+   "amount": 1,
+   "unit": "item",
+   "price": 2.5,
+   "listed": "2026-12-29"
+  },
+  {
+   "shop": "KHF Emporium",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 6,
+   "unit": "item",
+   "price": 1.0,
+   "listed": "2026-12-29"
+  },
+  {
+   "shop": "KHF Emporium",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 16,
+   "unit": "item",
+   "price": 2.0,
+   "listed": "2026-12-29"
+  },
+  {
+   "shop": "KHF Emporium",
+   "type": "sells",
+   "item": "Nether Star",
+   "amount": 1,
+   "unit": "stack",
+   "price": 7.0,
+   "listed": "2026-12-29"
   }
  ]
 }
