@@ -1,10 +1,10 @@
 // trade pitches and shops: gets every message
 // paste into the browser console on discord.com and choose the current file (trade_pitches.json or one from data/raw/shops).
-// stops at the last message in it and downloads the updated file. it uses the channel the file is from
+// it gets every message again (100 per request), so edits are included, and downloads the updated file.
+// it uses the channel the file is from, and deleted messages are kept
 {
     const token = "" // your discord token, never share or upload it
     let channel = "1510397210620330222"
-    const recheckDays = 0 // 0 = only new messages
     const fileName = "trade_pitches.json"
     const delay = 5000
 
@@ -13,7 +13,7 @@
     // discord marks reactions you made yourself, this hides that
     const hideMe = m => { for (const r of m.reactions || []) r.me = r.me_burst = r.burst_me = false; return m }
     const byId = (a, b) => BigInt(a.id) < BigInt(b.id) ? -1 : 1 // ids are too big for normal numbers so they need BigInt
-    let int, offset, page = 0, busy = false, waitUntil = 0, failures = 0, known = [], stopAt = "", saveAs = fileName
+    let int, offset, page = 0, busy = false, waitUntil = 0, failures = 0, known = [], saveAs = fileName
     const found = new Map()
     const log = (...args) => console.log(`[${new Date().toLocaleTimeString()}]`, ...args)
     // asks for the file you already have, so only newer messages are scraped and then added to it
@@ -41,12 +41,6 @@
         button("Cancel", () => box.remove())
         document.body.append(box)
         log("choose the current " + fileName + " in the box at the top of the page")
-    }
-    // the last message to go back to. messages from the last few days before it are checked again
-    const lastKnown = known => {
-        if (!known.length) return ""
-        const cutoff = Date.parse(known.at(-1).timestamp) - recheckDays * 864e5
-        return known.filter(m => Date.parse(m.timestamp) <= cutoff).at(-1)?.id || ""
     }
     const addTo = (known, fresh) => {
         const all = new Map(known.map(m => [m.id, m]))
@@ -86,11 +80,9 @@
                 if ([400, 401, 403, 404].includes(res.status)) return stop(`discord said ${res.status} ${data.message}`)
                 if (!res.ok) throw new Error(`${res.status} ${data.message}`)
                 failures = 0
-                const fresh = data.filter(m => !stopAt || BigInt(m.id) > BigInt(stopAt))
-                for (const m of fresh) found.set(m.id, hideMe(m))
-                if (fresh.length === 0 || fresh.length < data.length) {
+                for (const m of data) found.set(m.id, hideMe(m))
+                if (data.length < 100) {
                     clearInterval(int)
-                    if (!found.size) return log("nothing new, your file is up to date")
                     save()
                     return log("all done")
                 }
@@ -107,7 +99,6 @@
     start((list, name) => {
         known = list
         if (known.length) [channel, saveAs] = [known[0].channel_id, name.replace(/ \(\d+\)(?=\.json$)/, "")]
-        stopAt = lastKnown(known)
         scrape()
     })
 }

@@ -1,10 +1,9 @@
 // auctions: gets every post, then every message inside each auction's thread
 // paste into the browser console on discord.com and choose the current auctions_with_threads.json.
-// stops at the last auction in it and downloads the updated file
+// it lists every auction (100 per request), then only reads the chats that are new or got messages since, and downloads the updated file
 {
     const token = "" // your discord token, never share or upload it
     const channel = "1510397210813272104"
-    const recheckDays = 7 // also checks the last few days again, for auctions that were still going. 0 = only new ones
     const fileName = "auctions_with_threads.json"
     const messageDelay = 5000
     const threadDelay = 1500
@@ -95,12 +94,6 @@
         document.body.append(box)
         log("choose the current " + fileName + " in the box at the top of the page")
     }
-    // the last message to go back to. messages from the last few days before it are checked again
-    const lastKnown = known => {
-        if (!known.length) return ""
-        const cutoff = Date.parse(known.at(-1).timestamp) - recheckDays * 864e5
-        return known.filter(m => Date.parse(m.timestamp) <= cutoff).at(-1)?.id || ""
-    }
     const addTo = (known, fresh) => {
         const all = new Map(known.map(m => [m.id, m]))
         for (const m of fresh) all.set(m.id, m)
@@ -108,7 +101,8 @@
         return [...all.values()].sort(byId)
     }
 
-    let known = [], stopAt = ""
+    let known = [], unchanged = () => null
+    const stopAt = ""
 
     // progress is kept in the browser's storage, so an unfinished run survives closing the tab
     let db
@@ -165,11 +159,15 @@
             if (id && id !== channel && !owner.has(id)) owner.set(id, m)
         }
 
+        for (const [id, m] of owner) {
+            const messages = !threads.has(id) && unchanged(m)
+            if (messages) threads.set(id, {messages})
+        }
         const todo = [...owner.keys()].filter(id => !threads.has(id))
         const pages = todo.reduce((n, id) => n + Math.ceil(((owner.get(id).thread?.message_count || 0) + 1) / 100), 0)
         let i = 0, current = [], total = 0, failed = 0, short = 0
         startedAt = Date.now()
-        log(`PART 2: ${owner.size} threads in ${messages.length} messages, ${threads.size} done earlier, ${todo.length} to go = about ${pages} requests, ~${time(pages * threadDelay)}`)
+        log(`PART 2: ${owner.size} threads in ${messages.length} messages, ${threads.size} already up to date, ${todo.length} to go = about ${pages} requests, ~${time(pages * threadDelay)}`)
         window.stopScript = () => { clearInterval(int); log("stopped, paste the script again to continue") }
 
         const next = result => {
@@ -224,7 +222,14 @@
     opening.onerror = () => log(`STOPPED: the browser's storage isn't available (${opening.error.message})`)
     opening.onsuccess = () => start(async list => {
         known = list
-        stopAt = lastKnown(known)
+        const old = new Map(known.map(m => [m.id, m]))
+        // discord says what the last message in each thread is, so a chat is only read again if that changed
+        unchanged = m => {
+            const before = old.get(m.id)
+            if (!before?.threadMessages) return null
+            const last = m.thread?.last_message_id, newest = before.threadMessages.reduce((max, x) => BigInt(x.id) > max ? BigInt(x.id) : max, 0n)
+            return !last || BigInt(last) <= newest || last === before.thread?.last_message_id ? before.threadMessages : null
+        }
         db = opening.result
         if (startOver) await storage("readwrite", s => s.clear())
         const messages = await storage("readonly", s => s.get("messages"))

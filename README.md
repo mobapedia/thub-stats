@@ -14,11 +14,22 @@ to run it yourself, open `index.html` (loads the data from this repo) or run `py
 
 ## updating data
 i had to scrape and analyze this data myself. because of this, updating official data is kinda a pain and will likely be done rarely. this project could be massively improved with data from the bot but we all know that's never happening.. if you want to scrape the data yourself:
-1. open discord in your browser and paste a script from `tools` into the console with your token at the top
-    - `scrape-trade-reports.js` gets trade reports and checks that each ✅ is really from the bot
-    - `scrape-auctions.js` gets auctions and their threads
-    - `scrape-trade-pitches.js` gets trade pitches, and also works for shops (run for each shop channel)
-2. choose the current file from `data/raw` when it asks. it scrapes until the last message in that file, adds the new ones, and downloads the full updated file
-3. replace the old file with it. trade reports are done at this point
+1. open discord in your browser, put your token at the top of `tools/scrape-all.js`, and paste it into the console
+2. choose what to do in the box at the top of the page
+    - update from a zip or your `data/raw` folder: only gets what's new or changed
+    - scrape everything: starts from nothing, takes a few hours
+3. unzip what it downloads into `data` and replace the old files. trade reports are done at this point
 4. new auctions and pitches still have to be read by an llm. open `tools/llm.html` on the site (or your own copy), give the files it makes to an llm, add the replies, and put what it downloads in `data/analyzed`
-5. for the spreadsheets, open the site with the new data, click "All" under spreadsheets in the settings, and replace the files in `data/csv`
+5. shop prices go in `data/analyzed/shops.json` by hand
+6. for the spreadsheets, open the site with the new data, click "All" under spreadsheets in the settings, and replace the files in `data/csv`
+
+keep the discord tab open and visible while it runs. if it gets interrupted, paste it again and it continues
+
+**what an update checks:**
+ - auctions: every auction is listed again, and its chat is read again if anyone said something since last time. so auctions that were still going get finished, no matter how old they are. `llm.html` also gives you those again if there was no proof of a sale yet
+ - trade pitches and shops: every message again, so edits are included. new shops are found automatically
+ - trade reports: new ones, and the last 3 days again for late confirmations. set `checkEdits` to true to also get edits to older ones (about 6 minutes longer)
+ - not noticed: edits inside an auction's chat if nobody said anything after
+ - deleted messages stay in the data
+
+to only do one thing, remove the rest from `parts` at the top, or use `scrape-trade-reports.js`, `scrape-auctions.js`, or `scrape-trade-pitches.js` (also works for a single shop). those ask for one file instead of a zip

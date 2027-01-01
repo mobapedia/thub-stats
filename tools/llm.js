@@ -57,7 +57,7 @@ const addAuctions = answers => {
         if (!old) number++
         done.set(x.thread_id, {number: old?.number ?? number, posted: new Date(posted).toISOString(), item: x.item, amount: x.amount, unit: x.unit, status, seller, winner, price, currency,
             price_each: price !== null && currency === "ingot" && x.unit !== "lot" ? round(price / count, 4) : null, price_each_unit: basis, confidence, confirmed_by: by, fixed_price: Boolean(x.fixed_price),
-            note, bids: bids.length, bidders: new Set(bids.map(m => m.author.id)).size, thread_id: x.thread_id, ...(x.left_out && {left_out: true})})
+            note, bids: bids.length, bidders: new Set(bids.map(m => m.author.id)).size, thread_id: x.thread_id, ...(x.left_out && {left_out: true}), messages_read: chat.length})
         justRead.add(x.thread_id)
         added++
     }
@@ -69,8 +69,8 @@ const auctionsToRead = () => {
     const done = new Map(raw.auctions.map(a => [a.thread_id, a])), out = []
     for (const p of raw.threads) {
         const id = p.thread?.id, old = done.get(id)
-        // new ones, and ones that were still open when they were read and have new messages since
-        if (!id || !p.threadMessages || justRead.has(id) || old && (old.status !== "open" || Date.parse(p.threadMessages.at(-1)?.timestamp) <= lastRead)) continue
+        // new ones, and ones without proof of a sale that have new messages since they were read (still open back then, or the seller answered late)
+        if (!id || !p.threadMessages || justRead.has(id) || old && (old.confirmed_by || chatOf(p).length <= (old.messages_read ?? 0))) continue
         const chat = chatOf(p), messages = new Map(chat.map(m => [m.id, m])), when = m => m.timestamp.slice(5, 16).replace("T", " ")
         out.push(`## ${id}\nseller: ${p.author.username}, posted ${when(p)}\n${clean(p.content, p)}\n---\n` + chat.map(m => {
             const to = messages.get(m.message_reference?.message_id)
@@ -79,7 +79,6 @@ const auctionsToRead = () => {
     }
     return out
 }
-let lastRead // when the newest auction that was already read was posted
 
 // ---- pitches
 
@@ -182,7 +181,6 @@ $("replies").onclick = () => pick(data => {
         FILES.messages = ["Trade pitches", "raw/trade_pitches.json"]
         const names = ["auctions", "pitches", "reports", "shops", "threads", "messages"], files = await Promise.all(names.map(getFile))
         raw = Object.fromEntries(names.map((n, i) => [n, files[i]]))
-        lastRead = Math.max(...raw.auctions.map(a => Date.parse(a.posted)))
         show()
     } catch (e) { $("state").textContent = e.message }
 })()

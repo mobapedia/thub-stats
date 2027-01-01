@@ -6,6 +6,7 @@
     const channel = "1510397210620330223"
     const botId = "1121272356476833793"
     const recheckDays = 3 // also checks the last few days again, for reports that got confirmed later. 0 = only new messages
+    const checkEdits = false // true = goes through the whole channel again, so edited reports are included too (about 6 minutes longer)
     const fileName = "trade_reports_checked.json"
     const messageDelay = 5000
     const reactionDelay = 1500
@@ -97,7 +98,7 @@
     }
     // the last message to go back to. messages from the last few days before it are checked again
     const lastKnown = known => {
-        if (!known.length) return ""
+        if (!known.length || checkEdits) return ""
         const cutoff = Date.parse(known.at(-1).timestamp) - recheckDays * 864e5
         return known.filter(m => Date.parse(m.timestamp) <= cutoff).at(-1)?.id || ""
     }
@@ -148,11 +149,12 @@
     const checkReactions = (messages, previous) => {
         const results = new Map(previous.filter(r => r.botId === botId).map(r => [r.id, r]))
         const alreadyDone = results.size
-        const todo = []
+        const todo = [], confirmed = new Set(known.filter(m => m.legitReaction).map(m => m.id))
         let noReaction = 0
         for (const m of messages) {
             if (results.has(m.id)) continue
-            if (hasCheck(m)) todo.push(m.id)
+            if (hasCheck(m) && confirmed.has(m.id)) results.set(m.id, {id: m.id, botId, confirmed: true, reactors: 1}) // already checked
+            else if (hasCheck(m)) todo.push(m.id)
             else {
                 noReaction++
                 results.set(m.id, {id: m.id, botId, confirmed: false, reactors: 0})
