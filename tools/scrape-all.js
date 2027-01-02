@@ -1,11 +1,11 @@
-// gets everything (trade reports, auctions, trade pitches, shops) and downloads it as one zip
+// gets everything (trade reports, auctions, trade pitches, shops, member roles) and downloads it as one zip
 // paste into the browser console on discord.com, then choose what to do in the box at the top of the page:
 //  - update: pick your current data (the zip from last time, or the data/raw folder) and it only gets what's new or changed
 //  - scrape everything: starts from nothing, takes a few hours
 // keep the tab open and visible, browsers slow down tabs in the background. if it gets interrupted, paste it again to continue
 {
     const token = "" // your discord token, never share or upload it
-    const parts = ["shops", "pitches", "auctions", "reports"] // remove what you don't need
+    const parts = ["shops", "pitches", "auctions", "reports", "members"] // remove what you don't need
     const checkEdits = false // true = goes through all trade reports again for edits (about 6 minutes longer). everything else is always checked for edits
     const recheckDays = 3 // trade reports from the last few days are checked again, for ones that got confirmed later
 
@@ -249,6 +249,54 @@
         return {[FILES.reports]: all, "trade_reports.json": all.map(({legitReaction, ...m}) => m)}
     }
 
+    // who has which roles. discord doesn't give normal accounts a full member list, so this puts it together from:
+    //  - everyone with a role, as far as discord shows who has it (at most 100 per role)
+    //  - everyone who posted or was mentioned in the data, looked up one by one
+    const scrapeMembers = async files => {
+        const list = await once("roles", () => get(`/guilds/${server}/roles`, quickDelay))
+        if (!Array.isArray(list)) { log(`members: couldn't get the roles (${list.message}), skipped`); return {} }
+        const roles = list.filter(r => r.id !== server).sort((a, b) => b.position - a.position).map(r => ({id: r.id, name: r.name, color: r.color, position: r.position, hoist: r.hoist, members: null}))
+        const counts = await once("role counts", () => get(`/guilds/${server}/roles/member-counts`, quickDelay))
+        if (!counts.code) for (const r of roles) r.members = counts[r.id] ?? 0
+        else log(`members: no role counts (${counts.message})`)
+
+        const ids = new Set(), fromRoles = new Map()
+        for (const r of roles) {
+            const holders = await once("role " + r.id, () => get(`/guilds/${server}/roles/${r.id}/member-ids`, quickDelay))
+            if (!Array.isArray(holders)) { log(`members: can't see who has a role (${holders.message}), only looking up people in the data`); break }
+            for (const id of holders) { ids.add(id); fromRoles.set(id, [...(fromRoles.get(id) || []), r.id]) }
+        }
+        log(`members: ${roles.length} roles, ${ids.size} people found through them`)
+        const note = m => { if (!m.webhook_id && !m.author.bot) ids.add(m.author.id); for (const u of m.mentions || []) if (!u.bot) ids.add(u.id) }
+        for (const name of [FILES.reports, FILES.auctions, FILES.pitches]) for (const m of files[name] || []) { note(m); (m.threadMessages || []).forEach(note) }
+
+        // the normal way first, and if discord doesn't allow it, through their profile
+        let way = await load("member way") || "member"
+        const members = [], left = [], all = [...ids], started = Date.now()
+        log(`members: looking up ${all.length} people, about ${time(all.length * quickDelay)}`)
+        for (let i = 0; i < all.length; i++) {
+            const id = all[i]
+            const found = await once("member " + id, async () => {
+                for (;;) {
+                    const data = await get(way === "member" ? `/guilds/${server}/members/${id}` : `/users/${id}/profile?with_mutual_guilds=false&with_mutual_friends=false&guild_id=${server}`, way === "member" ? quickDelay : pageDelay)
+                    const m = way === "member" ? data : data.guild_member && {...data.guild_member, user: data.user}
+                    if (m?.user && Array.isArray(m.roles)) return {id, username: m.user.username, display: m.nick || m.user.global_name || null, joined: m.joined_at || null, roles: m.roles}
+                    if ([10007, 10013].includes(data.code) || way === "profile" && data.user) return {id, left: true} // not in the server anymore
+                    if (way === "profile") return {id, error: data.message || "unknown"}
+                    log(`members: discord said "${data.message}", trying through profiles instead (slower)`)
+                    way = "profile"
+                    await save("member way", way)
+                }
+            })
+            if (found.roles) members.push(found)
+            else if (found.left) left.push(id)
+            else if (fromRoles.has(id)) members.push({id, username: null, display: null, joined: null, roles: fromRoles.get(id)})
+            progress("members", i + 1, all.length, started)
+        }
+        log(`members: ${members.length} found, ${left.length} left the server`)
+        return {"members.json": {date: new Date().toISOString(), roles, members, left}}
+    }
+
     // ---- start
 
     const empty = () => ({reports: [], auctions: [], pitches: [], shops: {}})
@@ -274,6 +322,7 @@
             const known = readKnown(await load("known")), files = {}
             const steps = {shops: scrapeShops, pitches: scrapePitches, auctions: scrapeAuctions, reports: scrapeReports}
             for (const part of ["shops", "pitches", "auctions", "reports"]) if (parts.includes(part)) Object.assign(files, await steps[part](known))
+            if (parts.includes("members")) Object.assign(files, await scrapeMembers({[FILES.reports]: known.reports, [FILES.auctions]: known.auctions, [FILES.pitches]: known.pitches, ...files}))
             log("making the zip")
             const zip = await makeZip(Object.fromEntries(Object.entries(files).map(([name, data]) => ["raw/" + name, JSON.stringify(data)])))
             const a = document.createElement("a")

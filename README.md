@@ -30,6 +30,7 @@ keep the discord tab open and visible while it runs. if it gets interrupted, pas
  - trade pitches and shops: every message again, so edits are included. new shops are found automatically
  - trade reports: new ones, and the last 3 days again for late confirmations. set `checkEdits` to true to also get edits to older ones (about 6 minutes longer)
  - not noticed: edits inside an auction's chat if nobody said anything after
+ - member roles: everyone who shows up in the data, plus everyone discord shows for each role (100 per role at most). saved in `members.json`
  - deleted messages stay in the data
 
 to only do one thing, remove the rest from `parts` at the top, or use `scrape-trade-reports.js`, `scrape-auctions.js`, or `scrape-trade-pitches.js` (also works for a single shop). those ask for one file instead of a zip

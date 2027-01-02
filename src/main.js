@@ -26,6 +26,34 @@ const setPath = (tab, sub, replace) => {
     document.addEventListener("pointerdown", show)
 }
 
+// lists with their own scrolling don't catch the wheel until they're clicked, same as the graphs. only with a mouse, touch works as usual
+{
+    const lists = [...document.querySelectorAll(".sc")].filter(box => box.style.maxHeight)
+    const update = box => box.classList.toggle("cut", box.scrollHeight - box.clientHeight - box.scrollTop > 4)
+    for (const box of lists) {
+        const on = () => box.classList.add("on")
+        box.classList.add("held")
+        box.addEventListener("pointerdown", on)
+        box.addEventListener("focusin", on)
+        box.addEventListener("pointerleave", () => box.classList.remove("on"))
+        box.addEventListener("scroll", () => update(box))
+        box.addEventListener("wheel", e => {
+            if (box.classList.contains("on") || !box.classList.contains("cut") || setting("list") || !matchMedia("(hover:hover) and (pointer:fine)").matches) return
+            setting("list", "1")
+            const hint = document.createElement("div")
+            hint.className = "zh"
+            hint.style.position = "fixed"
+            hint.style.left = e.clientX + "px"
+            hint.style.top = e.clientY + 20 + "px"
+            hint.style.bottom = "auto"
+            hint.textContent = "Click the list to scroll it"
+            document.body.append(hint)
+            setTimeout(() => hint.remove(), 2500)
+        }, {passive: true})
+        new ResizeObserver(() => update(box)).observe(box.firstElementChild)
+    }
+}
+
 const addScript = name => new Promise((resolve, reject) => {
     const script = document.createElement("script")
     script.src = `src/${name}.js`
