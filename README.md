@@ -1,13 +1,13 @@
 **https://mobapedia.github.io/thub-stats**
 
-data from auctions, trade-reports, trade-pitches, and shops in pvtradehub as of jan 1, 2027. auctions, trade pitches, and shops were run through an llm for analysis, so expect some mistakes.
+data from auctions, trade-reports, trade-pitches, shops, and member roles in pvtradehub as of jan 1, 2027. auctions, trade pitches, and shops were run through an llm for analysis, so expect mistakes
 
 **files:**
- - `index.html` and `src` are the site. there's nothing to build, it reads the files in `data` when it opens
- - `data/raw` is straight from discord
- - `data/analyzed` is what the llm got from it
+ - `index.html` and `src` are the site, reads from this github (`data`)
+ - `data/raw` is the data from discord
+ - `data/analyzed` is the llm analysis
  - `data/csv` is everything as spreadsheets
- - `data/analyzed/rates.json` is rates from chats and shops, added by hand. the other rates are worked out from the auctions, pitches, and shops
+ - `data/analyzed/rates.json` is rates from chats and shops; the other rates are worked out from the auctions, pitches, and shops
  - `data/analyzed/store_prices.json` is what ranks, perks, and minecraft keys cost in usd
 
 to run it yourself, open `index.html` (loads the data from this repo) or run `python -m http.server` in the folder and go to http://localhost:8000 (uses your copy of the data)
@@ -23,7 +23,7 @@ i had to scrape and analyze this data myself. because of this, updating official
 5. shop prices go in `data/analyzed/shops.json` by hand
 6. for the spreadsheets, open the site with the new data, click "All" under spreadsheets in the settings, and replace the files in `data/csv`
 
-keep the discord tab open and visible while it runs. if it gets interrupted, paste it again and it continues
+keep the discord tab open and visible while it runs. if it gets interrupted, paste it again and it continues. i am very aware how inelegant the member list scrape is but i don't have infinite time to work on this project
 
 **what an update checks:**
  - auctions: every auction is listed again, and its chat is read again if anyone said something since last time. so auctions that were still going get finished, no matter how old they are. `llm.html` also gives you those again if there was no proof of a sale yet
