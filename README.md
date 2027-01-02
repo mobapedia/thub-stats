@@ -39,7 +39,7 @@ to only do one thing, remove the rest from `parts` at the top, or use `scrape-me
 
 ---
 
-# full guide
+# SLOP VVV
 
 everything above is the short version. this is every step of an update in detail, and how the files work.
 
