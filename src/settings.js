@@ -10,6 +10,7 @@
     const fits = {
         auctions: d => d[0]?.thread_id && "item" in d[0], pitches: d => d[0]?.message_id && Array.isArray(d[0].offers), reports: d => d[0]?.author && d.some(m => "legitReaction" in m),
         shops: d => Array.isArray(d.shops) && Array.isArray(d.prices) && d.items, rates: d => Array.isArray(d) && d.every(r => r.said && r.date), store: d => d.ranks && d.perks,
+        members: d => Array.isArray(d.members) && d.members.every(m => m.name && m.rank),
         threads: d => d[0]?.author && d.some(m => "threadMessages" in m),
     }
     const choose = name => pick(".json,application/json", async file => {

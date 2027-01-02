@@ -1,28 +1,14 @@
 // TEST: reads the member list on the right side of discord, by scrolling through it
 // open the server in your browser with the member list showing, then paste this into the console. no token needed
-// it remembers everyone it has seen, so running it again at another time adds people who were offline before
+// nothing is kept in the browser. to also catch people who are offline right now, set repeatMinutes and leave the tab open
 {
     const repeatMinutes = 0 // for example 15 = scans again every 15 minutes while the tab is open. 0 = once
-    const startOver = false // true = forget everyone from earlier runs
     const wait = 500 // after each scroll, so discord can load the next people
 
     const log = (...args) => console.log(`[${new Date().toLocaleTimeString()}]`, ...args)
     const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
     let stopped = false
     window.stopScript = () => { stopped = true; log("stopping") }
-
-    // ---- everyone seen so far is kept in the browser's storage
-
-    const storage = (mode, action) => new Promise((resolve, reject) => {
-        const open = indexedDB.open("thub-members", 1)
-        open.onupgradeneeded = () => open.result.createObjectStore("seen")
-        open.onerror = () => reject(open.error)
-        open.onsuccess = () => {
-            const request = action(open.result.transaction("seen", mode).objectStore("seen"))
-            request.onsuccess = () => resolve(request.result)
-            request.onerror = () => reject(request.error)
-        }
-    })
 
     // ---- reading the page
 
@@ -105,7 +91,8 @@
     }
 
     const run = async () => {
-        if (startOver) await storage("readwrite", s => s.clear())
+        indexedDB.deleteDatabase("thub-members") // left over from the first version of this script
+        const seen = new Map()
         do {
             log("scanning, keep this tab open and don't scroll the member list")
             const {groups, people, unreadable} = await scan()
@@ -113,13 +100,12 @@
             // name color -> group, to tell what role someone who is offline has
             const colors = {}
             for (const p of people.values()) if (p.group && !/^(online|offline)$/i.test(p.group) && p.color) ((colors[p.color] ??= {})[p.group] ??= 0, colors[p.color][p.group]++)
-            const now = new Date().toISOString(), seen = new Map(Object.entries(await storage("readonly", s => s.get("people")) || {})), before = seen.size
+            const now = new Date().toISOString(), before = seen.size
             for (const p of people.values()) {
                 const offline = /^(online|offline)$/i.test(p.group || ""), guess = offline && p.color && colors[p.color] ? Object.entries(colors[p.color]).sort((a, b) => b[1] - a[1])[0][0] : null
                 const old = seen.get(p.id)
                 seen.set(p.id, {...p, role: !offline ? p.group : guess || old?.role || null, fromColor: Boolean(offline && guess), seen: now})
             }
-            await storage("readwrite", s => s.put(Object.fromEntries(seen), "people"))
             console.table([...groups].map(([name, count]) => ({group: name, "discord says": count, found: [...people.values()].filter(p => p.group === name).length})))
             log(`${people.size} people in the list now, ${seen.size - before} new, ${seen.size} in total${unreadable ? `, up to ${unreadable} rows couldn't be read` : ""}`)
             const a = document.createElement("a")

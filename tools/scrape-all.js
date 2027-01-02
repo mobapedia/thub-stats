@@ -280,7 +280,8 @@
             a.href = URL.createObjectURL(zip)
             a.download = `thub-data-${new Date().toISOString().slice(0, 10)}.zip`
             a.click()
-            await storage("readwrite", s => s.clear())
+            db.close()
+            indexedDB.deleteDatabase("thub-scrape") // nothing stays in the browser once the file is downloaded
             log(`all done in ${time(Date.now() - started)}, downloaded ${a.download} (${(zip.size / 1e6).toFixed(1)} MB)`)
         } catch (err) {
             log(`STOPPED: ${err.message}. paste the script again to continue where it left off`)

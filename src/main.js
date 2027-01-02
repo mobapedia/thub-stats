@@ -66,7 +66,7 @@ let DATA
     await addScript("settings")
     try {
         DATA = await loadAll()
-        for (const name of ["trades", "shops", "pitches", "rates", "auctions"]) await addScript(name)
+        for (const name of ["trades", "leaderboard", "shops", "pitches", "rates", "auctions"]) await addScript(name)
     } catch (e) {
         console.error(e)
         const box = document.getElementById("load")

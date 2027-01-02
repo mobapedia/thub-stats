@@ -7,6 +7,7 @@ const FILES = {
     shops: ["Shops", "analyzed/shops.json"],
     rates: ["Rates from chats and shops", "analyzed/rates.json"],
     store: ["Store prices", "analyzed/store_prices.json"],
+    members: ["Trader ranks", "analyzed/members.json"],
     threads: ["Auction chats", "raw/auctions_with_threads.json"],
 }
 
@@ -312,9 +313,9 @@ const toCsv = (head, rows) => "\ufeff" + [head, ...rows].map(row => row.map(v =>
 
 const makeAll = raw => ({
     auctions: makeAuctions(raw.auctions), trades: makeTrades(raw.reports), shops: makeShops(raw.shops), pitches: makePitches(raw.pitches),
-    rates: makeRates(raw), purchases: makePurchases(raw), store: raw.store,
+    rates: makeRates(raw), purchases: makePurchases(raw), store: raw.store, members: raw.members,
 })
 const loadAll = async () => {
-    const names = Object.keys(FILES).filter(n => n !== "threads"), files = await Promise.all(names.map(getFile))
+    const names = Object.keys(FILES).filter(n => n !== "threads"), files = await Promise.all(names.map(n => n === "members" ? getFile(n).catch(() => null) : getFile(n))) // the site works without the ranks
     return makeAll(Object.fromEntries(names.map((n, i) => [n, files[i]])))
 }

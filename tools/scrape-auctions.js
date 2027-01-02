@@ -194,7 +194,8 @@
                 const old = new Map(known.map(m => [m.id, m]))
                 for (const m of full) if (!m.threadMessages && old.get(m.id)?.threadMessages) m.threadMessages = old.get(m.id).threadMessages
                 download(fileName, addTo(known, full))
-                storage("readwrite", s => s.clear()).catch(() => {})
+                db.close()
+                indexedDB.deleteDatabase("auction-scrape") // nothing stays in the browser once the file is downloaded
                 log("all done")
                 return
             }
