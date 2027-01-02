@@ -1,13 +1,14 @@
-// gets everything (trade reports, auctions, trade pitches, shops, trader ranks) and downloads it as one zip
+// gets everything (trade reports, auctions, trade pitches, shops, members' total trades) and downloads it as one zip
 // paste into the browser console on discord.com, then choose what to do in the box at the top of the page:
 //  - update: pick your current data (the zip from last time, or the data/raw folder) and it only gets what's new or changed
 //  - scrape everything: starts from nothing, takes a few hours
-// open the member list on the right side first and leave it alone for the first minute or two, the ranks are read from it.
+// open the member list on the right side first and leave it alone for the first minute or two, new members are found in it.
 // keep the tab open and visible, browsers slow down tabs in the background. if it gets interrupted, paste it again to continue
 {
     const token = "" // your discord token, never share or upload it
-    const parts = ["ranks", "shops", "pitches", "auctions", "reports"] // remove what you don't need
+    const parts = ["members", "shops", "pitches", "auctions", "reports"] // remove what you don't need
     const checkEdits = false // true = goes through all trade reports again for edits (about 6 minutes longer). everything else is always checked for edits
+    const checkAllMembers = false // true = looks up every member again instead of only the ones with new trades (about 40 minutes longer)
     const recheckDays = 3 // trade reports from the last few days are checked again, for ones that got confirmed later
 
     const server = "1510397209072373881", botId = "1121272356476833793"
@@ -22,6 +23,7 @@
     }
     const pageDelay = 5000 // between pages of messages
     const quickDelay = 1500 // between threads and reactions
+    const profileDelay = 3000 // between profiles
     const listDelay = 500 // between scrolls of the member list
     const FILES = {reports: "trade_reports_checked.json", auctions: "auctions_with_threads.json", pitches: "trade_pitches.json"}
 
@@ -251,10 +253,8 @@
         return {[FILES.reports]: all, "trade_reports.json": all.map(({legitReaction, ...m}) => m)}
     }
 
-    // ---- trader ranks, read from the member list on the right side of discord by scrolling through it
+    // ---- members: who is in the server comes from the member list on the right side of discord, by scrolling through it
 
-    // offline people aren't listed under their role, but their name has its color
-    const rankColors = {"#433d40": "Netherite", "#4cadd0": "Diamond", "#369876": "Emerald", "#2d36ad": "Lapis", "#f1c40f": "Gold", "#8799ae": "Iron", "#aa3b3b": "Copper"}
     // the headings read like "Gold Trader, 7 members" for screen readers, and "Gold Trader — 7" on screen
     const heading = el => {
         const m = el.textContent.match(/^(.+?), ([\d,.]+) members?/) || el.textContent.match(/^(.+?)\s*—\s*([\d,.]+)/)
@@ -334,24 +334,60 @@
         return [...people.values()]
     }
 
-    // only people with a rank, and people from the trade reports (rank null = another role's color hides it)
-    const makeRanks = (list, reports) => {
-        const names = {}
-        for (const m of reports || []) for (const user of [m.author, ...(m.mentions || [])]) names[user.id] = user.username
-        const members = list.filter(p => !p.bot).map(p => ({name: names[p.id] || p.username, rank: p.group?.match(/^(\w+) Trader$/)?.[1] || rankColors[p.color] || null, known: p.id in names})).filter(p => p.name && (p.rank || p.known))
-        log(`member list: ${members.filter(p => p.rank).length} people with a trader rank`)
-        return {date: new Date().toISOString().slice(0, 10), members: members.map(({name, rank}) => ({name, rank})).sort((a, b) => a.name < b.name ? -1 : 1)}
+    // the trade bot gives a role for each digit: 300 + 50 + 1 = 351 trades, $1000 + $300 = $1300, i 10 + i 5 = 15 ingots
+    const total = (names, pattern) => Math.round(names.reduce((sum, name) => sum + +(name.match(pattern)?.[1] || 0), 0) * 100) / 100
+    const ranks = ["Bedrock", "Amethyst", "Netherite", "Diamond", "Emerald", "Lapis", "Gold", "Iron", "Copper"]
+    const readRoles = names => ({rank: ranks.find(r => names.includes(r + " Trader")) || null, trades: total(names, /^(\d+)$/), dollars: total(names, /^\$([\d.]+)$/), ingots: total(names, /^i ([\d.]+)$/)})
+
+    // everyone's totals. they only change with a confirmed trade, so an update only looks up people with new trades and new members
+    const scrapeMembers = async (before, list, reports) => {
+        const roles = await once("roles", () => get(`/guilds/${server}/roles`, quickDelay))
+        if (!Array.isArray(roles)) throw new Error(`couldn't get the roles, discord said "${roles.message}"`)
+        const names = new Map(roles.map(r => [r.id, r.name])), known = new Map((before?.members || []).filter(m => m.trades || m.dollars || m.ingots).map(m => [m.id, m])), none = new Set(before?.none || [])
+        const usernames = {}, traded = new Set(), todo = new Set(), since = before ? Date.parse(before.date) - recheckDays * 864e5 : 0
+        for (const m of reports) for (const user of [m.author, ...(m.mentions || [])]) {
+            usernames[user.id] = user.username
+            traded.add(user.id)
+            if (!user.bot && m.legitReaction && Date.parse(m.timestamp) > since) todo.add(user.id)
+        }
+        for (const p of list || []) { usernames[p.id] ??= p.username; if (!p.bot && !known.has(p.id) && !none.has(p.id)) todo.add(p.id) }
+        if (checkAllMembers) for (const id of [...known.keys(), ...none]) todo.add(id)
+        log(`members: looking up ${todo.size}, about ${time(todo.size * profileDelay)}`)
+        const started = Date.now(), ids = [...todo]
+        for (let i = 0; i < ids.length; i++) {
+            const id = ids[i]
+            const found = await once("member " + id, async () => {
+                const data = await get(`/users/${id}/profile?with_mutual_guilds=false&with_mutual_friends=false&guild_id=${server}`, profileDelay)
+                if (Array.isArray(data.guild_member?.roles)) return {username: data.user?.username, roles: data.guild_member.roles}
+                if (!data.user && ![10007, 10013].includes(data.code)) log(`members: ${usernames[id] || id}: discord said "${data.message}"`)
+                return {} // left the server, the totals from before are kept
+            })
+            if (found.roles) {
+                const member = {id, username: found.username || usernames[id] || null, ...readRoles(found.roles.map(r => names.get(r) || ""))}
+                known.delete(id)
+                none.delete(id)
+                member.trades || member.dollars || member.ingots ? known.set(id, member) : none.add(id)
+            }
+            progress("members", i + 1, ids.length, started)
+        }
+        const members = [...known.values()].map(({id, username, rank, trades, dollars, ingots}) => ({id, username, rank, trades, dollars, ingots})).sort((a, b) => b.trades - a.trades)
+        log(`members: ${members.length} with trades`)
+        return {
+            "raw/member_roles.json": {date: new Date().toISOString(), members, none: [...none].sort()},
+            "analyzed/members.json": {date: new Date().toISOString().slice(0, 10), members: [...members.map(({id, username, ...rest}) => ({name: usernames[id] || username, ...rest})), ...[...none].filter(id => traded.has(id)).map(id => ({name: usernames[id], rank: null, trades: 0, dollars: 0, ingots: 0}))]},
+        }
     }
 
     // ---- start
 
-    const empty = () => ({reports: [], auctions: [], pitches: [], shops: {}})
+    const empty = () => ({reports: [], auctions: [], pitches: [], shops: {}, members: null})
     // sorts files by what's in them, so names and folders don't matter
     const readKnown = files => {
         const known = empty()
         for (const {name, text} of files) {
             let data
             try { data = JSON.parse(text) } catch { continue }
+            if (Array.isArray(data.members) && data.members.some(m => m.id && "trades" in m)) known.members = {none: data.members.filter(m => !m.trades && !m.dollars && !m.ingots).map(m => m.id), ...data}
             const first = Array.isArray(data) && data[0]
             if (!first?.id || !first.channel_id) continue
             data.sort(byId)
@@ -367,10 +403,11 @@
         try {
             const known = readKnown(await load("known")), files = {}
             const steps = {shops: scrapeShops, pitches: scrapePitches, auctions: scrapeAuctions, reports: scrapeReports}
-            const people = parts.includes("ranks") && await once("ranks", () => scanMembers()).catch(err => { if (stopped) throw err; log(`member list skipped: ${err.message}`); return null })
+            const people = parts.includes("members") && await once("member list", () => scanMembers()).catch(err => { if (stopped) throw err; log(`member list skipped: ${err.message}`); return null })
             for (const part of ["shops", "pitches", "auctions", "reports"]) if (parts.includes(part)) Object.assign(files, await steps[part](known))
+            const members = parts.includes("members") ? await scrapeMembers(known.members, people, files[FILES.reports] || known.reports).catch(err => { if (stopped || /too many|wrong token/.test(err.message)) throw err; log(`members skipped: ${err.message}`); return {} }) : {}
             log("making the zip")
-            const zip = await makeZip(Object.fromEntries([...Object.entries(files).map(([name, data]) => ["raw/" + name, JSON.stringify(data)]), ...(people ? [["analyzed/members.json", JSON.stringify(makeRanks(people, files[FILES.reports] || known.reports), null, 1)]] : [])]))
+            const zip = await makeZip(Object.fromEntries([...Object.entries(files).map(([name, data]) => ["raw/" + name, data]), ...Object.entries(members)].map(([name, data]) => [name, JSON.stringify(data)])))
             const a = document.createElement("a")
             a.href = URL.createObjectURL(zip)
             a.download = `thub-data-${new Date().toISOString().slice(0, 10)}.zip`

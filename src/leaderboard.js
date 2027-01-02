@@ -1,13 +1,13 @@
 {
-// traders by rank: the role they have on discord, next to the trades that were actually logged here
+// everyone's totals from the trade bot's roles on discord, next to the trades that were logged here
 const $ = id => document.getElementById("l-" + id)
 // name, trades it needs, color
 const RANKS = [["Bedrock", 2000, "#6f6f6f"], ["Amethyst", 1000, "#9a6bd6"], ["Netherite", 500, "#5a4f52"], ["Diamond", 200, "#4fd0cf"], ["Emerald", 100, "#2fb866"], ["Lapis", 50, "#3c62c9"], ["Gold", 25, "#eec03c"], ["Iron", 10, "#d0d0d0"], ["Copper", 5, "#c6795a"]]
-const S = {rank: "all", q: "", sort: "total", dir: -1, n: 50}
+const S = {rank: "all", q: "", sort: "trades", dir: -1, n: 50}
 const nf = (x, d = 0) => x.toLocaleString("en-US", {maximumFractionDigits: d})
 
 const people = new Map(), last = new Map()
-const person = name => { if (!people.has(name)) people.set(name, {name, logged: 0, ingots: 0, usd: 0, partners: new Set(), t: 0, role: null}); return people.get(name) }
+const person = name => { if (!people.has(name)) people.set(name, {name, logged: 0, ingots: 0, usd: 0, partners: new Set(), t: 0, bot: null}); return people.get(name) }
 for (const r of DATA.trades.slice().sort((a, b) => a.t - b.t)) {
     if (!r.c || r.a === r.b) continue
     // both sides can report the same trade
@@ -23,15 +23,15 @@ for (const r of DATA.trades.slice().sort((a, b) => a.t - b.t)) {
         p.t = Math.max(p.t, r.t)
     }
 }
-const inServer = new Set()
-for (const m of DATA.members?.members || []) { inServer.add(m.name); person(m.name).role = m.rank }
+for (const m of DATA.members?.members || []) person(m.name).bot = m
 people.delete("Deleted User")
 const ALL = [...people.values()].map(p => {
-    const need = RANKS.find(r => r[0] === p.role)?.[1] || 0
-    return {...p, rank: p.role || RANKS.find(r => p.logged >= r[1])?.[0] || "", other: Math.max(0, need - p.logged), total: Math.max(need, p.logged), partners: p.partners.size}
-}).filter(p => p.rank)
+    const trades = p.bot?.trades ?? p.logged
+    return {...p, trades, allIngots: p.bot?.ingots ?? p.ingots, allUsd: p.bot?.dollars ?? p.usd, rank: p.bot?.rank || RANKS.find(r => trades >= r[1])?.[0] || "", before: p.bot ? Math.max(0, trades - p.logged) : 0, partners: p.partners.size}
+}).filter(p => p.trades)
+for (const p of ALL) p.each = p.allIngots && p.trades ? p.allIngots / p.trades : 0
 // place by trades, not by what the table is sorted by right now
-ALL.sort((a, b) => b.total - a.total || b.logged - a.logged || a.name.localeCompare(b.name)).forEach((p, i) => p.place = i + 1)
+ALL.sort((a, b) => b.trades - a.trades || b.allIngots - a.allIngots || a.name.localeCompare(b.name)).forEach((p, i) => p.place = i + 1)
 
 const draw = () => {
     const {el, day, inf} = window.U, q = S.q.trim().toLowerCase()
@@ -44,20 +44,20 @@ const draw = () => {
         b.setAttribute("aria-pressed", S.rank === value)
         return b
     }))
-    const columns = [["place", "#"], ["name", "Trader"], ["rank", "Rank"], ["total", "Trades, at least"], ["logged", "Logged"], ["other", "Not logged, at least"], ["ingots", "Ingots logged"], ["usd", "Dollars logged"], ["partners", "Partners"], ["t", "Last logged"]]
+    const columns = [["place", "#"], ["name", "Trader"], ["rank", "Rank"], ["trades", "Trades"], ["logged", "Logged here"], ["before", "Not logged here"], ["allIngots", "Ingots"], ["each", "Ingots per trade"], ["allUsd", "Dollars"], ["partners", "Partners"], ["t", "Last logged"]]
     $("tbl").replaceChildren(el("thead", {}, el("tr", {}, ...columns.map(([key, text]) => {
         const th = el("th", {}, el("button", {textContent: text + (S.sort === key ? S.dir < 0 ? " ↓" : " ↑" : ""), onclick() { S.dir = S.sort === key ? -S.dir : ["name", "place"].includes(key) ? 1 : -1; S.sort = key; draw() }}))
         if (S.sort === key) th.setAttribute("aria-sort", S.dir < 0 ? "descending" : "ascending")
         return th
     }))), el("tbody", {}, ...rows.slice(0, S.n).map(p => {
         const rank = el("span", {className: "rk", textContent: p.rank})
-        rank.style.setProperty("--c", RANKS.find(r => r[0] === p.rank)[2])
+        if (p.rank) rank.style.setProperty("--c", RANKS.find(r => r[0] === p.rank)[2])
         return el("tr", {}, el("td", {textContent: p.place}), el("td", {}, p.logged ? el("button", {className: "lk", textContent: p.name, onclick() { location.hash = "trades/" + encodeURIComponent(p.name) }}) : p.name),
-            el("td", {}, rank, ...(p.role ? [] : [inf((inServer.has(p.name) ? "Another role hides their rank" : DATA.members ? "They aren't in the server anymore" : "Their role isn't known") + ", so this is from logged trades only. It could be higher.")])),
-            ...[nf(p.total), nf(p.logged), p.other ? nf(p.other) : "–", p.ingots ? nf(p.ingots, 1) : "–", p.usd ? "$" + nf(p.usd, 2) : "–", p.partners || "–", p.t ? day(p.t) : "–"].map(text => el("td", {textContent: text})))
+            el("td", {}, p.rank ? rank : "–"),
+            el("td", {}, nf(p.trades), ...(p.bot ? [] : [inf(DATA.members ? "They aren't in the server anymore, so this only counts trades logged here." : "Only counts trades logged here.")])),
+            ...[nf(p.logged), p.before ? nf(p.before) : "–", p.allIngots ? nf(p.allIngots, 1) : "–", p.each ? nf(p.each, 1) : "–", p.allUsd ? "$" + nf(p.allUsd, 2) : "–", p.partners || "–", p.t ? day(p.t) : "–"].map(text => el("td", {textContent: text})))
     })))
-    const missing = rows.reduce((n, p) => n + p.other, 0)
-    $("cnt").textContent = `${nf(rows.length)} ${rows.length === 1 ? "trader" : "traders"}${missing ? `, at least ${nf(missing)} trades not logged` : ""}`
+    $("cnt").textContent = `${nf(rows.length)} ${rows.length === 1 ? "trader" : "traders"}`
     $("more").hidden = rows.length <= S.n
     setPath("leaderboard", searchPath(S.q), true)
 }

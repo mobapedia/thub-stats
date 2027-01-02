@@ -7,7 +7,7 @@ const FILES = {
     shops: ["Shops", "analyzed/shops.json"],
     rates: ["Rates from chats and shops", "analyzed/rates.json"],
     store: ["Store prices", "analyzed/store_prices.json"],
-    members: ["Trader ranks", "analyzed/members.json"],
+    members: ["Trader totals", "analyzed/members.json"],
     threads: ["Auction chats", "raw/auctions_with_threads.json"],
 }
 
