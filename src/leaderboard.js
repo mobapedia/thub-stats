@@ -3,7 +3,7 @@
 const $ = id => document.getElementById("l-" + id)
 // name, trades it needs, color
 const RANKS = [["Bedrock", 2000, "#6f6f6f"], ["Amethyst", 1000, "#9a6bd6"], ["Netherite", 500, "#5a4f52"], ["Diamond", 200, "#4fd0cf"], ["Emerald", 100, "#2fb866"], ["Lapis", 50, "#3c62c9"], ["Gold", 25, "#eec03c"], ["Iron", 10, "#d0d0d0"], ["Copper", 5, "#c6795a"]]
-const FLAGS = {"Scammer": "#e5484d", "Blackmailer": "#e5734c", "Time Waster": "#e58f91", "Purity Banned": "#b8652f", "Auction Ban": "#8c8c8c", "Reformed Scammer": "#d9924a"}
+const FLAGS = {"Scammer": "#e5484d", "Blackmailer": "#e5734c", "Time Waster": "#e58f91", "Purity Banned": "#b8652f", "Server Mute": "#d0559b", "Auction Ban": "#8c8c8c", "Trade Pitch Mute": "#9a86c9", "Reformed Scammer": "#d9924a"}
 const S = {rank: "all", flag: "", q: "", sort: "trades", dir: -1, n: 50}
 const nf = (x, d = 0) => x.toLocaleString("en-US", {maximumFractionDigits: d})
 

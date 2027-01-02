@@ -342,13 +342,13 @@
     // the trade bot gives a role for each digit: 300 + 50 + 1 = 351 trades, $1000 + $300 = $1300, i 10 + i 5 = 15 ingots
     const total = (names, pattern) => Math.round(names.reduce((sum, name) => sum + +(name.match(pattern)?.[1] || 0), 0) * 100) / 100
     const ranks = ["Bedrock", "Amethyst", "Netherite", "Diamond", "Emerald", "Lapis", "Gold", "Iron", "Copper"]
-    const flags = ["Scammer", "Blackmailer", "Time Waster", "Purity Banned", "Auction Ban", "Reformed Scammer"]
+    const flags = ["Scammer", "Blackmailer", "Time Waster", "Purity Banned", "Server Mute", "Auction Ban", "Trade Pitch Mute", "Reformed Scammer"]
     const readRoles = names => ({rank: ranks.find(r => names.includes(r + " Trader")) || null, trades: total(names, /^(\d+)$/), dollars: total(names, /^\$([\d.]+)$/), ingots: total(names, /^i ([\d.]+)$/), ...(flags.some(f => names.includes(f)) && {flags: flags.filter(f => names.includes(f))})})
 
     // everyone's totals. they only change with a confirmed trade, so an update only looks up people with new trades and new members
     const counts = m => m.trades || m.dollars || m.ingots || m.flags
     // name colors of the roles in flags, to notice when someone got one
-    const flagColors = ["#ff0000", "#e74c3c", "#ff8183", "#a84300", "#e67e22"]
+    const flagColors = ["#ff0000", "#fc0000", "#e74c3c", "#ff8183", "#a84300", "#e67e22"]
     // offline people aren't listed under their rank, but their name has its color
     const rankColors = {"#433d40": "Netherite", "#4cadd0": "Diamond", "#369876": "Emerald", "#2d36ad": "Lapis", "#f1c40f": "Gold", "#8799ae": "Iron", "#aa3b3b": "Copper"}
     const scrapeMembers = async (before, list, reports) => {

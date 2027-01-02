@@ -30,7 +30,7 @@ keep the discord tab open and visible while it runs. if it gets interrupted, pas
  - trade pitches and shops: every message again, so edits are included. new shops are found automatically
  - trade reports: new ones, and the last 3 days again for late confirmations. tick "all trade reports" to also get edits to older ones (about 6 minutes longer)
  - not noticed: edits inside an auction's chat if nobody said anything after, unless you tick "all auction chats" (about 40 minutes)
- - members: everyone's total trades, ingots, and dollars, which the trade bot shows as roles. only looks up people with new confirmed trades, new members, anyone whose rank changed, and anyone with a role like scammer or time waster (3 seconds each). new members are found by scrolling through the member list, so have it open when you start. tick "all members" to look up everyone (about 40 minutes)
+ - members: everyone's total trades, ingots, and dollars, which the trade bot shows as roles. only looks up people with new confirmed trades, new members, anyone whose rank changed, and anyone with a role like scammer, time waster, or a ban or mute (3 seconds each). new members are found by scrolling through the member list, so have it open when you start. tick "all members" to look up everyone (about 40 minutes)
  - deleted messages stay in the data
 
 to only do one thing, remove the rest from `parts` at the top, or use `scrape-members.js` (looks up everyone every time and also saves all of their roles), `scrape-trade-reports.js`, `scrape-auctions.js`, or `scrape-trade-pitches.js` (also works for a single shop). those ask for one file instead of a zip
@@ -154,7 +154,7 @@ all of them go in the console on discord, need your token at the top, and downlo
 | `scrape-trade-pitches.js` | `trade_pitches.json` or a file from `raw/shops` | the same file, updated |
 
 **members:** the trade bot gives a role for each digit of someone's totals, so they get added up: `300` + `50` + `1` = 351 trades, `$1000` + `$300` = $1,300, `i 10` + `i 5` = 15 ingots. both member scrapers work the same way, but:
- - `scrape-all.js` only looks up people with new trades, new members, people whose rank changed, and people with a role like scammer or time waster
+ - `scrape-all.js` only looks up people with new trades, new members, people whose rank changed, and people with a role like scammer, time waster, or a ban or mute
  - `scrape-members.js` looks up everyone (3 seconds each, about 40 minutes). use it when totals could be off, or if you want all roles of everyone. those are in `all_roles.json`, which the site doesn't use
  - people who left keep their last totals
 

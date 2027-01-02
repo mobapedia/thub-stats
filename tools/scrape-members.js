@@ -71,7 +71,7 @@
     // the trade bot gives a role for each digit: 300 + 50 + 1 = 351 trades, $1000 + $300 = $1300, i 10 + i 5 = 15 ingots
     const total = (names, pattern) => Math.round(names.reduce((sum, name) => sum + +(name.match(pattern)?.[1] || 0), 0) * 100) / 100
     const ranks = ["Bedrock", "Amethyst", "Netherite", "Diamond", "Emerald", "Lapis", "Gold", "Iron", "Copper"]
-    const flags = ["Scammer", "Blackmailer", "Time Waster", "Purity Banned", "Auction Ban", "Reformed Scammer"]
+    const flags = ["Scammer", "Blackmailer", "Time Waster", "Purity Banned", "Server Mute", "Auction Ban", "Trade Pitch Mute", "Reformed Scammer"]
     const readRoles = names => ({rank: ranks.find(r => names.includes(r + " Trader")) || null, trades: total(names, /^(\d+)$/), dollars: total(names, /^\$([\d.]+)$/), ingots: total(names, /^i ([\d.]+)$/), ...(flags.some(f => names.includes(f)) && {flags: flags.filter(f => names.includes(f))})})
 
     // ---- the member list on the right side of discord, read by scrolling through it

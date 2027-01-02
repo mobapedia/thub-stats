@@ -52,7 +52,7 @@
 {"name": "ht1fortniter", "rank": "Lapis", "trades": 81, "dollars": 73, "ingots": 2447.25},
 {"name": "nimanoni", "rank": "Lapis", "trades": 74, "dollars": 25, "ingots": 990.5},
 {"name": "treerexaudi", "rank": "Lapis", "trades": 71, "dollars": 0, "ingots": 543},
-{"name": "creeperwing", "rank": "Lapis", "trades": 70, "dollars": 1640, "ingots": 2378},
+{"name": "creeperwing", "rank": "Lapis", "trades": 70, "dollars": 1640, "ingots": 2378, "flags": ["Server Mute"]},
 {"name": "krkahwaji", "rank": "Lapis", "trades": 64, "dollars": 17, "ingots": 1136.5},
 {"name": "tars_3", "rank": "Lapis", "trades": 63, "dollars": 89.5, "ingots": 1885},
 {"name": ".zorop.", "rank": "Lapis", "trades": 62, "dollars": 0, "ingots": 1154.25},
