@@ -1,7 +1,8 @@
 // gets every member's roles, and works out their total trades, dollars and ingots from them
 // open the member list on the right side of discord, paste this into the console, and choose what to do in the box at the top of the page:
-//  - read the member list: scrolls through it to find everyone, then goes through their profiles
-//  - choose a file: goes through the people in an earlier member_roles.json instead
+//  - update: pick your current data/raw/member_roles.json. looks up everyone in it and new members, and people who left keep their totals
+//  - scrape everyone: starts from nothing, only finds who is in the member list
+// downloads a zip like scrape-all.js does, and all_roles.json in it has every role of every member
 // keep the tab open and visible. if it gets interrupted, paste it again to continue
 {
     const token = "" // your discord token, never share or upload it
@@ -154,6 +155,28 @@
         return [...people.values()]
     }
 
+    // ---- zip file, done by hand since nothing can be imported here
+
+    const crcTable = Array.from({length: 256}, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ n >>> 1 : n >>> 1; return n >>> 0 })
+    const crc32 = bytes => { let c = 0xffffffff; for (const b of bytes) c = crcTable[(c ^ b) & 255] ^ c >>> 8; return (c ^ 0xffffffff) >>> 0 }
+    const pipe = async (bytes, stream) => new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer())
+    const makeZip = async files => {
+        const out = [], list = []
+        let offset = 0
+        for (const [name, text] of Object.entries(files)) {
+            const path = new TextEncoder().encode(name), bytes = new TextEncoder().encode(text), packed = await pipe(bytes, new CompressionStream("deflate-raw"))
+            const now = new Date(), stamp = [now.getHours() << 11 | now.getMinutes() << 5 | now.getSeconds() >> 1, now.getFullYear() - 1980 << 9 | now.getMonth() + 1 << 5 | now.getDate()]
+            const header = (size, parts) => { const view = new DataView(new ArrayBuffer(size)); let at = 0; for (const [n, v] of parts) { n === 4 ? view.setUint32(at, v, true) : view.setUint16(at, v, true); at += n } return new Uint8Array(view.buffer) }
+            const info = [[2, 20], [2, 0x800], [2, 8], [2, stamp[0]], [2, stamp[1]], [4, crc32(bytes)], [4, packed.length], [4, bytes.length], [2, path.length], [2, 0]]
+            out.push(header(30, [[4, 0x04034b50], ...info]), path, packed)
+            list.push(header(46, [[4, 0x02014b50], [2, 20], ...info, [2, 0], [2, 0], [2, 0], [4, 0], [4, offset]]), path)
+            offset += 30 + path.length + packed.length
+        }
+        const size = list.reduce((n, x) => n + x.length, 0), end = new DataView(new ArrayBuffer(22)), n = Object.keys(files).length
+        end.setUint32(0, 0x06054b50, true); end.setUint16(8, n, true); end.setUint16(10, n, true); end.setUint32(12, size, true); end.setUint32(16, offset, true)
+        return new Blob([...out, ...list, new Uint8Array(end.buffer)], {type: "application/zip"})
+    }
+
     const run = async () => {
         const started = Date.now()
         try {
@@ -193,14 +216,23 @@
                 const list = roles.filter(r => names.has(r)).sort((a, b) => order.get(a) - order.get(b)).map(r => names.get(r))
                 return {id, username, joined, ...readRoles(list), roles: list}
             }).sort((a, b) => b.trades - a.trades)
+            // people who left keep the totals from the file that was picked, like in scrape-all.js
+            const counts = m => m.trades || m.dollars || m.ingots || m.flags
+            const before = (await load("before") || []).filter(m => !members.some(x => x.id === m.id))
+            const everyone = [...members, ...before].map(({id, username, rank, trades, dollars, ingots, flags}) => ({id, username, rank, trades, dollars, ingots, ...(flags && {flags})})).sort((a, b) => b.trades - a.trades)
+            const date = new Date().toISOString(), zip = await makeZip(Object.fromEntries(Object.entries({
+                "raw/member_roles.json": {date, members: everyone.filter(counts), none: everyone.filter(m => !counts(m)).map(m => m.id).sort()},
+                "analyzed/members.json": {date: date.slice(0, 10), members: everyone.map(({id, username, ...rest}) => ({name: username, ...rest}))},
+                "all_roles.json": {date, roles, members, left: [...done.values()].filter(m => m.left).map(({id, username}) => ({id, username})), failed},
+            }).map(([name, data]) => [name, JSON.stringify(data)])))
             const a = document.createElement("a")
-            a.href = URL.createObjectURL(new Blob([JSON.stringify({date: new Date().toISOString(), roles, members, left: [...done.values()].filter(m => m.left).map(({id, username}) => ({id, username})), failed})], {type: "application/json"}))
-            a.download = "member_roles.json"
+            a.href = URL.createObjectURL(zip)
+            a.download = `thub-members-${date.slice(0, 10)}.zip`
             a.click()
             db.close()
             indexedDB.deleteDatabase("thub-roles") // nothing stays in the browser once the file is downloaded
             console.table(members.slice(0, 20).map(({username, rank, trades, dollars, ingots}) => ({username, rank, trades, dollars, ingots})))
-            log(`all done in ${time(Date.now() - started)}: ${members.length} members, ${members.filter(m => m.trades).length} with trades, ${done.size - members.length} left the server, ${failed.length} failed. downloaded member_roles.json`)
+            log(`all done in ${time(Date.now() - started)}: ${members.length} members, ${members.filter(m => m.trades).length} with trades, ${done.size - members.length} left the server, ${failed.length} failed. downloaded ${a.download}`)
         } catch (err) {
             log(`STOPPED: ${err.message}. paste the script again to continue where it left off`)
         }
@@ -211,28 +243,31 @@
         box.style.cssText = "position:fixed;top:20px;left:50%;transform:translateX(-50%);z-index:99999;background:#111;color:#eee;padding:16px;border-radius:6px;font:14px sans-serif;display:flex;gap:8px;align-items:center"
         const button = (text, click) => { const b = document.createElement("button"); b.textContent = text; b.style.cssText = "padding:6px 10px;cursor:pointer"; b.onclick = click; box.append(b) }
         if (unfinished) button("Continue the unfinished run", () => { box.remove(); run() })
-        const begin = async list => {
+        const begin = async (list, before = []) => {
             await storage("readwrite", s => s.clear())
-            await save("people", list.filter(m => !m.bot).map(({id, username}) => ({id, username})))
+            await save("before", before)
+            await save("people", [...new Map(list.filter(m => !m.bot).map(({id, username}) => [id, {id, username}])).values()])
             box.remove()
             run()
         }
-        button("Read the member list", async () => {
-            note.textContent = "reading, don't scroll it"
-            try { await begin(await scanMembers()) } catch (err) { note.textContent = err.message }
-        })
-        button("Choose a file", () => {
+        button("Update from member_roles.json", () => {
             const input = document.createElement("input")
             input.type = "file"
             input.accept = ".json"
             input.onchange = async () => {
                 try {
-                    const data = JSON.parse(await input.files[0].text()), list = (Array.isArray(data) ? data : data.members).filter(m => /^\d{15,}$/.test(m.id) && !m.bot)
-                    if (!list.length) throw new Error()
-                    await begin(list)
-                } catch { note.textContent = "that file has no user ids in it" }
+                    const data = JSON.parse(await input.files[0].text()), list = [...(data.members || []), ...(data.none || []).map(id => ({id, username: null}))].filter(m => /^\d{15,}$/.test(m.id))
+                    if (!list.length) return note.textContent = "that file has no user ids in it"
+                    note.textContent = "reading the member list, don't scroll it"
+                    const found = await scanMembers().catch(err => { log(`member list skipped: ${err.message}`); return [] }) // for new members
+                    await begin([...list, ...found], list.filter(m => m.username && "trades" in m))
+                } catch (err) { note.textContent = err.message }
             }
             input.click()
+        })
+        button("Scrape everyone", async () => {
+            note.textContent = "reading the member list, don't scroll it"
+            try { await begin(await scanMembers()) } catch (err) { note.textContent = err.message }
         })
         button("Cancel", () => { box.remove(); db.close() })
         box.append(note)
