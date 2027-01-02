@@ -53,7 +53,7 @@ const draw = () => {
         return b
     }))
     const tag = name => { const t = el("span", {className: "fl", textContent: name, "data-tip": `Has this role on Discord, as of ${day(Date.parse(DATA.members.date))}`}); t.style.setProperty("--c", FLAGS[name]); return t }
-    const columns = [["place", "#"], ["name", "Trader"], ["rank", "Rank"], ["trades", "Trades"], ["logged", "Logged here"], ["before", "Not logged here"], ["allIngots", "Ingots"], ["each", "Ingots per trade"], ["allUsd", "Dollars"], ["partners", "Partners"], ["t", "Last logged"]]
+    const columns = [["place", "#"], ["name", "Trader"], ["rank", "Rank"], ["trades", "Trades"], ["allIngots", "Ingots"], ["each", "Ingots per trade"], ["allUsd", "Dollars"], ["partners", "Partners"], ["logged", "Logged here"], ["before", "Not logged here"], ["t", "Last logged"]]
     $("tbl").replaceChildren(el("thead", {}, el("tr", {}, ...columns.map(([key, text]) => {
         const th = el("th", {}, el("button", {textContent: text + (S.sort === key ? S.dir < 0 ? " ↓" : " ↑" : ""), onclick() { S.dir = S.sort === key ? -S.dir : ["name", "place"].includes(key) ? 1 : -1; S.sort = key; draw() }}))
         if (S.sort === key) th.setAttribute("aria-sort", S.dir < 0 ? "descending" : "ascending")
@@ -64,7 +64,7 @@ const draw = () => {
         return el("tr", {}, el("td", {textContent: p.place}), el("td", {}, p.logged ? el("button", {className: "lk", textContent: p.name, onclick() { location.hash = "trades/" + encodeURIComponent(p.name) }}) : p.name, ...(p.bot?.flags || []).map(tag)),
             el("td", {}, p.rank ? rank : "–"),
             el("td", {}, nf(p.trades), ...(p.bot ? [] : [inf("Their roles aren't known, so this only counts trades logged here.")])),
-            ...[nf(p.logged), p.before ? nf(p.before) : "–", p.allIngots ? nf(p.allIngots, 1) : "–", p.each ? nf(p.each, 1) : "–", p.allUsd ? "$" + nf(p.allUsd, 2) : "–", p.partners || "–", p.t ? day(p.t) : "–"].map(text => el("td", {textContent: text})))
+            ...[p.allIngots ? nf(p.allIngots, 1) : "–", p.each ? nf(p.each, 1) : "–", p.allUsd ? "$" + nf(p.allUsd, 2) : "–", p.partners || "–", nf(p.logged), p.before ? nf(p.before) : "–", p.t ? day(p.t) : "–"].map(text => el("td", {textContent: text})))
     })))
     $("cnt").textContent = `${nf(rows.length)} ${rows.length === 1 ? "trader" : "traders"}`
     $("more").hidden = rows.length <= S.n
