@@ -158,6 +158,13 @@
         return [...people.values()]
     }
 
+    // totals get reset with an auction ban, so the highest ones someone had are kept in "was"
+    const keepHighest = (now, before) => {
+        const was = before?.was?.trades > (before?.trades || 0) ? before.was : before
+        if (was?.trades > now.trades) now.was = {trades: was.trades, dollars: was.dollars, ingots: was.ingots}
+        return now
+    }
+
     // ---- zip file, done by hand since nothing can be imported here
 
     const crcTable = Array.from({length: 256}, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ n >>> 1 : n >>> 1; return n >>> 0 })
@@ -220,9 +227,9 @@
                 return {id, username, joined, ...readRoles(list), roles: list}
             }).sort((a, b) => b.trades - a.trades)
             // people who left keep the totals from the file that was picked, like in scrape-all.js
-            const counts = m => m.trades || m.dollars || m.ingots || m.flags
-            const before = (await load("before") || []).filter(m => !members.some(x => x.id === m.id))
-            const everyone = [...members, ...before].map(({id, username, rank, trades, dollars, ingots, flags}) => ({id, username, rank, trades, dollars, ingots, ...(flags && {flags})})).sort((a, b) => b.trades - a.trades)
+            const counts = m => m.trades || m.dollars || m.ingots || m.flags || m.was
+            const earlier = new Map((await load("before") || []).map(m => [m.id, m])), before = [...earlier.values()].filter(m => !members.some(x => x.id === m.id))
+            const everyone = [...members.map(m => keepHighest({...m}, earlier.get(m.id))), ...before].map(({id, username, rank, trades, dollars, ingots, flags, was}) => ({id, username, rank, trades, dollars, ingots, ...(flags && {flags}), ...(was && {was})})).sort((a, b) => b.trades - a.trades)
             const date = new Date().toISOString(), zip = await makeZip(Object.fromEntries(Object.entries({
                 "raw/member_roles.json": {date, members: everyone.filter(counts), none: everyone.filter(m => !counts(m)).map(m => m.id).sort(), left: [...done.values()].filter(m => m.left).map(m => m.id).sort()},
                 "analyzed/members.json": {date: date.slice(0, 10), members: everyone.map(({id, username, ...rest}) => ({name: username, ...rest}))},

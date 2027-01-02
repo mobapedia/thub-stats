@@ -350,7 +350,13 @@
     const readRoles = names => ({rank: ranks.find(r => names.includes(r + " Trader")) || null, trades: total(names, /^(\d+)$/), dollars: total(names, /^\$([\d.]+)$/), ingots: total(names, /^i ([\d.]+)$/), ...(flags.some(f => names.includes(f)) && {flags: flags.filter(f => names.includes(f))})})
 
     // everyone's totals. they only change with a confirmed trade, so an update only looks up people with new trades and new members
-    const counts = m => m.trades || m.dollars || m.ingots || m.flags
+    const counts = m => m.trades || m.dollars || m.ingots || m.flags || m.was
+    // totals get reset with an auction ban, so the highest ones someone had are kept in "was"
+    const keepHighest = (now, before) => {
+        const was = before?.was?.trades > (before?.trades || 0) ? before.was : before
+        if (was?.trades > now.trades) now.was = {trades: was.trades, dollars: was.dollars, ingots: was.ingots}
+        return now
+    }
     // name colors of the roles in flags, to notice when someone got one
     const flagColors = ["#ff0000", "#fc0000", "#e74c3c", "#ff8183", "#a84300", "#e67e22"]
     // offline people aren't listed under their rank, but their name has its color
@@ -398,14 +404,14 @@
             if (found.left) { left.add(id); none.delete(id) }
             if (found.roles) {
                 left.delete(id)
-                const member = {id, username: found.username || usernames[id] || null, ...readRoles(found.roles.map(r => names.get(r) || ""))}
+                const member = keepHighest({id, username: found.username || usernames[id] || null, ...readRoles(found.roles.map(r => names.get(r) || ""))}, known.get(id))
                 known.delete(id)
                 none.delete(id)
                 counts(member) ? known.set(id, member) : none.add(id)
             }
             progress("members", i + 1, ids.length, started)
         }
-        const members = [...known.values()].map(({id, username, rank, trades, dollars, ingots, flags}) => ({id, username, rank, trades, dollars, ingots, ...(flags && {flags})})).sort((a, b) => b.trades - a.trades)
+        const members = [...known.values()].map(({id, username, rank, trades, dollars, ingots, flags, was}) => ({id, username, rank, trades, dollars, ingots, ...(flags && {flags}), ...(was && {was})})).sort((a, b) => b.trades - a.trades)
         log(`members: ${members.length} with trades, ${left.size} left the server, ${members.filter(m => m.flags?.includes("Auction Ban")).length} with Auction Ban`)
         return {
             "raw/member_roles.json": {date: new Date().toISOString(), members, none: [...none].sort(), left: [...left].sort()},

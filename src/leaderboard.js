@@ -27,8 +27,11 @@ for (const r of DATA.trades.slice().sort((a, b) => a.t - b.t)) {
 for (const m of DATA.members?.members || []) person(m.name).bot = m
 people.delete("Deleted User")
 const ALL = [...people.values()].map(p => {
-    const trades = p.bot?.trades ?? p.logged
-    return {...p, trades, allIngots: p.bot?.ingots ?? p.ingots, allUsd: p.bot?.dollars ?? p.usd, rank: p.bot?.rank || RANKS.find(r => trades >= r[1])?.[0] || "", before: p.bot ? Math.max(0, trades - p.logged) : 0, partners: p.partners.size}
+    const b = p.bot, most = Math.max(b?.was?.trades || 0, p.logged), gap = b ? most - b.trades : 0
+    // an auction ban resets someone's totals. small differences are just reports the bot didn't count
+    const reset = b && b.trades < most / 2 && gap >= (b.flags?.includes("Auction Ban") ? 3 : 10), high = (now, was, logged) => reset ? Math.max(now, was || 0, logged) : now
+    const trades = b ? high(b.trades, b.was?.trades, p.logged) : p.logged
+    return {...p, reset, trades, allIngots: b ? high(b.ingots, b.was?.ingots, p.ingots) : p.ingots, allUsd: b ? high(b.dollars, b.was?.dollars, p.usd) : p.usd, rank: p.bot?.rank || RANKS.find(r => (b?.trades ?? p.logged) >= r[1])?.[0] || "", before: p.bot ? Math.max(0, trades - p.logged) : 0, partners: p.partners.size}
 }).filter(p => p.trades || p.bot?.flags)
 for (const p of ALL) p.each = p.allIngots && p.trades ? p.allIngots / p.trades : 0
 // place by trades, not by what the table is sorted by right now
@@ -53,6 +56,7 @@ const draw = () => {
         return b
     }))
     const tag = name => { const t = el("span", {className: "fl", textContent: name, "data-tip": `Has this role on Discord, as of ${day(Date.parse(DATA.members.date))}`}); t.style.setProperty("--c", FLAGS[name]); return t }
+    const now = (p, text) => p.reset ? [el("small", {className: "now", textContent: text + " now", "data-tip": "Their total was reset, which happens with an auction ban. The big number is the most that's known from before."})] : []
     const columns = [["place", "#"], ["name", "Trader"], ["rank", "Rank"], ["trades", "Trades"], ["allIngots", "Ingots"], ["each", "Ingots per trade"], ["allUsd", "Dollars"], ["partners", "Partners"], ["logged", "Logged here"], ["before", "Not logged here"], ["t", "Last logged"]]
     $("tbl").replaceChildren(el("thead", {}, el("tr", {}, ...columns.map(([key, text]) => {
         const th = el("th", {}, el("button", {textContent: text + (S.sort === key ? S.dir < 0 ? " ↓" : " ↑" : ""), onclick() { S.dir = S.sort === key ? -S.dir : ["name", "place"].includes(key) ? 1 : -1; S.sort = key; draw() }}))
@@ -63,8 +67,9 @@ const draw = () => {
         if (p.rank) rank.style.setProperty("--c", RANKS.find(r => r[0] === p.rank)[2])
         return el("tr", {}, el("td", {textContent: p.place}), el("td", {}, p.logged ? el("button", {className: "lk", textContent: p.name, onclick() { location.hash = "trades/" + encodeURIComponent(p.name) }}) : p.name, ...(p.bot?.flags || []).map(tag)),
             el("td", {}, p.rank ? rank : "–"),
-            el("td", {}, nf(p.trades), ...(p.bot ? [] : [inf("Their roles aren't known, so this only counts trades logged here.")])),
-            ...[p.allIngots ? nf(p.allIngots, 1) : "–", p.each ? nf(p.each, 1) : "–", p.allUsd ? "$" + nf(p.allUsd, 2) : "–", p.partners || "–", nf(p.logged), p.before ? nf(p.before) : "–", p.t ? day(p.t) : "–"].map(text => el("td", {textContent: text})))
+            el("td", {}, ...now(p, nf(p.bot?.trades || 0)), nf(p.trades), ...(p.bot ? [] : [inf("Their roles aren't known, so this only counts trades logged here.")])),
+            el("td", {}, ...now(p, nf(p.bot?.ingots || 0, 1)), p.allIngots ? nf(p.allIngots, 1) : "–"),
+            ...[p.each ? nf(p.each, 1) : "–", p.allUsd ? "$" + nf(p.allUsd, 2) : "–", p.partners || "–", nf(p.logged), p.before ? nf(p.before) : "–", p.t ? day(p.t) : "–"].map(text => el("td", {textContent: text})))
     })))
     $("cnt").textContent = `${nf(rows.length)} ${rows.length === 1 ? "trader" : "traders"}`
     $("more").hidden = rows.length <= S.n

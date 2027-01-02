@@ -157,6 +157,7 @@ all of them go in the console on discord, need your token at the top, and downlo
  - `scrape-all.js` only looks up people with new trades, new members, people whose rank changed, people missing from the member list, and people with a role like scammer, time waster, or a ban or mute
  - `scrape-members.js` looks up everyone (3 seconds each, about 40 minutes). use it when totals could be off, or if you want all roles of everyone. those are in `all_roles.json`, which the site doesn't use
  - people who left keep their last totals
+ - an auction ban resets someone's totals. the highest ones are kept in `was`, and the leaderboard shows both
 
 **auction bans and the member list:** discord's member list only shows people who can see the channel you have open. someone with Auction Ban can be missing from it, and the role has no name color, so they don't stand out either. because of that, `scrape-all.js` also looks up:
  - everyone who ever wrote or was mentioned in the data and isn't known yet
