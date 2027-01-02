@@ -1,6 +1,6 @@
 **https://mobapedia.github.io/thub-stats**
 
-data from auctions, trade-reports, trade-pitches, shops, and member roles in pvtradehub as of jan 1, 2027. auctions, trade pitches, and shops were run through an llm for analysis, so expect mistakes
+data from auctions, trade-reports, trade-pitches, shops, and member roles in pvtradehub as of jan 2, 2027. auctions, trade pitches, and shops were run through an llm for analysis, so expect mistakes
 
 **files:**
  - `index.html` and `src` are the site, reads from this github (`data`)
@@ -108,7 +108,7 @@ open http://localhost:8000/tools/llm.html. it compares `data/raw` with `data/ana
  - works out the price per item, stack, or shulker, counts bids, and numbers everything
  - copies the offers for reposted pitches, so those aren't read twice
 
-**which auctions it gives you:** new ones, and old ones without a confirmed sale that got new messages. so an auction that was still open last time comes back once it's over, and keeps its number.
+**which auctions it gives you:** new ones, old ones without a confirmed sale that got new messages, and open ones where nobody said anything for a day. so an auction that was still open last time comes back once it's over, and keeps its number.
 
 **not read again:** pitches that were edited after they were read, and auctions that already have a confirmed sale.
 

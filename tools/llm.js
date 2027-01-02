@@ -65,12 +65,16 @@ const addAuctions = answers => {
     changed.add("auctions")
     log(`${added} auctions added`)
 }
+// when the data is from
+const newest = () => Math.max(...[raw.threads, raw.reports, raw.messages].map(l => Date.parse(l.at(-1).timestamp)))
 const auctionsToRead = () => {
     const done = new Map(raw.auctions.map(a => [a.thread_id, a])), out = []
     for (const p of raw.threads) {
         const id = p.thread?.id, old = done.get(id)
         // new ones, and ones without proof of a sale that have new messages since they were read (still open back then, or the seller answered late)
-        if (!id || !p.threadMessages || justRead.has(id) || old && (old.confirmed_by || chatOf(p).length <= (old.messages_read ?? 0))) continue
+        // and open ones where nobody said anything for a day, most end 24 hours after the last bid
+        const quiet = old?.status === "open" && newest() - Date.parse((p.threadMessages.at(-1) || p).timestamp) > 864e5
+        if (!id || !p.threadMessages || justRead.has(id) || old && !quiet && (old.confirmed_by || chatOf(p).length <= (old.messages_read ?? 0))) continue
         const chat = chatOf(p), messages = new Map(chat.map(m => [m.id, m])), when = m => m.timestamp.slice(5, 16).replace("T", " ")
         out.push(`## ${id}\nseller: ${p.author.username}, posted ${when(p)}\n${clean(p.content, p)}\n---\n` + chat.map(m => {
             const to = messages.get(m.message_reference?.message_id)
@@ -152,7 +156,7 @@ const todoButtons = (name, rows, items) => {
         const file = `${name}-${i / PER_FILE + 1}.txt`
         out.push(button(`${file} (${Math.min(PER_FILE, rows.length - i)})`, async () => {
             const prompt = await (await fetch(location.protocol === "file:" ? `${dataUrl().replace(/data\/$/, "")}tools/prompt-${name}.md` : `prompt-${name}.md`)).text()
-            download(file, `${prompt}\nKnown items: ${[...new Set(items)].sort().join(", ")}\n\n${rows.slice(i, i + PER_FILE).join("\n\n")}\n`)
+            download(file, `${prompt}\nIt is now ${new Date(newest()).toISOString().slice(0, 16).replace("T", " ")}, in the same time zone as the messages.\nKnown items: ${[...new Set(items)].sort().join(", ")}\n\n${rows.slice(i, i + PER_FILE).join("\n\n")}\n`)
         }))
     }
     return out

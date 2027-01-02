@@ -14,5 +14,6 @@
 {"date": "2026-12-19", "trader": "Spawng00ds", "where": "shop", "pair": "ranks", "rate": 6, "said": "Counts 1 USD of ranks or badges as 6 ingots", "link": "https://discord.com/channels/1510397209072373881/1512516374751219762/1583950164110872738", "ingots": "gives"},
 {"date": "2026-12-23", "trader": "bleakunit", "where": "chat", "pair": "usd", "rate": 8, "said": "8 ingots to 1 USD, for a charity auction", "link": "https://discord.com/channels/1510397209072373881/1585133167315001397/1585133195115106315"},
 {"date": "2026-12-30", "trader": "sooshon", "where": "chat", "pair": "usd", "rate": 8.53, "said": "Wanted at least $30 for 256 ingots, no bids", "link": "https://discord.com/channels/1510397209072373881/1587940434917855334", "ingots": "gives"},
-{"date": "2026-12-30", "trader": "sooshon", "where": "chat", "pair": "diamonds", "rate": 9, "said": "Accepts 64 diamonds as 1 ingot", "link": "https://discord.com/channels/1510397209072373881/1587826398372954265", "ingots": "gives"}
+{"date": "2026-12-30", "trader": "sooshon", "where": "chat", "pair": "diamonds", "rate": 9, "said": "Accepts 64 diamonds as 1 ingot", "link": "https://discord.com/channels/1510397209072373881/1587826398372954265", "ingots": "gives"},
+{"date": "2027-01-01", "trader": "Sillyteam Incorporated", "where": "shop", "pair": "diamonds", "rate": 9, "said": "Accepts 64 diamonds as 1 ingot", "link": "https://discord.com/channels/1510397209072373881/1580226698023276664/1580280962447843329", "ingots": "gives"}
 ]

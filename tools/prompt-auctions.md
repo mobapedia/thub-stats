@@ -10,6 +10,7 @@ Reply with only a JSON array, one object per auction:
 - price: total for the whole lot. currency is ingot, or for example usd
 - seller_confirmed: true only if the seller said so in the thread (named, tagged or replied to the winner)
 - fixed_price: add "fixed_price": true only if the post sells at a set low price instead of real bidding
+- open only if the end time hasn't passed yet. compare it with the current time below
 - if the auction ended on a normal bid, it's sold even if the seller never replied. use seller_confirmed false for that
 - a bid below the starting price that the seller never accepted is unsold
 - confidence: sure, fairly sure (likely right, say what's uncertain in note) or unsure (only when the price, item or winner really can't be told, like joke bids or a missing amount)
