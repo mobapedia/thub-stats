@@ -3,7 +3,8 @@
 const $ = id => document.getElementById("l-" + id)
 // name, trades it needs, color
 const RANKS = [["Bedrock", 2000, "#6f6f6f"], ["Amethyst", 1000, "#9a6bd6"], ["Netherite", 500, "#5a4f52"], ["Diamond", 200, "#4fd0cf"], ["Emerald", 100, "#2fb866"], ["Lapis", 50, "#3c62c9"], ["Gold", 25, "#eec03c"], ["Iron", 10, "#d0d0d0"], ["Copper", 5, "#c6795a"]]
-const S = {rank: "all", q: "", sort: "trades", dir: -1, n: 50}
+const FLAGS = {"Scammer": "#e5484d", "Blackmailer": "#e5734c", "Time Waster": "#e58f91", "Purity Banned": "#b8652f", "Auction Ban": "#8c8c8c", "Reformed Scammer": "#d9924a"}
+const S = {rank: "all", flag: "", q: "", sort: "trades", dir: -1, n: 50}
 const nf = (x, d = 0) => x.toLocaleString("en-US", {maximumFractionDigits: d})
 
 const people = new Map(), last = new Map()
@@ -28,14 +29,14 @@ people.delete("Deleted User")
 const ALL = [...people.values()].map(p => {
     const trades = p.bot?.trades ?? p.logged
     return {...p, trades, allIngots: p.bot?.ingots ?? p.ingots, allUsd: p.bot?.dollars ?? p.usd, rank: p.bot?.rank || RANKS.find(r => trades >= r[1])?.[0] || "", before: p.bot ? Math.max(0, trades - p.logged) : 0, partners: p.partners.size}
-}).filter(p => p.trades)
+}).filter(p => p.trades || p.bot?.flags)
 for (const p of ALL) p.each = p.allIngots && p.trades ? p.allIngots / p.trades : 0
 // place by trades, not by what the table is sorted by right now
 ALL.sort((a, b) => b.trades - a.trades || b.allIngots - a.allIngots || a.name.localeCompare(b.name)).forEach((p, i) => p.place = i + 1)
 
 const draw = () => {
     const {el, day, inf} = window.U, q = S.q.trim().toLowerCase()
-    const rows = ALL.filter(p => (S.rank === "all" || p.rank === S.rank) && p.name.toLowerCase().includes(q)).sort((a, b) => {
+    const rows = ALL.filter(p => (S.rank === "all" || p.rank === S.rank) && (!S.flag || p.bot?.flags?.includes(S.flag)) && p.name.toLowerCase().includes(q)).sort((a, b) => {
         const order = S.sort === "name" ? a.name.localeCompare(b.name) : S.sort === "rank" ? RANKS.findIndex(r => r[0] === b.rank) - RANKS.findIndex(r => r[0] === a.rank) : a[S.sort] - b[S.sort]
         return order * S.dir || a.place - b.place
     })
@@ -44,6 +45,14 @@ const draw = () => {
         b.setAttribute("aria-pressed", S.rank === value)
         return b
     }))
+    const tags = Object.keys(FLAGS).map(f => [f, ALL.filter(p => p.bot?.flags?.includes(f)).length]).filter(f => f[1])
+    $("flag").hidden = !tags.length
+    $("flag").replaceChildren(...tags.map(([name, n]) => {
+        const b = el("button", {textContent: `${name} (${n})`, onclick() { S.flag = S.flag === name ? "" : name; S.n = 50; draw() }})
+        b.setAttribute("aria-pressed", S.flag === name)
+        return b
+    }))
+    const tag = name => { const t = el("span", {className: "fl", textContent: name, "data-tip": `Has this role on Discord, as of ${day(Date.parse(DATA.members.date))}`}); t.style.setProperty("--c", FLAGS[name]); return t }
     const columns = [["place", "#"], ["name", "Trader"], ["rank", "Rank"], ["trades", "Trades"], ["logged", "Logged here"], ["before", "Not logged here"], ["allIngots", "Ingots"], ["each", "Ingots per trade"], ["allUsd", "Dollars"], ["partners", "Partners"], ["t", "Last logged"]]
     $("tbl").replaceChildren(el("thead", {}, el("tr", {}, ...columns.map(([key, text]) => {
         const th = el("th", {}, el("button", {textContent: text + (S.sort === key ? S.dir < 0 ? " ↓" : " ↑" : ""), onclick() { S.dir = S.sort === key ? -S.dir : ["name", "place"].includes(key) ? 1 : -1; S.sort = key; draw() }}))
@@ -52,7 +61,7 @@ const draw = () => {
     }))), el("tbody", {}, ...rows.slice(0, S.n).map(p => {
         const rank = el("span", {className: "rk", textContent: p.rank})
         if (p.rank) rank.style.setProperty("--c", RANKS.find(r => r[0] === p.rank)[2])
-        return el("tr", {}, el("td", {textContent: p.place}), el("td", {}, p.logged ? el("button", {className: "lk", textContent: p.name, onclick() { location.hash = "trades/" + encodeURIComponent(p.name) }}) : p.name),
+        return el("tr", {}, el("td", {textContent: p.place}), el("td", {}, p.logged ? el("button", {className: "lk", textContent: p.name, onclick() { location.hash = "trades/" + encodeURIComponent(p.name) }}) : p.name, ...(p.bot?.flags || []).map(tag)),
             el("td", {}, p.rank ? rank : "–"),
             el("td", {}, nf(p.trades), ...(p.bot ? [] : [inf(DATA.members ? "They aren't in the server anymore, so this only counts trades logged here." : "Only counts trades logged here.")])),
             ...[nf(p.logged), p.before ? nf(p.before) : "–", p.allIngots ? nf(p.allIngots, 1) : "–", p.each ? nf(p.each, 1) : "–", p.allUsd ? "$" + nf(p.allUsd, 2) : "–", p.partners || "–", p.t ? day(p.t) : "–"].map(text => el("td", {textContent: text})))

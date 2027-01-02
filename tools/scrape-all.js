@@ -337,20 +337,25 @@
     // the trade bot gives a role for each digit: 300 + 50 + 1 = 351 trades, $1000 + $300 = $1300, i 10 + i 5 = 15 ingots
     const total = (names, pattern) => Math.round(names.reduce((sum, name) => sum + +(name.match(pattern)?.[1] || 0), 0) * 100) / 100
     const ranks = ["Bedrock", "Amethyst", "Netherite", "Diamond", "Emerald", "Lapis", "Gold", "Iron", "Copper"]
-    const readRoles = names => ({rank: ranks.find(r => names.includes(r + " Trader")) || null, trades: total(names, /^(\d+)$/), dollars: total(names, /^\$([\d.]+)$/), ingots: total(names, /^i ([\d.]+)$/)})
+    const flags = ["Scammer", "Blackmailer", "Time Waster", "Purity Banned", "Auction Ban", "Reformed Scammer"]
+    const readRoles = names => ({rank: ranks.find(r => names.includes(r + " Trader")) || null, trades: total(names, /^(\d+)$/), dollars: total(names, /^\$([\d.]+)$/), ingots: total(names, /^i ([\d.]+)$/), ...(flags.some(f => names.includes(f)) && {flags: flags.filter(f => names.includes(f))})})
 
     // everyone's totals. they only change with a confirmed trade, so an update only looks up people with new trades and new members
+    const counts = m => m.trades || m.dollars || m.ingots || m.flags
+    // name colors of the roles in flags, to notice when someone got one
+    const flagColors = ["#ff0000", "#e74c3c", "#ff8183", "#a84300", "#e67e22"]
     const scrapeMembers = async (before, list, reports) => {
         const roles = await once("roles", () => get(`/guilds/${server}/roles`, quickDelay))
         if (!Array.isArray(roles)) throw new Error(`couldn't get the roles, discord said "${roles.message}"`)
-        const names = new Map(roles.map(r => [r.id, r.name])), known = new Map((before?.members || []).filter(m => m.trades || m.dollars || m.ingots).map(m => [m.id, m])), none = new Set(before?.none || [])
+        const names = new Map(roles.map(r => [r.id, r.name])), known = new Map((before?.members || []).filter(counts).map(m => [m.id, m])), none = new Set(before?.none || [])
         const usernames = {}, traded = new Set(), todo = new Set(), since = before ? Date.parse(before.date) - recheckDays * 864e5 : 0
         for (const m of reports) for (const user of [m.author, ...(m.mentions || [])]) {
             usernames[user.id] = user.username
             traded.add(user.id)
             if (!user.bot && m.legitReaction && Date.parse(m.timestamp) > since) todo.add(user.id)
         }
-        for (const p of list || []) { usernames[p.id] ??= p.username; if (!p.bot && !known.has(p.id) && !none.has(p.id)) todo.add(p.id) }
+        for (const p of list || []) { usernames[p.id] ??= p.username; if (!p.bot && (!known.has(p.id) && !none.has(p.id) || flagColors.includes(p.color) || flags.includes(p.group))) todo.add(p.id) }
+        for (const m of known.values()) if (m.flags) todo.add(m.id) // these can be taken away again
         if (checkAllMembers) for (const id of [...known.keys(), ...none]) todo.add(id)
         log(`members: looking up ${todo.size}, about ${time(todo.size * profileDelay)}`)
         const started = Date.now(), ids = [...todo]
@@ -366,11 +371,11 @@
                 const member = {id, username: found.username || usernames[id] || null, ...readRoles(found.roles.map(r => names.get(r) || ""))}
                 known.delete(id)
                 none.delete(id)
-                member.trades || member.dollars || member.ingots ? known.set(id, member) : none.add(id)
+                counts(member) ? known.set(id, member) : none.add(id)
             }
             progress("members", i + 1, ids.length, started)
         }
-        const members = [...known.values()].map(({id, username, rank, trades, dollars, ingots}) => ({id, username, rank, trades, dollars, ingots})).sort((a, b) => b.trades - a.trades)
+        const members = [...known.values()].map(({id, username, rank, trades, dollars, ingots, flags}) => ({id, username, rank, trades, dollars, ingots, ...(flags && {flags})})).sort((a, b) => b.trades - a.trades)
         log(`members: ${members.length} with trades`)
         return {
             "raw/member_roles.json": {date: new Date().toISOString(), members, none: [...none].sort()},
@@ -387,7 +392,7 @@
         for (const {name, text} of files) {
             let data
             try { data = JSON.parse(text) } catch { continue }
-            if (Array.isArray(data.members) && data.members.some(m => m.id && "trades" in m)) known.members = {none: data.members.filter(m => !m.trades && !m.dollars && !m.ingots).map(m => m.id), ...data}
+            if (Array.isArray(data.members) && data.members.some(m => m.id && "trades" in m)) known.members = {none: data.members.filter(m => !counts(m)).map(m => m.id), ...data}
             const first = Array.isArray(data) && data[0]
             if (!first?.id || !first.channel_id) continue
             data.sort(byId)
