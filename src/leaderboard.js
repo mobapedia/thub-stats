@@ -63,7 +63,7 @@ const draw = () => {
         if (p.rank) rank.style.setProperty("--c", RANKS.find(r => r[0] === p.rank)[2])
         return el("tr", {}, el("td", {textContent: p.place}), el("td", {}, p.logged ? el("button", {className: "lk", textContent: p.name, onclick() { location.hash = "trades/" + encodeURIComponent(p.name) }}) : p.name, ...(p.bot?.flags || []).map(tag)),
             el("td", {}, p.rank ? rank : "–"),
-            el("td", {}, nf(p.trades), ...(p.bot ? [] : [inf(DATA.members ? "They aren't in the server anymore, so this only counts trades logged here." : "Only counts trades logged here.")])),
+            el("td", {}, nf(p.trades), ...(p.bot ? [] : [inf("Their roles aren't known, so this only counts trades logged here.")])),
             ...[nf(p.logged), p.before ? nf(p.before) : "–", p.allIngots ? nf(p.allIngots, 1) : "–", p.each ? nf(p.each, 1) : "–", p.allUsd ? "$" + nf(p.allUsd, 2) : "–", p.partners || "–", p.t ? day(p.t) : "–"].map(text => el("td", {textContent: text})))
     })))
     $("cnt").textContent = `${nf(rows.length)} ${rows.length === 1 ? "trader" : "traders"}`

@@ -55,7 +55,7 @@ everything above is the short version. this is every step of an update in detail
 | rates from chats and shops | put in by hand |
 
 ## 1. scrape
-1. open discord in your browser, go to a channel in pvtradehub, and open the member list on the right side
+1. open discord in your browser, go to a channel in pvtradehub that everyone can see (not auctions), and open the member list on the right side
 2. put your token between the quotes in `const token = ""` at the top of `tools/scrape-all.js`
 3. open the console (F12), paste the whole script, and press enter. some browsers make you type `allow pasting` first
 4. a box opens at the top of the page. do step 5 first, then click "Update from the data/raw folder" and pick `data/raw` from your copy of this repo. "Update from a zip" works too, with a zip that has all the current raw files in it
@@ -154,9 +154,20 @@ all of them go in the console on discord, need your token at the top, and downlo
 | `scrape-trade-pitches.js` | `trade_pitches.json` or a file from `raw/shops` | the same file, updated |
 
 **members:** the trade bot gives a role for each digit of someone's totals, so they get added up: `300` + `50` + `1` = 351 trades, `$1000` + `$300` = $1,300, `i 10` + `i 5` = 15 ingots. both member scrapers work the same way, but:
- - `scrape-all.js` only looks up people with new trades, new members, people whose rank changed, and people with a role like scammer, time waster, or a ban or mute
+ - `scrape-all.js` only looks up people with new trades, new members, people whose rank changed, people missing from the member list, and people with a role like scammer, time waster, or a ban or mute
  - `scrape-members.js` looks up everyone (3 seconds each, about 40 minutes). use it when totals could be off, or if you want all roles of everyone. those are in `all_roles.json`, which the site doesn't use
  - people who left keep their last totals
+
+**auction bans and the member list:** discord's member list only shows people who can see the channel you have open. someone with Auction Ban can be missing from it, and the role has no name color, so they don't stand out either. because of that, `scrape-all.js` also looks up:
+ - everyone who ever wrote or was mentioned in the data and isn't known yet
+ - everyone who was known before and is suddenly gone from the member list
+
+what can still be missed:
+ - an auction ban on someone who is still in the list you have open. tick "all members" to catch those
+ - someone who was never in the member list and never wrote anything
+ - "scrape everyone" in `scrape-members.js` only finds who is in the member list. update from a `member_roles.json` that `scrape-all.js` made instead
+
+`left` in `member_roles.json` is who wasn't in the server when looked up. they're only looked up again if they come back to the list, have a new trade, or you tick "all members".
 
 **discord ids:** the server, channels, and trade bot are at the top of the scripts. change them if a channel gets remade.
 
@@ -168,7 +179,7 @@ all of them go in the console on discord, need your token at the top, and downlo
 | `raw/trade_reports.json` | every trade report | scraper |
 | `raw/trade_reports_checked.json` | the same, and if the ✅ is really from the bot (`legitReaction`) | scraper |
 | `raw/shops/*.json` | every message in each shop | scraper |
-| `raw/member_roles.json` | ids, totals, and ranks. `none` is people without trades | scraper |
+| `raw/member_roles.json` | ids, totals, and ranks. `none` is people without trades, `left` is people who left | scraper |
 | `analyzed/members.json` | the same by username, for the leaderboard | scraper |
 | `analyzed/auctions.json` | item, amount, winner, and price of each auction | llm |
 | `analyzed/trade_pitches.json` | the offers in each pitch | llm |

@@ -2,6 +2,9 @@
 // open the member list on the right side of discord, paste this into the console, and choose what to do in the box at the top of the page:
 //  - update: pick your current data/raw/member_roles.json. looks up everyone in it and new members, and people who left keep their totals
 //  - scrape everyone: starts from nothing, only finds who is in the member list
+// the member list only shows people who can see the channel you have open, so someone with Auction Ban can be missing from it
+// (and that role has no name color). scrape-all.js also looks up everyone who ever wrote something, so run that first and update
+// from its member_roles.json. "scrape everyone" misses them. open the member list in a channel everyone can see
 // downloads a zip like scrape-all.js does, and all_roles.json in it has every role of every member
 // keep the tab open and visible. if it gets interrupted, paste it again to continue
 {
@@ -200,7 +203,7 @@
                     const member = {id, username: data.user?.username || username, joined: data.guild_member.joined_at || null, roles: data.guild_member.roles}
                     done.set(id, member)
                     await save("member " + id, member)
-                } else if (data.user || [10007, 10013].includes(data.code)) {
+                } else if (data.user || [10007, 10013, 50001].includes(data.code)) {
                     done.set(id, {id, username, left: true})
                     await save("member " + id, {id, username, left: true})
                 } else {
@@ -221,7 +224,7 @@
             const before = (await load("before") || []).filter(m => !members.some(x => x.id === m.id))
             const everyone = [...members, ...before].map(({id, username, rank, trades, dollars, ingots, flags}) => ({id, username, rank, trades, dollars, ingots, ...(flags && {flags})})).sort((a, b) => b.trades - a.trades)
             const date = new Date().toISOString(), zip = await makeZip(Object.fromEntries(Object.entries({
-                "raw/member_roles.json": {date, members: everyone.filter(counts), none: everyone.filter(m => !counts(m)).map(m => m.id).sort()},
+                "raw/member_roles.json": {date, members: everyone.filter(counts), none: everyone.filter(m => !counts(m)).map(m => m.id).sort(), left: [...done.values()].filter(m => m.left).map(m => m.id).sort()},
                 "analyzed/members.json": {date: date.slice(0, 10), members: everyone.map(({id, username, ...rest}) => ({name: username, ...rest}))},
                 "all_roles.json": {date, roles, members, left: [...done.values()].filter(m => m.left).map(({id, username}) => ({id, username})), failed},
             }).map(([name, data]) => [name, JSON.stringify(data)])))
@@ -256,7 +259,7 @@
             input.accept = ".json"
             input.onchange = async () => {
                 try {
-                    const data = JSON.parse(await input.files[0].text()), list = [...(data.members || []), ...(data.none || []).map(id => ({id, username: null}))].filter(m => /^\d{15,}$/.test(m.id))
+                    const data = JSON.parse(await input.files[0].text()), list = [...(data.members || []), ...[...(data.none || []), ...(data.left || [])].map(id => ({id, username: null}))].filter(m => /^\d{15,}$/.test(m.id))
                     if (!list.length) return note.textContent = "that file has no user ids in it"
                     note.textContent = "reading the member list, don't scroll it"
                     const found = await scanMembers().catch(err => { log(`member list skipped: ${err.message}`); return [] }) // for new members

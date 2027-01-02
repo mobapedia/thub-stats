@@ -4,6 +4,10 @@
 //    tick what it should go through completely again, for the few changes an update can't notice
 //  - scrape everything: starts from nothing, takes a few hours
 // open the member list on the right side first and leave it alone for the first minute or two, new members are found in it.
+// the member list only shows people who can see the channel you have open, so someone with Auction Ban can be missing from it
+// (and that role has no name color). that's why everyone who ever wrote something, and everyone who is suddenly gone from the list,
+// gets looked up too. open the list in a channel everyone can see, not auctions.
+// an auction ban on someone who is still in the list isn't noticed, tick "all members" to catch those
 // keep the tab open and visible, browsers slow down tabs in the background. if it gets interrupted, paste it again to continue
 {
     const token = "" // your discord token, never share or upload it
@@ -351,14 +355,15 @@
     const flagColors = ["#ff0000", "#fc0000", "#e74c3c", "#ff8183", "#a84300", "#e67e22"]
     // offline people aren't listed under their rank, but their name has its color
     const rankColors = {"#433d40": "Netherite", "#4cadd0": "Diamond", "#369876": "Emerald", "#2d36ad": "Lapis", "#f1c40f": "Gold", "#8799ae": "Iron", "#aa3b3b": "Copper"}
-    const scrapeMembers = async (before, list, reports) => {
+    const scrapeMembers = async (before, list, reports, others) => {
         const roles = await once("roles", () => get(`/guilds/${server}/roles`, quickDelay))
         if (!Array.isArray(roles)) throw new Error(`couldn't get the roles, discord said "${roles.message}"`)
-        const names = new Map(roles.map(r => [r.id, r.name])), known = new Map((before?.members || []).filter(counts).map(m => [m.id, m])), none = new Set(before?.none || [])
-        const usernames = {}, traded = new Set(), todo = new Set(), since = before ? Date.parse(before.date) - recheckDays * 864e5 : 0
+        const names = new Map(roles.map(r => [r.id, r.name])), known = new Map((before?.members || []).filter(counts).map(m => [m.id, m])), none = new Set(before?.none || []), left = new Set(before?.left || [])
+        const usernames = {}, traded = new Set(), bots = new Set(), todo = new Set(), since = before ? Date.parse(before.date) - recheckDays * 864e5 : 0
         for (const m of reports) for (const user of [m.author, ...(m.mentions || [])]) {
             usernames[user.id] = user.username
             traded.add(user.id)
+            if (user.bot) bots.add(user.id)
             if (!user.bot && m.legitReaction && Date.parse(m.timestamp) > since) todo.add(user.id)
         }
         for (const p of list || []) { usernames[p.id] ??= p.username; if (!p.bot && (!known.has(p.id) && !none.has(p.id) || flagColors.includes(p.color) || flags.includes(p.group))) todo.add(p.id) }
@@ -367,8 +372,18 @@
             const rank = p.group?.match(/^(\w+) Trader$/)?.[1] || rankColors[p.color]
             if (!p.bot && ranks.includes(rank) && rank !== known.get(p.id)?.rank) todo.add(p.id)
         }
-        for (const m of known.values()) if (m.flags) todo.add(m.id) // these can be taken away again
-        if (again.members) for (const id of [...known.keys(), ...none]) todo.add(id)
+        for (const m of known.values()) if (m.flags && !left.has(m.id)) todo.add(m.id) // these can be taken away again
+        // people the member list doesn't show: the ones who wrote or were mentioned somewhere, and the ones who were known before.
+        // they either left or can't see the channel, like with Auction Ban
+        const inList = new Set((list || []).map(p => p.id)), isNew = id => !known.has(id) && !none.has(id) && !left.has(id)
+        for (const m of others) for (const user of [m.author, ...(m.mentions || [])]) {
+            usernames[user.id] ??= user.username
+            if (!user.bot && isNew(user.id)) todo.add(user.id)
+        }
+        for (const id of traded) if (isNew(id) && !bots.has(id)) todo.add(id)
+        if (inList.size > (known.size + none.size) / 2) for (const id of [...known.keys(), ...none]) if (!inList.has(id) && !left.has(id)) todo.add(id)
+        for (const id of left) if (inList.has(id)) todo.add(id) // came back
+        if (again.members) for (const id of [...known.keys(), ...none, ...left]) todo.add(id)
         log(`members: looking up ${todo.size}, about ${time(todo.size * profileDelay)}`)
         const started = Date.now(), ids = [...todo]
         for (let i = 0; i < ids.length; i++) {
@@ -376,10 +391,13 @@
             const found = await once("member " + id, async () => {
                 const data = await get(`/users/${id}/profile?with_mutual_guilds=false&with_mutual_friends=false&guild_id=${server}`, profileDelay)
                 if (Array.isArray(data.guild_member?.roles)) return {username: data.user?.username, roles: data.guild_member.roles}
-                if (!data.user && ![10007, 10013].includes(data.code)) log(`members: ${usernames[id] || id}: discord said "${data.message}"`)
-                return {} // left the server, the totals from before are kept
+                if (data.user || [10007, 10013, 50001].includes(data.code)) return {left: true} // the totals from before are kept
+                log(`members: ${usernames[id] || id}: discord said "${data.message}"`)
+                return {}
             })
+            if (found.left) { left.add(id); none.delete(id) }
             if (found.roles) {
+                left.delete(id)
                 const member = {id, username: found.username || usernames[id] || null, ...readRoles(found.roles.map(r => names.get(r) || ""))}
                 known.delete(id)
                 none.delete(id)
@@ -388,9 +406,9 @@
             progress("members", i + 1, ids.length, started)
         }
         const members = [...known.values()].map(({id, username, rank, trades, dollars, ingots, flags}) => ({id, username, rank, trades, dollars, ingots, ...(flags && {flags})})).sort((a, b) => b.trades - a.trades)
-        log(`members: ${members.length} with trades`)
+        log(`members: ${members.length} with trades, ${left.size} left the server, ${members.filter(m => m.flags?.includes("Auction Ban")).length} with Auction Ban`)
         return {
-            "raw/member_roles.json": {date: new Date().toISOString(), members, none: [...none].sort()},
+            "raw/member_roles.json": {date: new Date().toISOString(), members, none: [...none].sort(), left: [...left].sort()},
             "analyzed/members.json": {date: new Date().toISOString().slice(0, 10), members: [...members.map(({id, username, ...rest}) => ({name: usernames[id] || username, ...rest})), ...[...none].filter(id => traded.has(id)).map(id => ({name: usernames[id], rank: null, trades: 0, dollars: 0, ingots: 0}))]},
         }
     }
@@ -430,7 +448,7 @@
             const steps = {shops: scrapeShops, pitches: scrapePitches, auctions: scrapeAuctions, reports: scrapeReports}
             const people = parts.includes("members") && await once("member list", () => scanMembers()).catch(err => { if (stopped) throw err; log(`member list skipped: ${err.message}`); return null })
             for (const part of ["shops", "pitches", "auctions", "reports"]) if (parts.includes(part)) Object.assign(files, await steps[part](known))
-            const members = parts.includes("members") ? await scrapeMembers(known.members, people, files[FILES.reports] || known.reports).catch(err => { if (stopped || /too many|wrong token/.test(err.message)) throw err; log(`members skipped: ${err.message}`); return {} }) : {}
+            const members = parts.includes("members") ? await scrapeMembers(known.members, people, files[FILES.reports] || known.reports, [files[FILES.auctions] || known.auctions, files[FILES.pitches] || known.pitches, ...Object.values(known.shops), ...Object.entries(files).filter(([name]) => name.startsWith("shops/")).map(x => x[1])].flat().flatMap(m => [m, ...(m.threadMessages || [])])).catch(err => { if (stopped || /too many|wrong token/.test(err.message)) throw err; log(`members skipped: ${err.message}`); return {} }) : {}
             log("making the zip")
             const zip = await makeZip(Object.fromEntries([...Object.entries(files).map(([name, data]) => ["raw/" + name, data]), ...Object.entries(members)].map(([name, data]) => [name, JSON.stringify(data)])))
             const a = document.createElement("a")
