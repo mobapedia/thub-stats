@@ -1,14 +1,13 @@
 // gets everything (trade reports, auctions, trade pitches, shops, members' total trades) and downloads it as one zip
 // paste into the browser console on discord.com, then choose what to do in the box at the top of the page:
-//  - update: pick your current data (the zip from last time, or the data/raw folder) and it only gets what's new or changed
+//  - update: pick your current data (the zip from last time, or the data/raw folder) and it only gets what's new or changed.
+//    tick what it should go through completely again, for the few changes an update can't notice
 //  - scrape everything: starts from nothing, takes a few hours
 // open the member list on the right side first and leave it alone for the first minute or two, new members are found in it.
 // keep the tab open and visible, browsers slow down tabs in the background. if it gets interrupted, paste it again to continue
 {
     const token = "" // your discord token, never share or upload it
     const parts = ["members", "shops", "pitches", "auctions", "reports"] // remove what you don't need
-    const checkEdits = false // true = goes through all trade reports again for edits (about 6 minutes longer). everything else is always checked for edits
-    const checkAllMembers = false // true = looks up every member again instead of only the ones with new trades (about 40 minutes longer)
     const recheckDays = 3 // trade reports from the last few days are checked again, for ones that got confirmed later
 
     const server = "1510397209072373881", botId = "1121272356476833793"
@@ -25,6 +24,7 @@
     const quickDelay = 1500 // between threads and reactions
     const profileDelay = 3000 // between profiles
     const listDelay = 500 // between scrolls of the member list
+    let again = {} // what to go through completely again, chosen in the box
     const FILES = {reports: "trade_reports_checked.json", auctions: "auctions_with_threads.json", pitches: "trade_pitches.json"}
 
     if (!token) throw new Error("put your token at the top of the script first")
@@ -198,7 +198,7 @@
         // discord says what the last message in each thread is, so a chat is only read again if that changed
         const upToDate = m => {
             const before = old.get(m.id)
-            if (!before?.threadMessages) return null
+            if (!before?.threadMessages || again.auctions) return null
             const last = m.thread?.last_message_id, newest = before.threadMessages.reduce((max, x) => BigInt(x.id) > max ? BigInt(x.id) : max, 0n)
             return !last || BigInt(last) <= newest || last === before.thread?.last_message_id ? before.threadMessages : null
         }
@@ -220,16 +220,21 @@
             progress("auction chats", i + 1, todo.length, started)
         }
         // threadMessages: every message in the thread, oldest first. null = no thread (or see threadError)
+        const edited = []
         const full = posts.map(m => {
             const id = m.thread?.id || (m.type === 18 && m.message_reference?.channel_id), chat = owner.get(id) === m ? chats.get(id) : undefined
-            return {...m, threadMessages: chat?.messages || old.get(m.id)?.threadMessages || null, ...(chat?.error && {threadError: chat.error})}
+            const before = old.get(m.id)?.threadMessages, now = new Map((before || []).map(x => [x.id, x])) // deleted messages stay
+            if (chat?.messages?.some(x => now.has(x.id) && now.get(x.id).content !== x.content)) edited.push(id)
+            for (const x of chat?.messages || []) now.set(x.id, x)
+            return {...m, threadMessages: chat?.messages || before ? [...now.values()].sort(byId) : null, ...(chat?.error && {threadError: chat.error})}
         })
+        if (edited.length) log(`auctions with edited messages: ${edited.map(id => `https://discord.com/channels/${server}/${id}`).join(" ")}`)
         return {[FILES.auctions]: addTo(known.auctions, full, "auctions")}
     }
 
     const scrapeReports = async known => {
         const before = known.reports, cutoff = before.length ? Date.parse(before.at(-1).timestamp) - recheckDays * 864e5 : 0
-        const stopAt = checkEdits ? "" : before.filter(m => Date.parse(m.timestamp) <= cutoff).at(-1)?.id || ""
+        const stopAt = again.reports ? "" : before.filter(m => Date.parse(m.timestamp) <= cutoff).at(-1)?.id || ""
         const messages = await once("reports", () => getMessages(channels.reports, "trade reports", stopAt))
         const confirmed = new Set(before.filter(m => m.legitReaction).map(m => m.id)), hasCheck = m => Boolean(m.reactions?.some(r => r.emoji.name === "✅"))
         const todo = messages.filter(m => hasCheck(m) && !confirmed.has(m.id)), results = new Map(), started = Date.now()
@@ -344,6 +349,8 @@
     const counts = m => m.trades || m.dollars || m.ingots || m.flags
     // name colors of the roles in flags, to notice when someone got one
     const flagColors = ["#ff0000", "#e74c3c", "#ff8183", "#a84300", "#e67e22"]
+    // offline people aren't listed under their rank, but their name has its color
+    const rankColors = {"#433d40": "Netherite", "#4cadd0": "Diamond", "#369876": "Emerald", "#2d36ad": "Lapis", "#f1c40f": "Gold", "#8799ae": "Iron", "#aa3b3b": "Copper"}
     const scrapeMembers = async (before, list, reports) => {
         const roles = await once("roles", () => get(`/guilds/${server}/roles`, quickDelay))
         if (!Array.isArray(roles)) throw new Error(`couldn't get the roles, discord said "${roles.message}"`)
@@ -355,8 +362,13 @@
             if (!user.bot && m.legitReaction && Date.parse(m.timestamp) > since) todo.add(user.id)
         }
         for (const p of list || []) { usernames[p.id] ??= p.username; if (!p.bot && (!known.has(p.id) && !none.has(p.id) || flagColors.includes(p.color) || flags.includes(p.group))) todo.add(p.id) }
+        // a different rank than last time
+        for (const p of list || []) {
+            const rank = p.group?.match(/^(\w+) Trader$/)?.[1] || rankColors[p.color]
+            if (!p.bot && ranks.includes(rank) && rank !== known.get(p.id)?.rank) todo.add(p.id)
+        }
         for (const m of known.values()) if (m.flags) todo.add(m.id) // these can be taken away again
-        if (checkAllMembers) for (const id of [...known.keys(), ...none]) todo.add(id)
+        if (again.members) for (const id of [...known.keys(), ...none]) todo.add(id)
         log(`members: looking up ${todo.size}, about ${time(todo.size * profileDelay)}`)
         const started = Date.now(), ids = [...todo]
         for (let i = 0; i < ids.length; i++) {
@@ -385,6 +397,13 @@
 
     // ---- start
 
+    // what an update can miss, ticked in the box
+    const AGAIN = {
+        members: "all members (totals changed without a trade report), about 40 minutes",
+        reports: "all trade reports (edited or confirmed after more than " + recheckDays + " days), about 6 minutes",
+        auctions: "all auction chats (edits nobody replied to), about 40 minutes",
+    }
+
     const empty = () => ({reports: [], auctions: [], pitches: [], shops: {}, members: null})
     // sorts files by what's in them, so names and folders don't matter
     const readKnown = files => {
@@ -406,6 +425,7 @@
     const run = async () => {
         const started = Date.now()
         try {
+            again = await load("again") || {}
             const known = readKnown(await load("known")), files = {}
             const steps = {shops: scrapeShops, pitches: scrapePitches, auctions: scrapeAuctions, reports: scrapeReports}
             const people = parts.includes("members") && await once("member list", () => scanMembers()).catch(err => { if (stopped) throw err; log(`member list skipped: ${err.message}`); return null })
@@ -426,10 +446,18 @@
     }
     openDb().then(async () => {
         const box = document.createElement("div"), note = document.createElement("span"), unfinished = await load("known")
-        box.style.cssText = "position:fixed;top:20px;left:50%;transform:translateX(-50%);z-index:99999;background:#111;color:#eee;padding:16px;border-radius:6px;font:14px sans-serif;display:flex;gap:8px;align-items:center"
+        box.style.cssText = "position:fixed;top:20px;left:50%;transform:translateX(-50%);z-index:99999;background:#111;color:#eee;padding:16px;border-radius:6px;font:14px sans-serif;display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:max-content;max-width:min(90vw,620px)"
         const button = (text, click) => { const b = document.createElement("button"); b.textContent = text; b.style.cssText = "padding:6px 10px;cursor:pointer"; b.onclick = click; box.append(b) }
-        const begin = async files => {
+        const ticks = Object.entries(AGAIN).filter(([part]) => parts.includes(part)).map(([part, text]) => {
+            const label = document.createElement("label"), input = document.createElement("input")
+            input.type = "checkbox"
+            label.style.cssText = "display:flex;gap:6px;align-items:center;cursor:pointer"
+            label.append(input, text)
+            return {part, input, label}
+        })
+        const begin = async (files, update) => {
             await storage("readwrite", s => s.clear())
+            await save("again", Object.fromEntries(ticks.map(({part, input}) => [part, Boolean(update && input.checked)])))
             await save("known", files)
             box.remove()
             run()
@@ -446,7 +474,7 @@
                     const missing = ["reports", "auctions", "pitches"].filter(part => parts.includes(part) && !known[part].length)
                     if (missing.length) return note.textContent = "missing " + missing.map(part => FILES[part]).join(", ")
                     log(`found ${known.reports.length} trade reports, ${known.auctions.length} auction messages, ${known.pitches.length} pitches, ${Object.keys(known.shops).length} shops`)
-                    begin(files)
+                    begin(files, true)
                 } catch (err) { note.textContent = err.message }
             }
             input.click()
@@ -457,6 +485,12 @@
         button("Scrape everything", () => begin([]))
         button("Cancel", () => box.remove())
         box.append(note)
+        if (ticks.length) {
+            const list = document.createElement("div")
+            list.style.cssText = "flex-basis:100%;display:grid;gap:6px;margin-top:6px"
+            list.append("when updating, also go through these again:", ...ticks.map(t => t.label))
+            box.append(list)
+        }
         document.body.append(box)
         log("choose what to do in the box at the top of the page")
     }).catch(err => log(`STOPPED: the browser's storage isn't available (${err.message})`))

@@ -28,9 +28,9 @@ keep the discord tab open and visible while it runs. if it gets interrupted, pas
 **what an update checks:**
  - auctions: every auction is listed again, and its chat is read again if anyone said something since last time. so auctions that were still going get finished, no matter how old they are. `llm.html` also gives you those again if there was no proof of a sale yet
  - trade pitches and shops: every message again, so edits are included. new shops are found automatically
- - trade reports: new ones, and the last 3 days again for late confirmations. set `checkEdits` to true to also get edits to older ones (about 6 minutes longer)
- - not noticed: edits inside an auction's chat if nobody said anything after
- - members: everyone's total trades, ingots, and dollars, which the trade bot shows as roles. only looks up people with new confirmed trades, new members, and anyone with a role like scammer or time waster (3 seconds each). new members are found by scrolling through the member list, so have it open when you start. set `checkAllMembers` to true to look up everyone (about 40 minutes)
+ - trade reports: new ones, and the last 3 days again for late confirmations. tick "all trade reports" to also get edits to older ones (about 6 minutes longer)
+ - not noticed: edits inside an auction's chat if nobody said anything after, unless you tick "all auction chats" (about 40 minutes)
+ - members: everyone's total trades, ingots, and dollars, which the trade bot shows as roles. only looks up people with new confirmed trades, new members, anyone whose rank changed, and anyone with a role like scammer or time waster (3 seconds each). new members are found by scrolling through the member list, so have it open when you start. tick "all members" to look up everyone (about 40 minutes)
  - deleted messages stay in the data
 
 to only do one thing, remove the rest from `parts` at the top, or use `scrape-members.js` (looks up everyone every time and also saves all of their roles), `scrape-trade-reports.js`, `scrape-auctions.js`, or `scrape-trade-pitches.js` (also works for a single shop). those ask for one file instead of a zip
@@ -58,20 +58,27 @@ everything above is the short version. this is every step of an update in detail
 1. open discord in your browser, go to a channel in pvtradehub, and open the member list on the right side
 2. put your token between the quotes in `const token = ""` at the top of `tools/scrape-all.js`
 3. open the console (F12), paste the whole script, and press enter. some browsers make you type `allow pasting` first
-4. in the box at the top of the page, click "Update from the data/raw folder" and pick `data/raw` from your copy of this repo. "Update from a zip" works too, with a zip that has all the current raw files in it
-5. don't touch the member list for the first minute or two, it scrolls through it to find new members
-6. keep the tab open and visible. the console shows what it's doing and how long is left
-7. it downloads `thub-data-DATE.zip` at the end
+4. a box opens at the top of the page. do step 5 first, then click "Update from the data/raw folder" and pick `data/raw` from your copy of this repo. "Update from a zip" works too, with a zip that has all the current raw files in it
+5. tick anything you want it to go through completely again (see below). it's fine to leave them all off most of the time
+6. don't touch the member list for the first minute or two, it scrolls through it to find new members
+7. keep the tab open and visible. the console shows what it's doing and how long is left
+8. it downloads `thub-data-DATE.zip` at the end
 
 type `stopScript()` in the console to stop it. paste the script again and click "Continue the unfinished run" to keep going. progress is kept in the browser until the zip is downloaded, then it's deleted.
+
+**what an update can miss:** tick these in the box every once in a while, or if something looks off.
+
+| tick | what it catches | extra time |
+|---|---|---|
+| all members | totals that changed without a trade report, like trades transferred from another hub. a changed rank is usually noticed without it | about 40 minutes |
+| all trade reports | reports that were edited, or confirmed more than 3 days later | about 6 minutes |
+| all auction chats | edits inside a chat that nobody replied to after. the console links the auctions that had any, check those by hand since `llm.html` doesn't give them again | about 40 minutes |
 
 settings at the top of the script:
 
 | setting | what it does |
 |---|---|
 | `parts` | what to get. remove what you don't need |
-| `checkEdits` | `true` gets edits to old trade reports too |
-| `checkAllMembers` | `true` looks up every member, not just the ones who probably changed |
 | `recheckDays` | how many days of trade reports are checked again for late confirmations |
 | `pageDelay`, `quickDelay`, `profileDelay` | time between requests in ms. raise them if you get rate limited a lot |
 
@@ -147,7 +154,7 @@ all of them go in the console on discord, need your token at the top, and downlo
 | `scrape-trade-pitches.js` | `trade_pitches.json` or a file from `raw/shops` | the same file, updated |
 
 **members:** the trade bot gives a role for each digit of someone's totals, so they get added up: `300` + `50` + `1` = 351 trades, `$1000` + `$300` = $1,300, `i 10` + `i 5` = 15 ingots. both member scrapers work the same way, but:
- - `scrape-all.js` only looks up people with new trades, new members, and people with a role like scammer or time waster
+ - `scrape-all.js` only looks up people with new trades, new members, people whose rank changed, and people with a role like scammer or time waster
  - `scrape-members.js` looks up everyone (3 seconds each, about 40 minutes). use it when totals could be off, or if you want all roles of everyone. those are in `all_roles.json`, which the site doesn't use
  - people who left keep their last totals
 
