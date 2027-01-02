@@ -1,11 +1,12 @@
-// gets everything (trade reports, auctions, trade pitches, shops) and downloads it as one zip
+// gets everything (trade reports, auctions, trade pitches, shops, trader ranks) and downloads it as one zip
 // paste into the browser console on discord.com, then choose what to do in the box at the top of the page:
 //  - update: pick your current data (the zip from last time, or the data/raw folder) and it only gets what's new or changed
 //  - scrape everything: starts from nothing, takes a few hours
+// open the member list on the right side first and leave it alone for the first minute or two, the ranks are read from it.
 // keep the tab open and visible, browsers slow down tabs in the background. if it gets interrupted, paste it again to continue
 {
     const token = "" // your discord token, never share or upload it
-    const parts = ["shops", "pitches", "auctions", "reports"] // remove what you don't need
+    const parts = ["ranks", "shops", "pitches", "auctions", "reports"] // remove what you don't need
     const checkEdits = false // true = goes through all trade reports again for edits (about 6 minutes longer). everything else is always checked for edits
     const recheckDays = 3 // trade reports from the last few days are checked again, for ones that got confirmed later
 
@@ -21,6 +22,7 @@
     }
     const pageDelay = 5000 // between pages of messages
     const quickDelay = 1500 // between threads and reactions
+    const listDelay = 500 // between scrolls of the member list
     const FILES = {reports: "trade_reports_checked.json", auctions: "auctions_with_threads.json", pitches: "trade_pitches.json"}
 
     if (!token) throw new Error("put your token at the top of the script first")
@@ -249,6 +251,98 @@
         return {[FILES.reports]: all, "trade_reports.json": all.map(({legitReaction, ...m}) => m)}
     }
 
+    // ---- trader ranks, read from the member list on the right side of discord by scrolling through it
+
+    // offline people aren't listed under their role, but their name has its color
+    const rankColors = {"#433d40": "Netherite", "#4cadd0": "Diamond", "#369876": "Emerald", "#2d36ad": "Lapis", "#f1c40f": "Gold", "#8799ae": "Iron", "#aa3b3b": "Copper"}
+    // the headings read like "Gold Trader, 7 members" for screen readers, and "Gold Trader — 7" on screen
+    const heading = el => {
+        const m = el.textContent.match(/^(.+?), ([\d,.]+) members?/) || el.textContent.match(/^(.+?)\s*—\s*([\d,.]+)/)
+        if (!m) return null
+        const name = m[1].trim(), half = name.length / 2 // the text can be in there twice
+        return {name: name.slice(0, half) === name.slice(half) ? name.slice(half) : name, count: +m[2].replace(/\D/g, "")}
+    }
+    const findList = () => {
+        const list = document.querySelector('[data-list-id^="members-"]') || document.querySelector('aside [class*="members_"], [class*="membersWrap"] [class*="members_"]')
+        if (!list) return null
+        // the part that scrolls is the list itself or something around it
+        for (let el = list; el; el = el.parentElement) if (el.scrollHeight > el.clientHeight + 5 && /auto|scroll/.test(getComputedStyle(el).overflowY)) return {list, scroller: el}
+        return {list, scroller: list}
+    }
+    // discord keeps who a row is about in the page's react data: id, username and name color
+    const readRow = (row, list) => {
+        const key = Object.keys(row).find(k => k.startsWith("__reactFiber$")), found = {}
+        for (let fiber = key && row[key], i = 0; fiber && i < 20 && fiber.stateNode !== list; fiber = fiber.return, i++) {
+            const props = fiber.memoizedProps
+            if (!props || typeof props !== "object") continue
+            if (!found.user && props.user?.id && props.user.username) found.user = props.user
+            if (!found.color && typeof props.colorString === "string") found.color = props.colorString
+        }
+        const picture = row.querySelector('img[src*="/avatars/"], img[src*="/users/"]')?.src.match(/\/(?:avatars|users)\/(\d+)\//)
+        const id = found.user?.id || picture?.[1]
+        if (!id) return null
+        return {id, username: found.user?.username || null, color: found.color || null, bot: Boolean(found.user?.bot)}
+    }
+
+    const scanMembers = async () => {
+        const place = findList()
+        if (!place) throw new Error("can't find the member list, open it with the button at the top right of the channel first")
+        const {list, scroller} = place, groups = new Map(), people = new Map()
+        const member = '[data-list-item-id^="members-"], [class*="member_"]'
+        const visible = () => ({
+            headings: [...list.querySelectorAll('h2, h3, [class*="membersGroup"]')].filter(el => heading(el) && heading(el).name !== "Activity"),
+            rows: [...list.querySelectorAll(member)].filter(el => !el.parentElement.closest(member) && !el.querySelector('h2, h3, [class*="membersGroup"]') && !/^H[23]$/.test(el.tagName)),
+        })
+        const short = () => [...groups].filter(([name, count]) => [...people.values()].filter(p => p.group === name).length < count)
+        // goes over it again if someone is missing, people can move around while it scrolls
+        for (let pass = 1; pass <= 3 && !stopped; pass++) {
+            let carried = null, bottom = 0
+            scroller.scrollTop = 0
+            await sleep(listDelay * 2)
+            while (!stopped) {
+                // empty rows are still loading. discord can redraw them, so look again every time
+                let now = visible(), missing = 1
+                for (let tries = 0; tries < 8; tries++) {
+                    missing = now.rows.filter(row => !readRow(row, list)).length
+                    if (!missing && now.rows.length) break
+                    await sleep(listDelay)
+                    now = visible()
+                }
+                let group = null
+                for (const el of [...now.headings, ...now.rows].sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top)) {
+                    const h = now.headings.includes(el) && heading(el)
+                    if (h) { group = h.name; groups.set(h.name, h.count) }
+                    else {
+                        const person = readRow(el, list)
+                        if (!person) continue
+                        group ??= people.get(person.id)?.group ?? carried
+                        people.set(person.id, {...person, group})
+                    }
+                    carried = group
+                }
+                if (scroller.scrollTop + scroller.clientHeight >= scroller.scrollHeight - 3) { if (++bottom > 1) break }
+                else bottom = 0
+                scroller.scrollTop += scroller.clientHeight * .6
+                await sleep(listDelay)
+            }
+            if (!short().length) break
+            log(`member list, pass ${pass}: ${people.size} people, still missing some in ${short().map(x => x[0]).join(", ")}`)
+        }
+        scroller.scrollTop = 0
+        if (stopped) throw new Error("stopped by you")
+        for (const [name, count] of groups) log(`member list: ${name}, ${[...people.values()].filter(p => p.group === name).length} of ${count}`)
+        return [...people.values()]
+    }
+
+    // only people with a rank, and people from the trade reports (rank null = another role's color hides it)
+    const makeRanks = (list, reports) => {
+        const names = {}
+        for (const m of reports || []) for (const user of [m.author, ...(m.mentions || [])]) names[user.id] = user.username
+        const members = list.filter(p => !p.bot).map(p => ({name: names[p.id] || p.username, rank: p.group?.match(/^(\w+) Trader$/)?.[1] || rankColors[p.color] || null, known: p.id in names})).filter(p => p.name && (p.rank || p.known))
+        log(`member list: ${members.filter(p => p.rank).length} people with a trader rank`)
+        return {date: new Date().toISOString().slice(0, 10), members: members.map(({name, rank}) => ({name, rank})).sort((a, b) => a.name < b.name ? -1 : 1)}
+    }
+
     // ---- start
 
     const empty = () => ({reports: [], auctions: [], pitches: [], shops: {}})
@@ -273,9 +367,10 @@
         try {
             const known = readKnown(await load("known")), files = {}
             const steps = {shops: scrapeShops, pitches: scrapePitches, auctions: scrapeAuctions, reports: scrapeReports}
+            const people = parts.includes("ranks") && await once("ranks", () => scanMembers()).catch(err => { if (stopped) throw err; log(`member list skipped: ${err.message}`); return null })
             for (const part of ["shops", "pitches", "auctions", "reports"]) if (parts.includes(part)) Object.assign(files, await steps[part](known))
             log("making the zip")
-            const zip = await makeZip(Object.fromEntries(Object.entries(files).map(([name, data]) => ["raw/" + name, JSON.stringify(data)])))
+            const zip = await makeZip(Object.fromEntries([...Object.entries(files).map(([name, data]) => ["raw/" + name, JSON.stringify(data)]), ...(people ? [["analyzed/members.json", JSON.stringify(makeRanks(people, files[FILES.reports] || known.reports), null, 1)]] : [])]))
             const a = document.createElement("a")
             a.href = URL.createObjectURL(zip)
             a.download = `thub-data-${new Date().toISOString().slice(0, 10)}.zip`

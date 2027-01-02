@@ -23,7 +23,8 @@ for (const r of DATA.trades.slice().sort((a, b) => a.t - b.t)) {
         p.t = Math.max(p.t, r.t)
     }
 }
-for (const m of DATA.members?.members || []) person(m.name).role = m.rank
+const inServer = new Set()
+for (const m of DATA.members?.members || []) { inServer.add(m.name); person(m.name).role = m.rank }
 people.delete("Deleted User")
 const ALL = [...people.values()].map(p => {
     const need = RANKS.find(r => r[0] === p.role)?.[1] || 0
@@ -52,7 +53,7 @@ const draw = () => {
         const rank = el("span", {className: "rk", textContent: p.rank})
         rank.style.setProperty("--c", RANKS.find(r => r[0] === p.rank)[2])
         return el("tr", {}, el("td", {textContent: p.place}), el("td", {}, p.logged ? el("button", {className: "lk", textContent: p.name, onclick() { location.hash = "trades/" + encodeURIComponent(p.name) }}) : p.name),
-            el("td", {}, rank, ...(p.role ? [] : [inf("Their role isn't known, so this is from logged trades only. It could be higher.")])),
+            el("td", {}, rank, ...(p.role ? [] : [inf((inServer.has(p.name) ? "Another role hides their rank" : DATA.members ? "They aren't in the server anymore" : "Their role isn't known") + ", so this is from logged trades only. It could be higher.")])),
             ...[nf(p.total), nf(p.logged), p.other ? nf(p.other) : "–", p.ingots ? nf(p.ingots, 1) : "–", p.usd ? "$" + nf(p.usd, 2) : "–", p.partners || "–", p.t ? day(p.t) : "–"].map(text => el("td", {textContent: text})))
     })))
     const missing = rows.reduce((n, p) => n + p.other, 0)

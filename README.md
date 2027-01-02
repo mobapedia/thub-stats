@@ -14,7 +14,7 @@ to run it yourself, open `index.html` (loads the data from this repo) or run `py
 
 ## updating data
 i had to scrape and analyze this data myself. because of this, updating official data is kinda a pain and will likely be done rarely. this project could be massively improved with data from the bot but we all know that's never happening.. if you want to scrape the data yourself:
-1. open discord in your browser, put your token at the top of `tools/scrape-all.js`, and paste it into the console
+1. open discord in your browser with the member list showing, put your token at the top of `tools/scrape-all.js`, and paste it into the console
 2. choose what to do in the box at the top of the page
     - update from a zip or your `data/raw` folder: only gets what's new or changed
     - scrape everything: starts from nothing, takes a few hours
@@ -30,6 +30,7 @@ keep the discord tab open and visible while it runs. if it gets interrupted, pas
  - trade pitches and shops: every message again, so edits are included. new shops are found automatically
  - trade reports: new ones, and the last 3 days again for late confirmations. set `checkEdits` to true to also get edits to older ones (about 6 minutes longer)
  - not noticed: edits inside an auction's chat if nobody said anything after
+ - trader ranks: read from the member list on the right side of discord, so have it open when you start. no requests, it just scrolls through it. saved in `data/analyzed/members.json`
  - deleted messages stay in the data
 
 to only do one thing, remove the rest from `parts` at the top, or use `scrape-trade-reports.js`, `scrape-auctions.js`, or `scrape-trade-pitches.js` (also works for a single shop). those ask for one file instead of a zip
